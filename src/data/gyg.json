@@ -1,0 +1,77 @@
+{
+ "_note": "Spazio In evidenza in collaborazione con GetYourGuide (affiliazione). Prezzi non indicati: si vedono su GetYourGuide.",
+ "partnerId": "WYIJT6O",
+ "pricesChecked": null,
+ "themes": [
+  {
+   "q": "Sanremo",
+   "img": "/img/hero-1.jpg",
+   "cat": "spiagge",
+   "place": "Sanremo",
+   "t": {
+    "it": "Sanremo, tour e attività",
+    "fr": "Sanremo, visites et activités",
+    "en": "Sanremo, tours and activities"
+   },
+   "s": {
+    "it": "Visite guidate, barche e degustazioni",
+    "fr": "Visites guidées, bateaux et dégustations",
+    "en": "Guided tours, boats and tastings"
+   },
+   "dur": {
+    "it": "1-8 ore",
+    "fr": "1 à 8 heures",
+    "en": "1-8 hours"
+   }
+  },
+  {
+   "q": "Monaco",
+   "img": "/img/art-arrivare.jpg",
+   "cat": "cultura",
+   "place": "Monaco",
+   "t": {
+    "it": "Monaco e la Costa Azzurra",
+    "fr": "Monaco et la Côte d’Azur",
+    "en": "Monaco and the Côte d’Azur"
+   },
+   "s": {
+    "it": "Escursioni in giornata dalla Riviera",
+    "fr": "Excursions à la journée depuis la Riviera",
+    "en": "Day trips from the Riviera"
+   },
+   "dur": {
+    "it": "1-8 ore",
+    "fr": "1 à 8 heures",
+    "en": "1-8 hours"
+   }
+  },
+  {
+   "q": "Dolceacqua",
+   "img": "/img/hero-4.jpg",
+   "cat": "gusto",
+   "place": "Dolceacqua",
+   "t": {
+    "it": "Borghi e vino Rossese",
+    "fr": "Villages et vin Rossese",
+    "en": "Hill villages and Rossese wine"
+   },
+   "s": {
+    "it": "Dolceacqua, Apricale e le cantine",
+    "fr": "Dolceacqua, Apricale et les caves",
+    "en": "Dolceacqua, Apricale and the wineries"
+   },
+   "dur": {
+    "it": "1-8 ore",
+    "fr": "1 à 8 heures",
+    "en": "1-8 hours"
+   }
+  }
+ ],
+ "places": {
+  "lignano-sabbiadoro": "Lignano Sabbiadoro",
+  "lignano-pineta": "Lignano Sabbiadoro",
+  "lignano-riviera": "Lignano Sabbiadoro",
+  "marano-lagunare": "Laguna di Marano",
+  "aquileia": "Aquileia"
+ }
+}

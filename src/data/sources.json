@@ -1,0 +1,41 @@
+{
+  "_note": "Fonti lette da scripts/aggregate.mjs. type: rss | sitemap | opencity | municipium | jsonld | sagr | openmeteo.",
+  "news": [
+    {
+      "id": "gnews",
+      "name": "Google News",
+      "type": "rss",
+      "gnews": true,
+      "filter": true,
+      "url": "https://news.google.com/rss/search?q=%22Sanremo%22%20OR%20%22Bordighera%22%20OR%20%22Ventimiglia%22%20OR%20%22Taggia%22%20when%3A7d&hl=it&gl=IT&ceid=IT:it"
+    }
+  ],
+  "events": [
+    {
+      "id": "eventiesagre-im",
+      "name": "Eventi e Sagre",
+      "type": "jsonld",
+      "url": [
+        "https://www.eventiesagre.it/cerca/Eventi/sez/mesi/Liguria/IM/cit/rilib",
+        "https://www.eventiesagre.it/cerca/Mercatini/sez/mesi/Liguria/IM/cit/rilib"
+      ],
+      "follow": "https://www\\.eventiesagre\\.it/Eventi_[A-Za-z+]+/\\d{5,}_[^\"\\s]+\\.html",
+      "lakeOnly": true,
+      "max": 80
+    }
+  ],
+  "weather": [
+    {
+      "id": "sanremo",
+      "name": "Sanremo",
+      "lat": 43.8159,
+      "lon": 7.7761
+    },
+    {
+      "id": "bordighera",
+      "name": "Bordighera",
+      "lat": 43.7806,
+      "lon": 7.6722
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+ "_note": "Elenco curato a mano da fonti ufficiali. Mercati settimanali e mercatini di Natale della Riviera dei Fiori da completare e verificare con i Comuni prima della pubblicazione.",
+ "updated": "2026-11-28",
+ "page": {
+  "brand": "Lovesanremo",
+  "email": "info@lovesanremo.eu",
+  "title": {
+   "it": "Mercati a Sanremo e in Riviera.",
+   "fr": "Marchés à Sanremo et sur la Riviera.",
+   "en": "Markets in Sanremo and on the Riviera."
+  },
+  "intro": {
+   "it": "I mercati di Sanremo e della Riviera dei Fiori, giorno per giorno, e i mercatini di Natale della zona.",
+   "fr": "Les marchés de Sanremo et de la Riviera des Fleurs, jour par jour, et les marchés de Noël du secteur.",
+   "en": "The markets of Sanremo and the Riviera of Flowers, day by day, and the local Christmas markets."
+  },
+  "weeklyLater": {
+   "it": "Giorni, luoghi e orari dei mercati settimanali di Sanremo, Bordighera, Ventimiglia e Taggia arrivano qui a breve, verificati con i Comuni.",
+   "fr": "Les jours, lieux et horaires des marchés hebdomadaires de Sanremo, Bordighera, Vintimille et Taggia arrivent ici très bientôt, vérifiés auprès des communes.",
+   "en": "Days, places and times of the weekly markets in Sanremo, Bordighera, Ventimiglia and Taggia are coming here soon, checked with the town councils."
+  }
+ },
+ "christmas": [],
+ "markets": []
+}
