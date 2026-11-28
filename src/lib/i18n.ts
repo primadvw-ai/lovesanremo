@@ -412,6 +412,11 @@ export const SEO: Record<string, Record<Lang, { t: string; d: string }>> = {
     fr: { t: 'Sanremo et alentours : que voir', d: 'Sanremo, Bordighera, Ospedaletti, Arma di Taggia, Bussana Vecchia et Dolceacqua : que voir sur la Riviera des Fleurs, avec les événements à venir.' },
     en: { t: 'Sanremo and around: what to see', d: 'Sanremo, Bordighera, Ospedaletti, Arma di Taggia, Bussana Vecchia and Dolceacqua: what to see on the Riviera of Flowers, with upcoming events.' },
   },
+  bike: {
+    it: { t: 'Sanremo in bici: percorsi, GPX e QR', d: 'La pista ciclabile della Riviera dei Fiori, Sanremo–Bordighera, la val Nervia fino a Dolceacqua, il Poggio e San Romolo: percorsi con tracciato, profilo e traccia GPX.' },
+    fr: { t: 'Sanremo à vélo : itinéraires, GPX et QR', d: 'La piste cyclable de la Riviera des Fleurs, Sanremo–Bordighera, la vallée de la Nervia jusqu’à Dolceacqua, le Poggio et San Romolo : itinéraires avec tracé, profil et trace GPX.' },
+    en: { t: 'Sanremo by bike: routes, GPX and QR', d: 'The Riviera of Flowers cycle path, Sanremo–Bordighera, the Nervia valley to Dolceacqua, the Poggio and San Romolo: routes with outline, profile and GPX track.' },
+  },
   partner: {
     it: { t: 'Diventa partner di Lovesanremo', d: 'Hotel, ristoranti, stabilimenti e operatori della Riviera dei Fiori: una scheda in italiano, francese e inglese con link diretto alla vostra prenotazione, senza commissioni.' },
     fr: { t: 'Devenir partenaire de Lovesanremo', d: 'Hôtels, restaurants, plages et prestataires de la Riviera des Fleurs : une fiche en italien, français et anglais avec lien direct vers votre réservation, sans commission.' },
