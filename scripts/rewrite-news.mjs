@@ -109,7 +109,7 @@ const EDITOR = `Sei la redazione di Lovesanremo (lovesanremo.eu), portale indipe
 async function choose(cands, n) {
   const list = cands.map((c, i) => `${i}. [${c.sourceName}${c.town ? ', ' + c.town : ''}] ${c.title}\n   ${(c.excerpt || '').slice(0, 280)}`).join('\n');
   const out = await ask(
-    `${EDITOR} Scegli le notizie da riprendere. Preferisci: eventi e concerti, spiaggia e stabilimenti, viabilità e parcheggi, aperture e chiusure, locali e ristoranti, sagre, mare e borghi, Festival e musica, novità per turisti e residenti, natura, cultura, sport. Scarta: cronaca nera, incidenti, politica locale e amministrazione, bandi e avvisi pubblici, necrologi, pubblicità, notizie fuori da Lignano, Marano Lagunare e dintorni (il resto del Friuli: no), doppioni della stessa notizia. Restituisci gli indici scelti.`,
+    `${EDITOR} Scegli le notizie da riprendere. Preferisci: eventi e concerti, spiaggia e stabilimenti, viabilità e parcheggi, aperture e chiusure, locali e ristoranti, sagre, mare e borghi, Festival e musica, novità per turisti e residenti, natura, cultura, sport. Scarta: cronaca nera, incidenti, politica locale e amministrazione, bandi e avvisi pubblici, necrologi, pubblicità, notizie fuori da Sanremo e dalla Riviera dei Fiori (il resto della Liguria: no), doppioni della stessa notizia. Restituisci gli indici scelti.`,
     `Scegli al massimo ${n} notizie, la più interessante per prima. Se nessuna è adatta, restituisci una lista vuota.\n\n${list}`,
     400,
     CHOICE_SCHEMA,
