@@ -65,6 +65,27 @@
     "fr": "1 à 8 heures",
     "en": "1-8 hours"
    }
+  },
+  {
+   "q": "Nizza",
+   "img": "/img/gyg-nizza.jpg",
+   "cat": "cultura",
+   "place": "Nizza",
+   "t": {
+    "it": "Nizza e la Costa Azzurra",
+    "fr": "Nice et la Côte d’Azur",
+    "en": "Nice and the French Riviera"
+   },
+   "s": {
+    "it": "Tour, visite guidate e gite in giornata",
+    "fr": "Visites guidées et excursions à la journée",
+    "en": "Tours, guided visits and day trips"
+   },
+   "dur": {
+    "it": "2-8 ore",
+    "fr": "2-8 heures",
+    "en": "2-8 hours"
+   }
   }
  ],
  "places": {
