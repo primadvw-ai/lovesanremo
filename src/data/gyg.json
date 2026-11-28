@@ -89,10 +89,12 @@
   }
  ],
  "places": {
-  "lignano-sabbiadoro": "Lignano Sabbiadoro",
-  "lignano-pineta": "Lignano Sabbiadoro",
-  "lignano-riviera": "Lignano Sabbiadoro",
-  "marano-lagunare": "Laguna di Marano",
-  "aquileia": "Aquileia"
+  "sanremo": "Sanremo",
+  "bordighera": "Bordighera",
+  "ospedaletti": "Sanremo",
+  "ventimiglia": "Ventimiglia",
+  "arma-di-taggia": "Sanremo",
+  "dolceacqua": "Dolceacqua",
+  "bussana-vecchia": "Sanremo"
  }
 }
