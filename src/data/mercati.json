@@ -1,6 +1,6 @@
 {
- "_note": "Elenco curato a mano da fonti ufficiali. Mercati settimanali e mercatini di Natale della Riviera dei Fiori da completare e verificare con i Comuni prima della pubblicazione.",
- "updated": "2026-11-28",
+ "_note": "Elenco curato a mano da fonti ufficiali. Mercati settimanali e mercatini di Natale della Riviera dei Fiori da completare e verificare con i Comuni prima della pubblicazione. Mercati settimanali da fonti pubbliche (sanremoguide.it, guide turistiche 2026): da verificare con i Comuni.",
+ "updated": "2026-12-05",
  "page": {
   "brand": "Lovesanremo",
   "email": "info@lovesanremo.eu",
@@ -21,5 +21,46 @@
   }
  },
  "christmas": [],
- "markets": []
+ "markets": [
+  {
+   "day": 2,
+   "town": "Sanremo",
+   "where": "Piazza Eroi Sanremesi",
+   "sponda": "sanremo",
+   "type": "settimanale",
+   "weeks": null,
+   "season": null,
+   "hours": "8-13"
+  },
+  {
+   "day": 6,
+   "town": "Sanremo",
+   "where": "Piazza Eroi Sanremesi",
+   "sponda": "sanremo",
+   "type": "settimanale",
+   "weeks": null,
+   "season": null,
+   "hours": "8-13"
+  },
+  {
+   "day": 4,
+   "town": "Bordighera",
+   "where": "Lungomare Argentina",
+   "sponda": "ponente",
+   "type": "settimanale",
+   "weeks": null,
+   "season": null,
+   "hours": "8-13"
+  },
+  {
+   "day": 5,
+   "town": "Ventimiglia",
+   "where": "Centro città",
+   "sponda": "ponente",
+   "type": "settimanale",
+   "weeks": null,
+   "season": null,
+   "hours": "7-13"
+  }
+ ]
 }
