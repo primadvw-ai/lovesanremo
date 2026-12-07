@@ -57,7 +57,7 @@ export const WEEKDAYS = {
 export const LOCALE: Record<Lang, string> = { it: 'it-IT', fr: 'fr-FR', en: 'en-GB' };
 
 const it = {
-  claim: 'Il portale indipendente di Sanremo e della Riviera dei Fiori',
+  claim: 'Il portale della Riviera dei Fiori',
   nav: { esperienze: 'Esperienze', notizie: 'Notizie', eventi: 'Eventi', mercati: 'Mercati', localita: 'Località', bike: 'In bici', golf: 'Golf', wedding: 'Wedding', nightlife: 'By night', partner: 'Diventa partner' },
   book: "Prenota un'esperienza",
   search: 'Cerca',
@@ -110,7 +110,7 @@ const it = {
     invalid: 'Inserisci un indirizzo email valido, ad esempio nome@esempio.it.',
   },
   footer: {
-    about: 'Il portale indipendente di Sanremo e della Riviera dei Fiori: esperienze, eventi, notizie e luoghi tra il mare e i borghi.',
+    about: 'Il portale di Sanremo e della Riviera dei Fiori: esperienze, eventi, notizie e luoghi tra il mare e i borghi.',
     colLake: 'Sanremo', colInfo: 'Lovesanremo', about2: 'Chi siamo', advertise: 'Pubblicità', contact: 'Contatti', privacy: 'Privacy e cookie', credits: 'Crediti fotografici',
     sponsored: 'I contenuti sponsorizzati sono sempre segnalati',
   },
@@ -140,7 +140,7 @@ const it = {
   about: {
     title: 'Chi siamo',
     body: [
-      'Lovesanremo è un portale indipendente dedicato a Sanremo e alla Riviera dei Fiori: Bordighera, Ospedaletti, Ventimiglia, Arma di Taggia, Imperia e i borghi dell’entroterra. Fa parte del network di Lovegarda, il portale del Lago di Garda.',
+      'Lovesanremo è un portale dedicato a Sanremo e alla Riviera dei Fiori: Bordighera, Ospedaletti, Ventimiglia, Arma di Taggia, Imperia e i borghi dell’entroterra. Fa parte del network di Lovegarda, il portale del Lago di Garda.',
       'Raccogliamo ogni giorno eventi, sagre e mercati dai siti ufficiali dei comuni e degli enti turistici, segnaliamo attività della zona e scriviamo guide in italiano, francese e inglese per chi la Riviera la vuole vivere davvero.',
       'Non siamo un ente pubblico né un consorzio turistico, e non siamo collegati all’organizzazione del Festival: i contenuti sponsorizzati sono sempre segnalati come tali.',
     ],
@@ -167,7 +167,7 @@ const it = {
 type Dict = typeof it;
 
 const fr: Dict = {
-  claim: 'Le portail indépendant de Sanremo et de la Riviera des Fleurs',
+  claim: 'Le portail de la Riviera des Fleurs',
   nav: { esperienze: 'Expériences', notizie: 'Actualités', eventi: 'Événements', mercati: 'Marchés', localita: 'Lieux', bike: 'À vélo', golf: 'Golf', wedding: 'Mariage', nightlife: 'By night', partner: 'Devenir partenaire' },
   book: 'Réserver une expérience',
   search: 'Rechercher',
@@ -215,7 +215,7 @@ const fr: Dict = {
     invalid: 'Saisissez une adresse e-mail valide, par exemple nom@exemple.fr.',
   },
   footer: {
-    about: 'Le portail indépendant de Sanremo et de la Riviera des Fleurs : expériences, événements, actualités et lieux entre mer et villages.',
+    about: 'Le portail de Sanremo et de la Riviera des Fleurs : expériences, événements, actualités et lieux entre mer et villages.',
     colLake: 'Sanremo', colInfo: 'Lovesanremo', about2: 'À propos', advertise: 'Publicité', contact: 'Contact', privacy: 'Confidentialité et cookies', credits: 'Crédits photo',
     sponsored: 'Les contenus sponsorisés sont toujours signalés',
   },
@@ -245,7 +245,7 @@ const fr: Dict = {
   about: {
     title: 'À propos',
     body: [
-      'Lovesanremo est un portail indépendant consacré à Sanremo et à la Riviera des Fleurs : Bordighera, Ospedaletti, Vintimille, Arma di Taggia, Imperia et les villages de l’arrière-pays. Il fait partie du réseau Lovegarda, le portail du lac de Garde.',
+      'Lovesanremo est un portail consacré à Sanremo et à la Riviera des Fleurs : Bordighera, Ospedaletti, Vintimille, Arma di Taggia, Imperia et les villages de l’arrière-pays. Il fait partie du réseau Lovegarda, le portail du lac de Garde.',
       'Chaque jour, nous rassemblons fêtes, marchés et événements depuis les sites officiels des communes et des offices de tourisme, présentons les professionnels du secteur et écrivons des guides en italien, français et anglais pour ceux qui veulent vraiment vivre la Riviera.',
       'Nous ne sommes ni un organisme public ni un office de tourisme, et nous ne sommes pas liés à l’organisation du Festival : les contenus sponsorisés sont toujours signalés comme tels.',
     ],
@@ -270,7 +270,7 @@ const fr: Dict = {
 };
 
 const en: Dict = {
-  claim: 'The independent guide to Sanremo and the Riviera of Flowers',
+  claim: 'The guide to the Riviera dei Fiori',
   nav: { esperienze: 'Experiences', notizie: 'News', eventi: 'Events', mercati: 'Markets', localita: 'Places', bike: 'By bike', golf: 'Golf', wedding: 'Wedding', nightlife: 'By night', partner: 'Become a partner' },
   book: 'Book an experience',
   search: 'Search',
@@ -318,7 +318,7 @@ const en: Dict = {
     invalid: 'Enter a valid email address, for example name@example.com.',
   },
   footer: {
-    about: 'The independent guide to Sanremo and the Riviera of Flowers: experiences, events, news and places between the sea and the hill villages.',
+    about: 'The guide to Sanremo and the Riviera of Flowers: experiences, events, news and places between the sea and the hill villages.',
     colLake: 'Sanremo', colInfo: 'Lovesanremo', about2: 'About', advertise: 'Advertising', contact: 'Contact', privacy: 'Privacy and cookies', credits: 'Photo credits',
     sponsored: 'Sponsored content is always labelled',
   },
@@ -348,7 +348,7 @@ const en: Dict = {
   about: {
     title: 'About',
     body: [
-      'Lovesanremo is an independent guide to Sanremo and the Riviera of Flowers: Bordighera, Ospedaletti, Ventimiglia, Arma di Taggia, Imperia and the hill villages. It is part of the Lovegarda network, the Lake Garda portal.',
+      'Lovesanremo is a guide to Sanremo and the Riviera of Flowers: Bordighera, Ospedaletti, Ventimiglia, Arma di Taggia, Imperia and the hill villages. It is part of the Lovegarda network, the Lake Garda portal.',
       'Every day we collect festivals, markets and events from the official municipal and tourist board websites, feature local businesses and write guides in Italian, French and English for people who want to truly live the Riviera.',
       'We are neither a public body nor a tourist board, and we are not connected with the organisers of the Festival: sponsored content is always labelled as such.',
     ],
