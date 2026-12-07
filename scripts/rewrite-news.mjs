@@ -104,7 +104,7 @@ const VERSION = { type: 'object', properties: { title: { type: 'string' }, summa
 const ARTICLE_SCHEMA = { type: 'object', properties: { it: VERSION, fr: VERSION, en: VERSION, category: { type: 'string', enum: ['eventi', 'notizie', 'cultura', 'enogastronomia', 'natura'] }, town: { type: ['string', 'null'] } }, required: ['it', 'fr', 'en', 'category'] };
 const CHOICE_SCHEMA = { type: 'object', properties: { scelte: { type: 'array', items: { type: 'integer' } } }, required: ['scelte'] };
 
-const EDITOR = `Sei la redazione di Lovesanremo (lovesanremo.eu), portale indipendente su Sanremo e la Riviera dei Fiori (Bordighera, Ospedaletti, Ventimiglia, Arma di Taggia, Imperia e i borghi dell’entroterra), per chi la visita e per chi ci vive, in italiano, francese e inglese. Molti lettori arrivano dalla Costa Azzurra.`;
+const EDITOR = `Sei la redazione di Lovesanremo (lovesanremo.eu), portale su Sanremo e la Riviera dei Fiori (Bordighera, Ospedaletti, Ventimiglia, Arma di Taggia, Imperia e i borghi dell’entroterra), per chi la visita e per chi ci vive, in italiano, francese e inglese. Molti lettori arrivano dalla Costa Azzurra.`;
 
 async function choose(cands, n) {
   const list = cands.map((c, i) => `${i}. [${c.sourceName}${c.town ? ', ' + c.town : ''}] ${c.title}\n   ${(c.excerpt || '').slice(0, 280)}`).join('\n');
