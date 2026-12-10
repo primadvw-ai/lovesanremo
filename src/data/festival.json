@@ -5,16 +5,62 @@
  "end": "2027-02-20",
  "bigAnnounce": "2026-12-11",
  "big": [],
- "giovani": ["Petit", "Santamarea", "Florinda", "Nausica e l'inganno", "Primogenito", "Lens"],
+ "giovani": [
+  "Petit",
+  "Santamarea",
+  "Florinda",
+  "Nausica e l'inganno",
+  "Primogenito",
+  "Lens"
+ ],
  "nights": [
-  {"date": "2027-02-16", "it": "Prima serata: le canzoni in gara", "fr": "Première soirée : les chansons en compétition", "en": "Night one: the songs in competition"},
-  {"date": "2027-02-17", "it": "Seconda serata: le canzoni in gara", "fr": "Deuxième soirée : les chansons en compétition", "en": "Night two: the songs in competition"},
-  {"date": "2027-02-18", "it": "Serata delle cover, con una classifica a parte", "fr": "Soirée des reprises, avec un classement à part", "en": "Covers night, with its own ranking"},
-  {"date": "2027-02-19", "it": "Serata Performance: si sceglie chi rappresenterà l'Italia all'Eurovision 2027", "fr": "Soirée Performance : on choisit le représentant de l'Italie à l'Eurovision 2027", "en": "Performance night: choosing Italy's act for Eurovision 2027"},
-  {"date": "2027-02-20", "it": "Finale", "fr": "Finale", "en": "Final"}
+  {
+   "date": "2027-02-16",
+   "it": "Prima serata: le canzoni in gara",
+   "fr": "Première soirée : les chansons en compétition",
+   "en": "Night one: the songs in competition"
+  },
+  {
+   "date": "2027-02-17",
+   "it": "Seconda serata: le canzoni in gara",
+   "fr": "Deuxième soirée : les chansons en compétition",
+   "en": "Night two: the songs in competition"
+  },
+  {
+   "date": "2027-02-18",
+   "it": "Serata delle cover, con una classifica a parte",
+   "fr": "Soirée des reprises, avec un classement à part",
+   "en": "Covers night, with its own ranking"
+  },
+  {
+   "date": "2027-02-19",
+   "it": "Serata Performance: si sceglie chi rappresenterà l'Italia all'Eurovision 2027",
+   "fr": "Soirée Performance : on choisit le représentant de l'Italie à l'Eurovision 2027",
+   "en": "Performance night: choosing Italy's act for Eurovision 2027"
+  },
+  {
+   "date": "2027-02-20",
+   "it": "Finale",
+   "fr": "Finale",
+   "en": "Final"
+  }
  ],
  "sources": [
-  ["Sorrisi e Canzoni", "https://www.sorrisi.com/musica/sanremo/sanremo-77-presentato-il-nuovo-logo-del-festival-2027/"],
-  ["All Music Italia", "https://www.allmusicitalia.it/sanremo/festival-di-sanremo-2027.html"]
+  [
+   "Sorrisi e Canzoni",
+   "https://www.sorrisi.com/musica/sanremo/sanremo-77-presentato-il-nuovo-logo-del-festival-2027/"
+  ],
+  [
+   "All Music Italia",
+   "https://www.allmusicitalia.it/sanremo/festival-di-sanremo-2027.html"
+  ],
+  [
+   "Exibart",
+   "https://www.exibart.com/attualita/una-s-fatta-a-mano-per-sanremo-77-marcello-maloberti-firma-il-nuovo-logo-del-festival/"
+  ],
+  [
+   "Revenews",
+   "https://www.revenews.it/arte/2026/12/09/sanremo-2027-marcello-maloberti-logo-grafica"
+  ]
  ]
 }
