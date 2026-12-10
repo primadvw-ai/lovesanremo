@@ -1,0 +1,152 @@
+---
+import Base from '../layouts/Base.astro';
+import PageHead from '../components/PageHead.astro';
+import Newsletter from '../components/Newsletter.astro';
+import { url, type Lang } from '../lib/i18n';
+import { getArticles, fmtDate } from '../lib/data';
+import { crumbs } from '../lib/seo';
+import F from '../data/festival.json';
+interface Props { lang: Lang; alternates: Record<Lang, string> }
+const { lang, alternates } = Astro.props;
+const L = (o: Record<Lang, string>) => o[lang];
+const title = L({ it: 'Festival di Sanremo 2027', fr: 'Festival de Sanremo 2027', en: 'Sanremo Festival 2027' });
+const today = new Date().toISOString().slice(0, 10);
+const days = Math.max(0, Math.round((new Date(F.start + 'T20:00:00').valueOf() - Date.now()) / 864e5));
+const arts = await getArticles(lang);
+const RE = /festival|sanremo 77|de martino|big |cast|toto|giovani|controfestival|primafestival/i;
+const GUIDES = ['festival-di-sanremo-2027', 'dove-dormire-festival-sanremo', 'dove-mangiare-a-sanremo-durante-il-festival-una-guida-ai-tavoli-miglio'];
+const guides = GUIDES.map((s) => arts.find((a) => a.slug === s)).filter(Boolean) as any[];
+const news = arts.filter((a) => !GUIDES.includes(a.slug) && RE.test(a.data.title + ' ' + (a.data.summary ?? '')) && !/bordighera|monet/i.test(a.data.title)).slice(0, 6);
+const d = (iso: string, o: Intl.DateTimeFormatOptions = { weekday: 'long', day: 'numeric', month: 'long' }) => fmtDate(iso, lang, o);
+const facts = [
+  [L({ it: 'Quando', fr: 'Quand', en: 'When' }), L({ it: 'dal 16 al 20 febbraio 2027', fr: 'du 16 au 20 février 2027', en: '16 to 20 February 2027' })],
+  [L({ it: 'Dove', fr: 'Où', en: 'Where' }), L({ it: 'Teatro Ariston, corso Matteotti', fr: 'Théâtre Ariston, corso Matteotti', en: 'Teatro Ariston, corso Matteotti' })],
+  [L({ it: 'Conduzione e direzione artistica', fr: 'Présentation et direction artistique', en: 'Host and artistic director' }), 'Stefano De Martino'],
+  [L({ it: 'In gara', fr: 'En compétition', en: 'In competition' }), L({ it: '24 artisti: 23 Big e il vincitore di Sanremo Giovani', fr: '24 artistes : 23 Big et le vainqueur de Sanremo Giovani', en: '24 acts: 23 Big names and the Sanremo Giovani winner' })],
+];
+const jsonld = [crumbs([{ name: 'Lovesanremo', url: url(lang) }, { name: title, url: alternates[lang] }]), {
+  '@context': 'https://schema.org', '@type': 'MusicEvent', name: 'Sanremo 77 · Festival della canzone italiana', startDate: F.start, endDate: F.end, eventStatus: 'https://schema.org/EventScheduled', eventAttendanceMode: 'https://schema.org/OfflineEventAttendanceMode',
+  location: { '@type': 'Place', name: 'Teatro Ariston', address: { '@type': 'PostalAddress', streetAddress: 'Corso Matteotti 107', addressLocality: 'Sanremo', postalCode: '18038', addressCountry: 'IT' } },
+  organizer: { '@type': 'Organization', name: 'Rai' }, description: L({ it: 'La 77ª edizione del Festival della canzone italiana al Teatro Ariston di Sanremo.', fr: 'La 77e édition du Festival de la chanson italienne au Théâtre Ariston de Sanremo.', en: 'The 77th Festival of Italian Song at the Teatro Ariston in Sanremo.' }),
+}];
+const descr = L({ it: 'Festival di Sanremo 2027: date, serate, Big in gara, il nuovo logo, biglietti e come vivere la settimana del Festival in città.', fr: 'Festival de Sanremo 2027 : dates, soirées, artistes en compétition, nouveau logo, billets et comment vivre la semaine du Festival en ville.', en: 'Sanremo Festival 2027: dates, nights, the Big names, the new logo, tickets and how to enjoy Festival week in town.' });
+---
+<Base lang={lang} title={title + ' | Lovesanremo'} description={descr} image="/img/art-festival.jpg" alternates={alternates} current="festival" jsonld={jsonld}>
+  <PageHead eyebrow={F.edition} title={L({ it: 'Il Festival di Sanremo 2027, da vivere in città.', fr: 'Le Festival de Sanremo 2027, à vivre en ville.', en: 'Sanremo Festival 2027, lived in town.' })} intro={L({ it: 'Cinque serate al Teatro Ariston, dal 16 al 20 febbraio 2027. Qui trovi date, programma, artisti in gara e tutto quello che serve per vivere la settimana del Festival a Sanremo e sulla Riviera dei Fiori.', fr: 'Cinq soirées au Théâtre Ariston, du 16 au 20 février 2027. Dates, programme, artistes en compétition et tout ce qu’il faut pour vivre la semaine du Festival à Sanremo et sur la Riviera des Fleurs.', en: 'Five nights at the Teatro Ariston, 16 to 20 February 2027. Dates, programme, the acts in competition and everything you need to enjoy Festival week in Sanremo and on the Riviera of Flowers.' })} crumbs={[['Lovesanremo', url(lang)], [title, '']]}>
+    {today < F.start && <p class="fs-count"><b>{days}</b> {L({ it: 'giorni alla prima serata', fr: 'jours avant la première soirée', en: 'days to the first night' })}</p>}
+  </PageHead>
+  <div class="wrap fs">
+    <section class="fs-facts">
+      {facts.map(([k, v]) => <div><span>{k}</span><b>{v}</b></div>)}
+    </section>
+
+    <section class="fs-sec" id="programma">
+      <div class="eyebrow">{L({ it: 'Il programma', fr: 'Le programme', en: 'The programme' })}</div>
+      <h2>{L({ it: 'Cinque serate, cinque appuntamenti', fr: 'Cinq soirées, cinq rendez-vous', en: 'Five nights, five moments' })}</h2>
+      <ol class="fs-nights">
+        {F.nights.map((n: any, i: number) => <li class={n.date < today ? 'past' : ''}><span class="n">{i + 1}</span><span class="dt">{d(n.date)}</span><span class="tx">{n[lang]}</span></li>)}
+      </ol>
+      <p class="fs-note">{L({ it: 'Ogni sera in diretta su Rai 1. Prima delle serate c’è il PrimaFestival con The Jackal, dopo arriva il ControFestival della Gialappa’s Band, che prende il posto del DopoFestival.', fr: 'Chaque soir en direct sur Rai 1. Avant les soirées, le PrimaFestival avec The Jackal ; après, le ControFestival de la Gialappa’s Band, qui remplace le DopoFestival.', en: 'Live on Rai 1 every night. Before each show comes the PrimaFestival with The Jackal; afterwards the Gialappa’s Band hosts the ControFestival, which replaces the DopoFestival.' })}</p>
+    </section>
+
+    <section class="fs-sec fs-two" id="big">
+      <div>
+        <div class="eyebrow">{L({ it: 'Gli artisti in gara', fr: 'Les artistes en compétition', en: 'The acts' })}</div>
+        <h2>{L({ it: 'I Big di Sanremo 77', fr: 'Les Big de Sanremo 77', en: 'The Big names of Sanremo 77' })}</h2>
+        {F.big.length ? (
+          <ul class="fs-big">{F.big.map((b: any) => <li><b>{b.artist}</b>{b.song && <span>{b.song}</span>}</li>)}</ul>
+        ) : (
+          <p>{L({ it: `I 23 Big vengono annunciati da Stefano De Martino ${d(F.bigAnnounce, { weekday: 'long', day: 'numeric', month: 'long' })} alle 21.30 su Rai 1, durante Sarà Sanremo dal Teatro del Casinò. La lista completa sarà qui subito dopo l’annuncio.`, fr: `Les 23 Big seront annoncés par Stefano De Martino le ${d(F.bigAnnounce, { weekday: 'long', day: 'numeric', month: 'long' })} à 21h30 sur Rai 1, pendant Sarà Sanremo au Théâtre du Casino. La liste complète sera ici juste après l’annonce.`, en: `Stefano De Martino announces the 23 Big names on ${d(F.bigAnnounce, { weekday: 'long', day: 'numeric', month: 'long' })} at 9.30 pm on Rai 1, during Sarà Sanremo at the Casino theatre. The full list will be here right after.` })}</p>
+        )}
+      </div>
+      <div class="fs-card">
+        <h3>Sanremo Giovani</h3>
+        <p>{L({ it: 'Quest’anno non c’è la categoria Nuove Proposte: il vincitore di Sanremo Giovani entra direttamente tra gli artisti in gara. I sei finalisti:', fr: 'Cette année, pas de catégorie Nuove Proposte : le vainqueur de Sanremo Giovani rejoint directement les artistes en compétition. Les six finalistes :', en: 'There is no Nuove Proposte category this year: the Sanremo Giovani winner joins the main competition. The six finalists:' })}</p>
+        <ul class="fs-tags">{F.giovani.map((g: string) => <li>{g}</li>)}</ul>
+      </div>
+    </section>
+
+    <section class="fs-sec fs-two" id="logo">
+      <div>
+        <div class="eyebrow">{L({ it: 'Il nuovo logo', fr: 'Le nouveau logo', en: 'The new logo' })}</div>
+        <h2>{L({ it: 'Sanremo 77, scritto a mano', fr: 'Sanremo 77, écrit à la main', en: 'Sanremo 77, written by hand' })}</h2>
+        <p>{L({ it: 'Il 9 dicembre Stefano De Martino ha presentato al Tg1 il logo della 77ª edizione. Lo firma l’artista visivo Marcello Maloberti, che lo ha disegnato a mano con un pennarello nero su carta bianca: una linea continua che parte dalla S, con la A trasformata in una stella. Per la prima volta il Festival si chiama con il numero dell’edizione, Sanremo 77, e la stessa grafia scritta a mano accompagnerà i nomi degli artisti e i titoli delle canzoni.', fr: 'Le 9 décembre, Stefano De Martino a présenté au Tg1 le logo de la 77e édition. Il est signé par l’artiste visuel Marcello Maloberti, qui l’a dessiné à la main au feutre noir sur papier blanc : une ligne continue qui part du S, avec le A transformé en étoile. Pour la première fois, le Festival porte le numéro de l’édition, Sanremo 77, et la même écriture manuscrite accompagnera les noms des artistes et les titres des chansons.', en: 'On 9 December Stefano De Martino unveiled the logo of the 77th edition on Tg1. It is by visual artist Marcello Maloberti, who drew it by hand in black marker on white paper: one continuous line starting from the S, with the A turned into a star. For the first time the Festival goes by its edition number, Sanremo 77, and the same handwriting will carry the artists’ names and song titles.' })}</p>
+      </div>
+      <div class="fs-card">
+        <h3>{L({ it: 'Biglietti', fr: 'Billets', en: 'Tickets' })}</h3>
+        <p>{L({ it: 'La preregistrazione per i biglietti apre a metà dicembre su una piattaforma dedicata della Rai. Prezzi e calendario di vendita non sono ancora stati annunciati: acquista solo dai canali ufficiali.', fr: 'La préinscription pour les billets ouvre mi-décembre sur une plateforme dédiée de la Rai. Les prix et le calendrier de vente n’ont pas encore été annoncés : achetez uniquement via les canaux officiels.', en: 'Ticket pre-registration opens in mid-December on a dedicated Rai platform. Prices and sale dates have not been announced yet: buy only through official channels.' })}</p>
+      </div>
+    </section>
+
+    {guides.length > 0 && (
+      <section class="fs-sec" id="vivere">
+        <div class="eyebrow">{L({ it: 'La settimana del Festival', fr: 'La semaine du Festival', en: 'Festival week' })}</div>
+        <h2>{L({ it: 'Come vivere Sanremo durante il Festival', fr: 'Vivre Sanremo pendant le Festival', en: 'Enjoying Sanremo during the Festival' })}</h2>
+        <div class="fs-grid">
+          {guides.map((a) => <a class="fs-art" href={url(lang, 'notizie', a.slug)}><img src={a.data.image} alt="" loading="lazy" width="640" height="360" /><span><b>{a.data.title}</b><small>{a.data.summary}</small></span></a>)}
+        </div>
+        <p class="fs-links"><a href={url(lang, 'esperienze')}>{L({ it: 'Dove dormire ed esperienze', fr: 'Où dormir et expériences', en: 'Stays and experiences' })} →</a> <a href={url(lang, 'eventi')}>{L({ it: 'Eventi in città', fr: 'Événements en ville', en: 'Events in town' })} →</a></p>
+      </section>
+    )}
+
+    {news.length > 0 && (
+      <section class="fs-sec" id="notizie">
+        <div class="eyebrow">{L({ it: 'Le ultime dal Festival', fr: 'Les dernières du Festival', en: 'Latest from the Festival' })}</div>
+        <h2>{L({ it: 'Notizie', fr: 'Actualités', en: 'News' })}</h2>
+        <ul class="fs-news">
+          {news.map((a) => <li><a href={url(lang, 'notizie', a.slug)}><span>{fmtDate(a.data.date.toISOString().slice(0, 10), lang, { day: 'numeric', month: 'short' })}</span><b>{a.data.title}</b></a></li>)}
+        </ul>
+      </section>
+    )}
+
+    <p class="fs-src">{L({ it: 'Lovesanremo non è collegato all’organizzazione del Festival. Fonti: ', fr: 'Lovesanremo n’est pas lié à l’organisation du Festival. Sources : ', en: 'Lovesanremo is not connected with the Festival organisers. Sources: ' })}{F.sources.map(([n, u]: any, i: number) => <>{i > 0 && ', '}<a href={u} target="_blank" rel="noopener">{n}</a></>)}.</p>
+  </div>
+  <Newsletter lang={lang} />
+</Base>
+<style>
+  .fs { padding-block: 8px 72px; }
+  .fs-count { margin-top: 18px; font-size: 15px; color: var(--grigio); }
+  .fs-count b { font-family: var(--display); font-size: 40px; color: var(--lampone); margin-right: 6px; vertical-align: -6px; }
+  .fs-facts { display: grid; grid-template-columns: repeat(4, 1fr); gap: 14px; margin-bottom: 56px; }
+  .fs-facts div { background: var(--carta); border: 1px solid var(--filo); border-radius: 16px; padding: 18px 20px; }
+  .fs-facts span { display: block; font-size: 12px; letter-spacing: .08em; text-transform: uppercase; color: var(--grigio); margin-bottom: 6px; }
+  .fs-facts b { font-family: var(--display); font-weight: 600; font-size: 19px; line-height: 1.25; }
+  .fs-sec { margin-bottom: 64px; }
+  .fs-sec h2 { font-family: var(--display); font-size: clamp(26px, 3vw, 36px); margin: 6px 0 18px; }
+  .fs-sec p { max-width: 760px; line-height: 1.6; }
+  .fs-nights { list-style: none; padding: 0; margin: 0; border-top: 1px solid var(--filo); }
+  .fs-nights li { display: grid; grid-template-columns: 44px 230px 1fr; gap: 14px; align-items: center; padding: 16px 0; border-bottom: 1px solid var(--filo); }
+  .fs-nights li.past { opacity: .5; }
+  .fs-nights .n { font-family: var(--display); font-size: 26px; color: var(--lampone); }
+  .fs-nights .dt { font-weight: 600; } .fs-nights .dt::first-letter { text-transform: uppercase; }
+  .fs-note { margin-top: 16px; color: var(--grigio); font-size: 15px; }
+  .fs-two { display: grid; grid-template-columns: 1.4fr 1fr; gap: 40px; align-items: start; }
+  .fs-card { background: var(--rosa); border-radius: 20px; padding: 24px 26px; }
+  .fs-card h3 { font-family: var(--display); font-size: 22px; margin: 0 0 10px; }
+  .fs-tags { list-style: none; padding: 0; margin: 14px 0 0; display: flex; flex-wrap: wrap; gap: 8px; }
+  .fs-tags li { background: var(--carta); border-radius: 999px; padding: 6px 14px; font-weight: 600; font-size: 14px; }
+  .fs-big { list-style: none; padding: 0; margin: 0; display: grid; grid-template-columns: repeat(2, 1fr); gap: 8px 24px; }
+  .fs-big li { padding: 10px 0; border-bottom: 1px solid var(--filo); }
+  .fs-big b { display: block; font-size: 17px; }
+  .fs-big span { color: var(--grigio); font-size: 14px; font-style: italic; }
+  .fs-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; }
+  .fs-art { display: flex; flex-direction: column; background: var(--carta); border: 1px solid var(--filo); border-radius: 18px; overflow: hidden; color: inherit; text-decoration: none; }
+  .fs-art img { width: 100%; height: 180px; object-fit: cover; }
+  .fs-art span { padding: 16px 18px 20px; display: flex; flex-direction: column; gap: 6px; }
+  .fs-art b { font-family: var(--display); font-size: 18px; line-height: 1.25; }
+  .fs-art small { color: var(--grigio); font-size: 14px; line-height: 1.45; }
+  .fs-links { display: flex; gap: 24px; margin-top: 18px; }
+  .fs-links a { color: var(--lampone); font-weight: 600; }
+  .fs-news { list-style: none; padding: 0; margin: 0; border-top: 1px solid var(--filo); }
+  .fs-news a { display: grid; grid-template-columns: 70px 1fr; gap: 14px; padding: 14px 0; border-bottom: 1px solid var(--filo); color: inherit; text-decoration: none; }
+  .fs-news span { color: var(--grigio); font-size: 14px; }
+  .fs-news a:hover b { color: var(--lampone); }
+  .fs-src { font-size: 13px; color: var(--grigio); }
+  @media (max-width: 860px) {
+    .fs-facts { grid-template-columns: 1fr 1fr; }
+    .fs-two, .fs-grid { grid-template-columns: 1fr; }
+    .fs-nights li { grid-template-columns: 36px 1fr; }
+    .fs-nights .tx { grid-column: 2; }
+    .fs-big { grid-template-columns: 1fr; }
+  }
+</style>

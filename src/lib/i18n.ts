@@ -4,9 +4,9 @@ export const DEFAULT_LANG: Lang = 'it';
 
 /** Nomi delle sezioni nell'URL, per lingua */
 export const ROUTES = {
-  it: { esperienze: 'esperienze', notizie: 'notizie', eventi: 'eventi', mercati: 'mercati', localita: 'localita', bike: 'in-bici', golf: 'golf', wedding: 'wedding', nightlife: 'by-night', partner: 'diventa-partner', chi: 'chi-siamo', privacy: 'privacy', crediti: 'crediti', network: 'il-network' },
-  fr: { esperienze: 'experiences', notizie: 'actualites', eventi: 'evenements', mercati: 'marches', localita: 'lieux', bike: 'a-velo', golf: 'golf', wedding: 'mariage', nightlife: 'by-night', partner: 'devenir-partenaire', chi: 'a-propos', privacy: 'confidentialite', crediti: 'credits', network: 'reseau' },
-  en: { esperienze: 'experiences', notizie: 'news', eventi: 'events', mercati: 'markets', localita: 'places', bike: 'by-bike', golf: 'golf', wedding: 'wedding', nightlife: 'by-night', partner: 'become-a-partner', chi: 'about', privacy: 'privacy', crediti: 'credits', network: 'network' },
+  it: { esperienze: 'esperienze', notizie: 'notizie', eventi: 'eventi', mercati: 'mercati', localita: 'localita', bike: 'in-bici', golf: 'golf', wedding: 'wedding', nightlife: 'by-night', partner: 'diventa-partner', chi: 'chi-siamo', privacy: 'privacy', crediti: 'crediti', network: 'il-network', festival: 'festival-di-sanremo' },
+  fr: { esperienze: 'experiences', notizie: 'actualites', eventi: 'evenements', mercati: 'marches', localita: 'lieux', bike: 'a-velo', golf: 'golf', wedding: 'mariage', nightlife: 'by-night', partner: 'devenir-partenaire', chi: 'a-propos', privacy: 'confidentialite', crediti: 'credits', network: 'reseau', festival: 'festival-de-sanremo' },
+  en: { esperienze: 'experiences', notizie: 'news', eventi: 'events', mercati: 'markets', localita: 'places', bike: 'by-bike', golf: 'golf', wedding: 'wedding', nightlife: 'by-night', partner: 'become-a-partner', chi: 'about', privacy: 'privacy', crediti: 'credits', network: 'network', festival: 'sanremo-festival' },
 } as const;
 export type Section = keyof (typeof ROUTES)['it'];
 
