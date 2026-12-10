@@ -2,14 +2,30 @@
 import Base from '../layouts/Base.astro';
 import PageHead from '../components/PageHead.astro';
 import { url, type Lang } from '../lib/i18n';
-import { settings } from '../lib/data';
-interface Props { lang: Lang; alternates: Record<Lang, string>; title: string; body: string[]; noindex?: boolean }
-const { lang, alternates, title, body, noindex } = Astro.props;
+import { settings, fmtDate } from '../lib/data';
+import P from '../data/press.json';
+interface Props { lang: Lang; alternates: Record<Lang, string>; title: string; body: string[]; noindex?: boolean; press?: boolean }
+const { lang, alternates, title, body, noindex, press } = Astro.props;
+const PH = { it: 'Dicono di noi', fr: 'Ils parlent de nous', en: 'In the press' }[lang];
 ---
 <Base lang={lang} title={title} alternates={alternates} noindex={noindex}>
   <PageHead title={title} crumbs={[['Lovesanremo', url(lang)], [title, '']]} />
   <div class="simple wrap prose">
     {body.map((p) => <p>{p}</p>)}
     <p><a href={'mailto:' + settings.contactEmail}>{settings.contactEmail}</a></p>
+    {press && P.press.length > 0 && (
+      <section class="press" id="stampa">
+        <h2>{PH}</h2>
+        <ul>{P.press.map((x) => <li><a href={x.url} target="_blank" rel="noopener"><span>{x.outlet} · {fmtDate(x.date, lang, { day: 'numeric', month: 'long', year: 'numeric' })}</span><b>{x.title}</b></a></li>)}</ul>
+      </section>
+    )}
   </div>
+<style>
+  .press { margin-top: 48px; }
+  .press ul { list-style: none; padding: 0; margin: 16px 0 0; border-top: 1px solid var(--filo); }
+  .press a { display: block; padding: 16px 0; border-bottom: 1px solid var(--filo); text-decoration: none; color: inherit; }
+  .press span { display: block; font-size: 13px; color: var(--grigio); margin-bottom: 4px; }
+  .press b { font-family: var(--display); font-weight: 600; font-size: 19px; line-height: 1.3; }
+  .press a:hover b { color: var(--lampone); }
+</style>
 </Base>

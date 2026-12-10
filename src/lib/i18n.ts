@@ -140,7 +140,7 @@ const it = {
   about: {
     title: 'Chi siamo',
     body: [
-      'Lovesanremo è un portale dedicato a Sanremo e alla Riviera dei Fiori: Bordighera, Ospedaletti, Ventimiglia, Arma di Taggia, Imperia e i borghi dell’entroterra. Fa parte del network di Lovegarda, il portale del Lago di Garda.',
+      'Lovesanremo è un portale dedicato a Sanremo e alla Riviera dei Fiori: Bordighera, Ospedaletti, Ventimiglia, Arma di Taggia, Imperia e i borghi dell’entroterra. Fa parte di The Love Network, 24 portali turistici in Italia e in Europa.',
       'Raccogliamo ogni giorno eventi, sagre e mercati dai siti ufficiali dei comuni e degli enti turistici, segnaliamo attività della zona e scriviamo guide in italiano, francese e inglese per chi la Riviera la vuole vivere davvero.',
       'Non siamo un ente pubblico né un consorzio turistico, e non siamo collegati all’organizzazione del Festival: i contenuti sponsorizzati sono sempre segnalati come tali.',
     ],
@@ -245,7 +245,7 @@ const fr: Dict = {
   about: {
     title: 'À propos',
     body: [
-      'Lovesanremo est un portail consacré à Sanremo et à la Riviera des Fleurs : Bordighera, Ospedaletti, Vintimille, Arma di Taggia, Imperia et les villages de l’arrière-pays. Il fait partie du réseau Lovegarda, le portail du lac de Garde.',
+      'Lovesanremo est un portail consacré à Sanremo et à la Riviera des Fleurs : Bordighera, Ospedaletti, Vintimille, Arma di Taggia, Imperia et les villages de l’arrière-pays. Il fait partie de The Love Network, 24 portails touristiques en Italie et en Europe.',
       'Chaque jour, nous rassemblons fêtes, marchés et événements depuis les sites officiels des communes et des offices de tourisme, présentons les professionnels du secteur et écrivons des guides en italien, français et anglais pour ceux qui veulent vraiment vivre la Riviera.',
       'Nous ne sommes ni un organisme public ni un office de tourisme, et nous ne sommes pas liés à l’organisation du Festival : les contenus sponsorisés sont toujours signalés comme tels.',
     ],
@@ -348,7 +348,7 @@ const en: Dict = {
   about: {
     title: 'About',
     body: [
-      'Lovesanremo is a guide to Sanremo and the Riviera of Flowers: Bordighera, Ospedaletti, Ventimiglia, Arma di Taggia, Imperia and the hill villages. It is part of the Lovegarda network, the Lake Garda portal.',
+      'Lovesanremo is a guide to Sanremo and the Riviera of Flowers: Bordighera, Ospedaletti, Ventimiglia, Arma di Taggia, Imperia and the hill villages. It is part of The Love Network, 24 travel portals in Italy and Europe.',
       'Every day we collect festivals, markets and events from the official municipal and tourist board websites, feature local businesses and write guides in Italian, French and English for people who want to truly live the Riviera.',
       'We are neither a public body nor a tourist board, and we are not connected with the organisers of the Festival: sponsored content is always labelled as such.',
     ],

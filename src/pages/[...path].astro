@@ -58,7 +58,7 @@ const T = t(lang);
 {view === 'bike' && <Bike lang={lang} alternates={alternates} />}
 {view === 'bikeroute' && <BikeRoute lang={lang} r={entry} alternates={alternates} />}
 {view === 'partner' && <Partner lang={lang} alternates={alternates} />}
-{view === 'chi' && <Simple lang={lang} alternates={alternates} title={T.about.title} body={T.about.body} />}
+{view === 'chi' && <Simple lang={lang} alternates={alternates} title={T.about.title} body={T.about.body} press />}
 {view === 'privacy' && <Simple lang={lang} alternates={alternates} title={T.privacy.title} body={T.privacy.body} />}
 {(view === 'wedding' || view === 'nightlife') && <Directory lang={lang} d={view} alternates={alternates} />}
 {view === 'diritem' && <DirectoryItem lang={lang} d={d} i={entry} alternates={alternates} />}
