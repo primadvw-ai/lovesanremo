@@ -1,31 +1,31 @@
 {
- "updated": "2026-12-11T01:37:17.186Z",
+ "updated": "2026-12-12T01:35:26.440Z",
  "points": [
   {
    "id": "sanremo",
    "name": "Sanremo",
    "lat": 43.8159,
    "lon": 7.7761,
-   "temp": 8.7,
+   "temp": 11.2,
    "code": 0,
-   "wind": 8.8,
-   "gust": 16.2,
-   "dir": 351,
+   "wind": 14,
+   "gust": 25.2,
+   "dir": 348,
    "dirName": "N",
-   "time": "2026-12-11T02:30"
+   "time": "2026-12-12T02:30"
   },
   {
    "id": "bordighera",
    "name": "Bordighera",
    "lat": 43.7806,
    "lon": 7.6722,
-   "temp": 7.8,
+   "temp": 8.5,
    "code": 0,
-   "wind": 10.2,
-   "gust": 18,
-   "dir": 10,
+   "wind": 11.4,
+   "gust": 23,
+   "dir": 13,
    "dirName": "N",
-   "time": "2026-12-11T02:30"
+   "time": "2026-12-12T02:30"
   }
  ]
 }
