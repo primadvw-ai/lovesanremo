@@ -22,7 +22,7 @@ const facts = [
   [L({ it: 'Quando', fr: 'Quand', en: 'When' }), L({ it: 'dal 16 al 20 febbraio 2027', fr: 'du 16 au 20 février 2027', en: '16 to 20 February 2027' })],
   [L({ it: 'Dove', fr: 'Où', en: 'Where' }), L({ it: 'Teatro Ariston, corso Matteotti', fr: 'Théâtre Ariston, corso Matteotti', en: 'Teatro Ariston, corso Matteotti' })],
   [L({ it: 'Conduzione e direzione artistica', fr: 'Présentation et direction artistique', en: 'Host and artistic director' }), 'Stefano De Martino'],
-  [L({ it: 'In gara', fr: 'En compétition', en: 'In competition' }), L({ it: '24 artisti: 23 Big e il vincitore di Sanremo Giovani', fr: '24 artistes : 23 Big et le vainqueur de Sanremo Giovani', en: '24 acts: 23 Big names and the Sanremo Giovani winner' })],
+  [L({ it: 'In gara', fr: 'En compétition', en: 'In competition' }), L({ it: '25 artisti: 23 Big e i due vincitori ex aequo di Sanremo Giovani', fr: '25 artistes : 23 Big et les deux vainqueurs ex aequo de Sanremo Giovani', en: '25 acts: 23 Big names and the two joint winners of Sanremo Giovani' })],
 ];
 const jsonld = [crumbs([{ name: 'Lovesanremo', url: url(lang) }, { name: title, url: alternates[lang] }]), {
   '@context': 'https://schema.org', '@type': 'MusicEvent', name: 'Sanremo 77 · Festival della canzone italiana', startDate: F.start, endDate: F.end, eventStatus: 'https://schema.org/EventScheduled', eventAttendanceMode: 'https://schema.org/OfflineEventAttendanceMode',
@@ -54,14 +54,17 @@ const descr = L({ it: 'Festival di Sanremo 2027: date, serate, Big in gara, il n
         <div class="eyebrow">{L({ it: 'Gli artisti in gara', fr: 'Les artistes en compétition', en: 'The acts' })}</div>
         <h2>{L({ it: 'I Big di Sanremo 77', fr: 'Les Big de Sanremo 77', en: 'The Big names of Sanremo 77' })}</h2>
         {F.big.length ? (
-          <ul class="fs-big">{F.big.map((b: any) => <li><b>{b.artist}</b>{b.song && <span>{b.song}</span>}</li>)}</ul>
+          <>
+          <p>{L({ it: 'Annunciati da Stefano De Martino l’11 dicembre durante Sarà Sanremo, su Rai 1. Quest’anno gli artisti in gara sono 25: ai 23 Big si aggiungono i due vincitori a pari merito di Sanremo Giovani.', fr: 'Annoncés par Stefano De Martino le 11 décembre pendant Sarà Sanremo, sur Rai 1. Cette année, 25 artistes sont en compétition : aux 23 Big s’ajoutent les deux vainqueurs ex aequo de Sanremo Giovani.', en: 'Announced by Stefano De Martino on 11 December during Sarà Sanremo on Rai 1. This year 25 acts compete: the 23 Big names plus the two joint winners of Sanremo Giovani.' })}</p>
+          <ul class="fs-big">{F.big.map((b: any) => <li><b>{b.artist}</b>{b.song && <span>{b.song}</span>}{b.giovani && <em class="fs-gv">Sanremo Giovani</em>}</li>)}</ul>
+          </>
         ) : (
           <p>{L({ it: `I 23 Big vengono annunciati da Stefano De Martino ${d(F.bigAnnounce, { weekday: 'long', day: 'numeric', month: 'long' })} alle 21.30 su Rai 1, durante Sarà Sanremo dal Teatro del Casinò. La lista completa sarà qui subito dopo l’annuncio.`, fr: `Les 23 Big seront annoncés par Stefano De Martino le ${d(F.bigAnnounce, { weekday: 'long', day: 'numeric', month: 'long' })} à 21h30 sur Rai 1, pendant Sarà Sanremo au Théâtre du Casino. La liste complète sera ici juste après l’annonce.`, en: `Stefano De Martino announces the 23 Big names on ${d(F.bigAnnounce, { weekday: 'long', day: 'numeric', month: 'long' })} at 9.30 pm on Rai 1, during Sarà Sanremo at the Casino theatre. The full list will be here right after.` })}</p>
         )}
       </div>
       <div class="fs-card">
         <h3>Sanremo Giovani</h3>
-        <p>{L({ it: 'Quest’anno non c’è la categoria Nuove Proposte: il vincitore di Sanremo Giovani entra direttamente tra gli artisti in gara. I sei finalisti:', fr: 'Cette année, pas de catégorie Nuove Proposte : le vainqueur de Sanremo Giovani rejoint directement les artistes en compétition. Les six finalistes :', en: 'There is no Nuove Proposte category this year: the Sanremo Giovani winner joins the main competition. The six finalists:' })}</p>
+        <p>{L({ it: 'Quest’anno non c’è la categoria Nuove Proposte: chi vince Sanremo Giovani entra direttamente tra gli artisti in gara. A Sarà Sanremo Primogenito e Santamarea sono arrivati primi a pari merito e saranno entrambi all’Ariston, con due canzoni nuove. I sei finalisti:', fr: 'Cette année, pas de catégorie Nuove Proposte : le vainqueur de Sanremo Giovani rejoint directement les artistes en compétition. À Sarà Sanremo, Primogenito et Santamarea sont arrivés premiers ex aequo et seront tous deux à l’Ariston, avec deux nouvelles chansons. Les six finalistes :', en: 'There is no Nuove Proposte category this year: the Sanremo Giovani winner joins the main competition. At Sarà Sanremo, Primogenito and Santamarea tied for first place, so both will be at the Ariston with new songs. The six finalists:' })}</p>
         <ul class="fs-tags">{F.giovani.map((g: string) => <li>{g}</li>)}</ul>
       </div>
     </section>
@@ -156,6 +159,7 @@ const descr = L({ it: 'Festival di Sanremo 2027: date, serate, Big in gara, il n
   .fs-big li { padding: 10px 0; border-bottom: 1px solid var(--filo); }
   .fs-big b { display: block; font-size: 17px; }
   .fs-big span { color: var(--grigio); font-size: 14px; font-style: italic; }
+  .fs-big .fs-gv { display: inline-block; margin-left: 8px; font-style: normal; font-size: 11px; letter-spacing: .08em; text-transform: uppercase; color: var(--lampone, #AD1F42); }
   .fs-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; }
   .fs-art { display: flex; flex-direction: column; background: var(--carta); border: 1px solid var(--filo); border-radius: 18px; overflow: hidden; color: inherit; text-decoration: none; }
   .fs-art img { width: 100%; height: 180px; object-fit: cover; }

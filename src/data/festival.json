@@ -4,7 +4,110 @@
  "start": "2027-02-16",
  "end": "2027-02-20",
  "bigAnnounce": "2026-12-11",
- "big": [],
+ "big": [
+  {
+   "artist": "Salmo",
+   "song": "Non volevo"
+  },
+  {
+   "artist": "Emma",
+   "song": "Sempre sempre"
+  },
+  {
+   "artist": "Loredana Bertè",
+   "song": "Primafila"
+  },
+  {
+   "artist": "Centomilacarie",
+   "song": "Felici con poco"
+  },
+  {
+   "artist": "Gaia",
+   "song": "Bonita"
+  },
+  {
+   "artist": "Tamango",
+   "song": "Canzone per il festival della canzone"
+  },
+  {
+   "artist": "Annalisa",
+   "song": "Anna ti sei fatta male"
+  },
+  {
+   "artist": "Fresh Mula",
+   "song": "Grazie al cielo"
+  },
+  {
+   "artist": "Paola & Chiara",
+   "song": "Dov’è l’amore?"
+  },
+  {
+   "artist": "Alfa",
+   "song": "Milleuno"
+  },
+  {
+   "artist": "Sarah Toscano",
+   "song": "Si vive di notte"
+  },
+  {
+   "artist": "Ghali",
+   "song": "Utopia"
+  },
+  {
+   "artist": "California",
+   "song": "Disinnamorarsi"
+  },
+  {
+   "artist": "Tananai",
+   "song": "Cara killer"
+  },
+  {
+   "artist": "Emma Nolde",
+   "song": "Faremo più paura di loro"
+  },
+  {
+   "artist": "Settembre",
+   "song": "Forse mai, respiro"
+  },
+  {
+   "artist": "Jalisse",
+   "song": "Dai e dai"
+  },
+  {
+   "artist": "Rose Villain",
+   "song": "Il meteo dà sole ma io vedo solo precipitazioni all’orizzonte"
+  },
+  {
+   "artist": "22Simba",
+   "song": "Il vento"
+  },
+  {
+   "artist": "The Kolors",
+   "song": "Tra di noi"
+  },
+  {
+   "artist": "Diodato",
+   "song": "È stato bellissimo"
+  },
+  {
+   "artist": "Lumiero",
+   "song": "Ridere"
+  },
+  {
+   "artist": "Achille Lauro",
+   "song": "Finché esistono le stelle"
+  },
+  {
+   "artist": "Primogenito",
+   "song": "Una carezza a mano chiusa",
+   "giovani": true
+  },
+  {
+   "artist": "Santamarea",
+   "song": "Chiamami temporale",
+   "giovani": true
+  }
+ ],
  "giovani": [
   "Petit",
   "Santamarea",
@@ -61,6 +164,18 @@
   [
    "Revenews",
    "https://www.revenews.it/arte/2026/12/09/sanremo-2027-marcello-maloberti-logo-grafica"
+  ],
+  [
+   "TvBlog",
+   "https://www.tvblog.it/post/sanremo-2027-svelati-i-cantanti-in-gara-e-i-titoli-delle-canzoni-lelenco-completo-dei-23-big"
+  ],
+  [
+   "BadTaste",
+   "https://www.badtaste.it/articoli/sorpresa-a-sanremo-2027-i-big-saranno-25-lelenco-completo-salmo-achille-lauro-jalisse-e-gli-altri"
+  ],
+  [
+   "Marche Notizie",
+   "https://www.marchenotizie.it/sanremo-2027-cantanti-canzoni-festival-25-big/2026/12/12/158043/"
   ]
  ]
 }
