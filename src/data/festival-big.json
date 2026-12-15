@@ -1,0 +1,437 @@
+[
+ {
+  "slug": "salmo",
+  "artist": "Salmo",
+  "song": "Non volevo",
+  "last": "Esordio",
+  "photo": "/img/festival/salmo.jpg",
+  "credit": {
+   "file": "Salmo_(13267007173).jpg",
+   "author": "Stefano",
+   "lic": "CC BY-SA 2.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Salmo_(13267007173).jpg"
+  },
+  "bio": {
+   "it": "Maurizio Pisciottu, nato a Olbia nel 1984, è uno dei nomi più forti del rap italiano: un suono hardcore che mescola hip hop, metal ed elettronica. Album come Midnite, primo in classifica nel 2013, e Hellvisback lo hanno portato ai palazzetti. All'Ariston era già passato da ospite nel 2023: questa è la sua prima volta in gara.",
+   "fr": "Maurizio Pisciottu, né à Olbia en 1984, est l'une des voix les plus fortes du rap italien : un son hardcore qui mêle hip-hop, metal et électronique. Des albums comme Midnite, numéro un en 2013, et Hellvisback l'ont mené dans les grandes salles. Invité à l'Ariston en 2023, il concourt pour la première fois.",
+   "en": "Maurizio Pisciottu, born in Olbia in 1984, is one of the biggest names in Italian rap, with a hardcore sound that mixes hip hop, metal and electronics. Albums such as Midnite, a number one in 2013, and Hellvisback took him to the arenas. He appeared at the Ariston as a guest in 2023; this is his first time in competition."
+  },
+  "giovani": false
+ },
+ {
+  "slug": "emma",
+  "artist": "Emma",
+  "song": "Sempre sempre",
+  "last": "2024",
+  "photo": "/img/festival/emma.jpg",
+  "credit": {
+   "file": "Emma_(Oct_2023)_(cropped).png",
+   "author": "Funweek.it",
+   "lic": "CC BY 3.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Emma_(Oct_2023)_(cropped).png"
+  },
+  "bio": {
+   "it": "Emmanuela Marrone, fiorentina, classe 1984. Esplode vincendo Amici nel 2010, l'anno dopo è seconda a Sanremo con i Modà in Arriverà e nel 2012 vince il Festival con Non è l'inferno. Nel 2014 rappresenta l'Italia all'Eurovision con La mia città. Torna in gara dopo il 2024.",
+   "fr": "Emmanuela Marrone, née à Florence en 1984. Révélée par sa victoire à Amici en 2010, elle termine deuxième à Sanremo l'année suivante avec Modà (Arriverà) et remporte le Festival en 2012 avec Non è l'inferno. En 2014, elle représente l'Italie à l'Eurovision avec La mia città. Elle revient en compétition après 2024.",
+   "en": "Emmanuela Marrone, born in Florence in 1984. She broke through by winning Amici in 2010, came second at Sanremo the following year with Modà on Arriverà and won the Festival in 2012 with Non è l'inferno. In 2014 she represented Italy at Eurovision with La mia città. She is back in competition after 2024."
+  },
+  "giovani": false
+ },
+ {
+  "slug": "loredana-berte",
+  "artist": "Loredana Bertè",
+  "song": "Primafila",
+  "last": "2024",
+  "photo": "/img/festival/loredana-berte.jpg",
+  "credit": {
+   "file": "Loredana_Bertè_Sanremo_2019.png",
+   "author": "Radio Bruno",
+   "lic": "CC BY 3.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Loredana_Bertè_Sanremo_2019.png"
+  },
+  "bio": {
+   "it": "Nata a Bagnara Calabra nel 1950, è una delle voci più riconoscibili della musica italiana: Sei bellissima, E la luna bussò, Non sono una signora. Il Festival lo conosce come pochi, con oltre dieci partecipazioni. Nel 2019 il pubblico dell'Ariston la premia, nel 2024 vince il Premio della Critica Mia Martini con Pazza.",
+   "fr": "Née à Bagnara Calabra en 1950, c'est l'une des voix les plus reconnaissables de la chanson italienne : Sei bellissima, E la luna bussò, Non sono una signora. Elle connaît le Festival comme peu d'autres, avec plus de dix participations. En 2024, elle reçoit le Prix de la critique Mia Martini pour Pazza.",
+   "en": "Born in Bagnara Calabra in 1950, she is one of the most recognisable voices in Italian music: Sei bellissima, E la luna bussò, Non sono una signora. Few know the Festival as well, with more than ten appearances. In 2024 she won the Mia Martini Critics' Award with Pazza."
+  },
+  "giovani": false
+ },
+ {
+  "slug": "centomilacarie",
+  "artist": "Centomilacarie",
+  "song": "Felici con poco",
+  "last": "Esordio",
+  "photo": null,
+  "credit": null,
+  "bio": {
+   "it": "Dietro il nome c'è Simone Colamussi, cantautore nato a Varese nel 2004. Dopo l'EP Neanche anch'io e singoli come Notte vodka, nel 2025 è uscito il suo primo album, Io nessuno. All'Ariston arriva al debutto.",
+   "fr": "Derrière ce nom se cache Simone Colamussi, auteur-compositeur né à Varèse en 2004. Après l'EP Neanche anch'io et des singles comme Notte vodka, il a publié en 2025 son premier album, Io nessuno. Il fait ses débuts à l'Ariston.",
+   "en": "The name belongs to Simone Colamussi, a singer-songwriter born in Varese in 2004. After the EP Neanche anch'io and singles such as Notte vodka, he released his first album, Io nessuno, in 2025. He makes his Ariston debut."
+  },
+  "giovani": false
+ },
+ {
+  "slug": "gaia",
+  "artist": "Gaia",
+  "song": "Bonita",
+  "last": "2025",
+  "photo": "/img/festival/gaia.jpg",
+  "credit": {
+   "file": "Gaia_(Feb_2025).png",
+   "author": "Radio Bruno",
+   "lic": "CC BY 3.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Gaia_(Feb_2025).png"
+  },
+  "bio": {
+   "it": "Gaia Gozzi, nata a Guastalla nel 1997, italo-brasiliana. Seconda a X Factor nel 2016, vince Amici nel 2020. Il suo pop guarda all'America Latina: Chega, Coco Chanel e Sesso e samba con Tony Effe, primo in classifica. In gara a Sanremo nel 2021 e nel 2025.",
+   "fr": "Gaia Gozzi, née à Guastalla en 1997, italo-brésilienne. Deuxième de X Factor en 2016, elle remporte Amici en 2020. Sa pop regarde vers l'Amérique latine : Chega, Coco Chanel et Sesso e samba avec Tony Effe, numéro un des ventes. En compétition à Sanremo en 2021 et 2025.",
+   "en": "Gaia Gozzi, born in Guastalla in 1997, is Italian-Brazilian. Runner-up on X Factor in 2016, she won Amici in 2020. Her pop looks to Latin America: Chega, Coco Chanel and Sesso e samba with Tony Effe, a number one. She competed at Sanremo in 2021 and 2025."
+  },
+  "giovani": false
+ },
+ {
+  "slug": "tamango",
+  "artist": "Tamango",
+  "song": "Canzone per il festival della canzone",
+  "last": "Esordio",
+  "photo": null,
+  "credit": null,
+  "bio": {
+   "it": "Uno dei nomi nuovi del cast: Tamango debutta al Festival con un titolo che è già una dichiarazione d'intenti, Canzone per il festival della canzone.",
+   "fr": "L'un des nouveaux noms de l'affiche : Tamango fait ses débuts au Festival avec un titre qui sonne comme un manifeste, Canzone per il festival della canzone.",
+   "en": "One of the new names in the line-up: Tamango makes a Festival debut with a title that reads like a statement of intent, Canzone per il festival della canzone."
+  },
+  "giovani": false
+ },
+ {
+  "slug": "annalisa",
+  "artist": "Annalisa",
+  "song": "Anna ti sei fatta male",
+  "last": "2024",
+  "photo": "/img/festival/annalisa.jpg",
+  "credit": {
+   "file": "Annalisa_(Aug_2023).png",
+   "author": "Locomotive Jazz Festival",
+   "lic": "CC BY 3.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Annalisa_(Aug_2023).png"
+  },
+  "bio": {
+   "it": "Annalisa Scarrone, savonese, classe 1985. Esce da Amici e debutta all'Ariston nel 2013 con Scintille. Da allora è diventata la regina del pop italiano: terza nel 2018 con Il mondo prima di te e di nuovo terza nel 2024 con Sinceramente.",
+   "fr": "Annalisa Scarrone, née à Savone en 1985. Issue d'Amici, elle débute à l'Ariston en 2013 avec Scintille. Elle est depuis devenue la reine de la pop italienne : troisième en 2018 avec Il mondo prima di te et de nouveau troisième en 2024 avec Sinceramente.",
+   "en": "Annalisa Scarrone, from Savona, born in 1985. A former Amici contestant, she made her Ariston debut in 2013 with Scintille. She has since become the queen of Italian pop: third in 2018 with Il mondo prima di te and third again in 2024 with Sinceramente."
+  },
+  "giovani": false
+ },
+ {
+  "slug": "fresh-mula",
+  "artist": "Fresh Mula",
+  "song": "Grazie al cielo",
+  "last": "Esordio",
+  "photo": null,
+  "credit": null,
+  "bio": {
+   "it": "Omar Gueye, nato a Treviglio nel 1998, rapper di origini senegalesi. Porta all'Ariston per la prima volta il suo rap con Grazie al cielo, scritta da lui.",
+   "fr": "Omar Gueye, né à Treviglio en 1998, rappeur d'origine sénégalaise. Il apporte pour la première fois son rap à l'Ariston avec Grazie al cielo, qu'il a écrite.",
+   "en": "Omar Gueye, born in Treviglio in 1998, is a rapper of Senegalese descent. He brings his rap to the Ariston for the first time with Grazie al cielo, which he wrote himself."
+  },
+  "giovani": false
+ },
+ {
+  "slug": "paola-e-chiara",
+  "artist": "Paola & Chiara",
+  "song": "Dov’è l’amore?",
+  "last": "2023",
+  "photo": null,
+  "credit": null,
+  "bio": {
+   "it": "Le sorelle Paola e Chiara Iezzi, milanesi, partono come coriste degli 883 e vincono le Nuove Proposte di Sanremo nel 1997 con Amici come prima. Nel 2000 Vamos a bailar diventa l'estate italiana. Dopo lo stop, il ritorno nel 2023 con Furore, un tormentone.",
+   "fr": "Les sœurs milanaises Paola et Chiara Iezzi débutent comme choristes du groupe 883 et remportent les Nuove Proposte de Sanremo en 1997 avec Amici come prima. En 2000, Vamos a bailar devient le tube de l'été. Après une pause, elles reviennent en 2023 avec Furore.",
+   "en": "Milan sisters Paola and Chiara Iezzi started as backing singers for 883 and won Sanremo's Nuove Proposte in 1997 with Amici come prima. In 2000 Vamos a bailar became the song of the Italian summer. After a break, they returned in 2023 with the hit Furore."
+  },
+  "giovani": false
+ },
+ {
+  "slug": "alfa",
+  "artist": "Alfa",
+  "song": "Milleuno",
+  "last": "2024",
+  "photo": "/img/festival/alfa.jpg",
+  "credit": {
+   "file": "Alfa_Radio_Bruno_2024.jpg",
+   "author": "Radio Bruno",
+   "lic": "CC BY 3.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Alfa_Radio_Bruno_2024.jpg"
+  },
+  "bio": {
+   "it": "Andrea De Filippi, genovese, nato nel 2000. Cantautore e rapper cresciuto sul web, ha firmato successi come Cin cin e Bellissimissima e ha portato Il filo rosso al primo posto in classifica. Al Festival 2024 con Vai! ha duettato con Roberto Vecchioni nella serata cover.",
+   "fr": "Andrea De Filippi, né à Gênes en 2000. Auteur-compositeur et rappeur révélé sur internet, il signe des succès comme Cin cin et Bellissimissima, et Il filo rosso est numéro un des ventes. Au Festival 2024, avec Vai!, il a chanté en duo avec Roberto Vecchioni lors de la soirée des reprises.",
+   "en": "Andrea De Filippi, from Genoa, born in 2000. A singer-songwriter and rapper who grew up online, he wrote hits such as Cin cin and Bellissimissima and took Il filo rosso to number one. At the 2024 Festival, with Vai!, he duetted with Roberto Vecchioni on covers night."
+  },
+  "giovani": false
+ },
+ {
+  "slug": "sarah-toscano",
+  "artist": "Sarah Toscano",
+  "song": "Si vive di notte",
+  "last": "2025",
+  "photo": "/img/festival/sarah-toscano.jpg",
+  "credit": {
+   "file": "Sarah_Toscano_(Mondovì_-_August_2025_-_1)_(cropped).webp",
+   "author": "Samuele Silva",
+   "lic": "CC BY-SA 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Sarah_Toscano_(Mondovì_-_August_2025_-_1)_(cropped).webp"
+  },
+  "bio": {
+   "it": "Nata a Vigevano nel 2006, vince Amici nel 2024 e l'anno dopo è già all'Ariston con Amarcord. Il suo è un pop ballabile, giovane e diretto: con Si vive di notte torna al Festival per la seconda volta.",
+   "fr": "Née à Vigevano en 2006, elle remporte Amici en 2024 et dès l'année suivante elle est à l'Ariston avec Amarcord. Sa pop est dansante, jeune et directe : avec Si vive di notte, elle revient au Festival pour la deuxième fois.",
+   "en": "Born in Vigevano in 2006, she won Amici in 2024 and was at the Ariston the very next year with Amarcord. Her pop is danceable, young and direct: with Si vive di notte she returns to the Festival for a second time."
+  },
+  "giovani": false
+ },
+ {
+  "slug": "ghali",
+  "artist": "Ghali",
+  "song": "Utopia",
+  "last": "2024",
+  "photo": "/img/festival/ghali.jpg",
+  "credit": {
+   "file": "Ghali_(Feb_2024)_(cropped).png",
+   "author": "Radio Bruno",
+   "lic": "CC BY 3.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Ghali_(Feb_2024)_(cropped).png"
+  },
+  "bio": {
+   "it": "Ghali Amdouni, nato a Milano nel 1993 da genitori tunisini, è il rapper che ha cambiato il linguaggio della musica pop italiana. Al Festival 2024 è arrivato quarto con Casa mia. Torna con Utopia.",
+   "fr": "Ghali Amdouni, né à Milan en 1993 de parents tunisiens, est le rappeur qui a changé le langage de la pop italienne. Au Festival 2024, il a terminé quatrième avec Casa mia. Il revient avec Utopia.",
+   "en": "Ghali Amdouni, born in Milan in 1993 to Tunisian parents, is the rapper who changed the language of Italian pop. He came fourth at the 2024 Festival with Casa mia and returns with Utopia."
+  },
+  "giovani": false
+ },
+ {
+  "slug": "california",
+  "artist": "California",
+  "song": "Disinnamorarsi",
+  "last": "2025",
+  "photo": "/img/festival/california.jpg",
+  "credit": {
+   "file": "Francesca_Mesiano,_pseudonimo_California,_con_i_Coma_Cose_nel_2025.png",
+   "author": "Radio Bruno",
+   "lic": "CC BY 3.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Francesca_Mesiano,_pseudonimo_California,_con_i_Coma_Cose_nel_2025.png"
+  },
+  "bio": {
+   "it": "È Francesca Mesiano, nata a Pordenone nel 1989, cantautrice e dj. Il pubblico la conosce come metà dei Coma_Cose con Fausto Lama, con cui è stata all'Ariston tre volte, l'ultima nel 2025. Ora arriva da solista con Disinnamorarsi.",
+   "fr": "C'est Francesca Mesiano, née à Pordenone en 1989, autrice-compositrice et DJ. Le public la connaît comme moitié des Coma_Cose avec Fausto Lama, avec qui elle est venue trois fois à l'Ariston, la dernière en 2025. Elle se présente désormais en solo avec Disinnamorarsi.",
+   "en": "She is Francesca Mesiano, born in Pordenone in 1989, a singer-songwriter and DJ. Audiences know her as one half of Coma_Cose with Fausto Lama, with whom she played the Ariston three times, most recently in 2025. Now she arrives solo with Disinnamorarsi."
+  },
+  "giovani": false
+ },
+ {
+  "slug": "tananai",
+  "artist": "Tananai",
+  "song": "Cara killer",
+  "last": "2023",
+  "photo": "/img/festival/tananai.jpg",
+  "credit": {
+   "file": "Tananai_(Feb_2023)_(cropped).png",
+   "author": "Radio Bruno",
+   "lic": "CC BY 3.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Tananai_(Feb_2023)_(cropped).png"
+  },
+  "bio": {
+   "it": "Alberto Cotta Ramusino, milanese, classe 1995. Ultimo nel 2022 con Sesso occasionale, che però diventa un successo, quinto nel 2023 con Tango. Nel mezzo La dolce vita con Fedez e Mara Sattei e Storie brevi con Annalisa. Torna con Cara killer.",
+   "fr": "Alberto Cotta Ramusino, né à Milan en 1995. Dernier en 2022 avec Sesso occasionale, qui devient pourtant un tube, cinquième en 2023 avec Tango. Entre-temps, La dolce vita avec Fedez et Mara Sattei et Storie brevi avec Annalisa. Il revient avec Cara killer.",
+   "en": "Alberto Cotta Ramusino, from Milan, born in 1995. Last in 2022 with Sesso occasionale, which still became a hit, and fifth in 2023 with Tango. In between came La dolce vita with Fedez and Mara Sattei and Storie brevi with Annalisa. He returns with Cara killer."
+  },
+  "giovani": false
+ },
+ {
+  "slug": "emma-nolde",
+  "artist": "Emma Nolde",
+  "song": "Faremo più paura di loro",
+  "last": "Esordio",
+  "photo": "/img/festival/emma-nolde.jpg",
+  "credit": {
+   "file": "L2090852_(cropped).jpg",
+   "author": "EmmaNolde, Freddiev600",
+   "lic": "CC0",
+   "url": "https://commons.wikimedia.org/wiki/File:L2090852_(cropped).jpg"
+  },
+  "bio": {
+   "it": "Emma Maestrelli, nata a San Miniato nel 2000, è cantautrice, polistrumentista e produttrice: scrive, suona e produce da sola. Al debutto all'Ariston porta Faremo più paura di loro, firmata solo da lei.",
+   "fr": "Emma Maestrelli, née à San Miniato en 2000, est autrice-compositrice, multi-instrumentiste et productrice : elle écrit, joue et produit seule. Pour ses débuts à l'Ariston, elle présente Faremo più paura di loro, qu'elle signe seule.",
+   "en": "Emma Maestrelli, born in San Miniato in 2000, is a singer-songwriter, multi-instrumentalist and producer who writes, plays and produces on her own. For her Ariston debut she brings Faremo più paura di loro, written entirely by her."
+  },
+  "giovani": false
+ },
+ {
+  "slug": "settembre",
+  "artist": "Settembre",
+  "song": "Forse mai, respiro",
+  "last": "2025",
+  "photo": "/img/festival/settembre.jpg",
+  "credit": {
+   "file": "Andrea_Settembre_Napoli_2025-02-20_(1).jpg",
+   "author": "Comune di Napoli",
+   "lic": "CC BY 4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Andrea_Settembre_Napoli_2025-02-20_(1).jpg"
+  },
+  "bio": {
+   "it": "Andrea Settembre, napoletano, classe 2001. Dopo The Voice e X Factor, nel 2025 vince le Nuove Proposte di Sanremo con Vertebre, insieme al Premio della Critica Mia Martini. Ora il debutto tra i Big con Forse mai, respiro.",
+   "fr": "Andrea Settembre, né à Naples en 2001. Après The Voice et X Factor, il remporte en 2025 les Nuove Proposte de Sanremo avec Vertebre, ainsi que le Prix de la critique Mia Martini. Il fait maintenant ses débuts parmi les Big avec Forse mai, respiro.",
+   "en": "Andrea Settembre, from Naples, born in 2001. After The Voice and X Factor, he won Sanremo's Nuove Proposte in 2025 with Vertebre, along with the Mia Martini Critics' Award. Now he debuts among the Big names with Forse mai, respiro."
+  },
+  "giovani": false
+ },
+ {
+  "slug": "jalisse",
+  "artist": "Jalisse",
+  "song": "Dai e dai",
+  "last": "1997",
+  "photo": "/img/festival/jalisse.jpg",
+  "credit": {
+   "file": "Jalisse_B&D_Production_Cine_&_Photo_2023.png",
+   "author": "B&D Production Cine & Photo",
+   "lic": "CC BY 3.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Jalisse_B&D_Production_Cine_&_Photo_2023.png"
+  },
+  "bio": {
+   "it": "Fabio Ricci e Alessandra Drusian, coppia nella musica e nella vita. Nel 1997 vincono il Festival con Fiumi di parole e arrivano quarti all'Eurovision di Dublino. Dopo trent'anni di porte chiuse all'Ariston, tornano in gara con Dai e dai.",
+   "fr": "Fabio Ricci et Alessandra Drusian, couple dans la musique comme dans la vie. En 1997, ils remportent le Festival avec Fiumi di parole et terminent quatrièmes à l'Eurovision de Dublin. Après trente ans d'absence en compétition, ils reviennent avec Dai e dai.",
+   "en": "Fabio Ricci and Alessandra Drusian, a couple in music and in life. In 1997 they won the Festival with Fiumi di parole and came fourth at Eurovision in Dublin. After thirty years away from the competition, they return with Dai e dai."
+  },
+  "giovani": false
+ },
+ {
+  "slug": "rose-villain",
+  "artist": "Rose Villain",
+  "song": "Il meteo dà sole ma io vedo solo precipitazioni all’orizzonte",
+  "last": "2025",
+  "photo": "/img/festival/rose-villain.jpg",
+  "credit": {
+   "file": "Rose_Villain_(Feb_2025).png",
+   "author": "Radio Bruno",
+   "lic": "CC BY 3.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Rose_Villain_(Feb_2025).png"
+  },
+  "bio": {
+   "it": "Rosa Luini, milanese, classe 1989: rapper e cantautrice dal suono scuro, tra rock e hip hop. Ha portato Come un tuono con Guè al primo posto ed è stata in gara nel 2024 con Click boom! e nel 2025 con Fuorilegge. Quest'anno vince il premio per il titolo più lungo.",
+   "fr": "Rosa Luini, née à Milan en 1989 : rappeuse et autrice au son sombre, entre rock et hip-hop. Elle a porté Come un tuono avec Guè à la première place et a concouru en 2024 avec Click boom! et en 2025 avec Fuorilegge. Cette année, elle détient le titre le plus long.",
+   "en": "Rosa Luini, from Milan, born in 1989: a rapper and songwriter with a dark sound between rock and hip hop. She took Come un tuono with Guè to number one and competed in 2024 with Click boom! and in 2025 with Fuorilegge. This year she also has the longest title."
+  },
+  "giovani": false
+ },
+ {
+  "slug": "22simba",
+  "artist": "22Simba",
+  "song": "Il vento",
+  "last": "Esordio",
+  "photo": null,
+  "credit": null,
+  "bio": {
+   "it": "Andrea Meazza, nato a Saronno nel 2002, è uno dei rapper della nuova generazione. Debutta all'Ariston con Il vento, scritta da lui.",
+   "fr": "Andrea Meazza, né à Saronno en 2002, fait partie de la nouvelle génération du rap italien. Il débute à l'Ariston avec Il vento, qu'il a écrite.",
+   "en": "Andrea Meazza, born in Saronno in 2002, is one of the new generation of Italian rappers. He makes his Ariston debut with Il vento, which he wrote."
+  },
+  "giovani": false
+ },
+ {
+  "slug": "the-kolors",
+  "artist": "The Kolors",
+  "song": "Tra di noi",
+  "last": "2025",
+  "photo": "/img/festival/the-kolors.jpg",
+  "credit": {
+   "file": "The_Kolors_RadioBruno_Sanremo2024.png",
+   "author": "Radio Bruno",
+   "lic": "CC BY 3.0",
+   "url": "https://commons.wikimedia.org/wiki/File:The_Kolors_RadioBruno_Sanremo2024.png"
+  },
+  "bio": {
+   "it": "La band napoletana di Stash, Alex Fiordispino e Dario Iaculli. Vincono Amici nel 2015 e nel 2023 conquistano l'Italia con Italodisco, primo in classifica. In gara a Sanremo nel 2018, nel 2024 con Un ragazzo una ragazza e nel 2025 con Tu con chi fai l'amore.",
+   "fr": "Le groupe napolitain de Stash, Alex Fiordispino et Dario Iaculli. Vainqueurs d'Amici en 2015, ils conquièrent l'Italie en 2023 avec Italodisco, numéro un des ventes. En compétition à Sanremo en 2018, en 2024 avec Un ragazzo una ragazza et en 2025 avec Tu con chi fai l'amore.",
+   "en": "The Naples band of Stash, Alex Fiordispino and Dario Iaculli. They won Amici in 2015 and took Italy by storm in 2023 with Italodisco, a number one. They competed at Sanremo in 2018, in 2024 with Un ragazzo una ragazza and in 2025 with Tu con chi fai l'amore."
+  },
+  "giovani": false
+ },
+ {
+  "slug": "diodato",
+  "artist": "Diodato",
+  "song": "È stato bellissimo",
+  "last": "2024",
+  "photo": "/img/festival/diodato.jpg",
+  "credit": {
+   "file": "Diodato_RadioBruno_Festival_di_Sanremo_2024.png",
+   "author": "Radio Bruno",
+   "lic": "CC BY 3.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Diodato_RadioBruno_Festival_di_Sanremo_2024.png"
+  },
+  "bio": {
+   "it": "Antonio Diodato, nato ad Aosta nel 1981 e cresciuto a Taranto. Vince il Festival 2020 con Fai rumore, che conquista anche critica e sala stampa, e due David di Donatello per le canzoni da film. Ultima volta in gara nel 2024 con Ti muovi.",
+   "fr": "Antonio Diodato, né à Aoste en 1981 et grandi à Tarente. Il remporte le Festival 2020 avec Fai rumore, également primée par la critique et la presse, et deux David di Donatello pour ses chansons de film. Dernière participation en 2024 avec Ti muovi.",
+   "en": "Antonio Diodato, born in Aosta in 1981 and raised in Taranto. He won the 2020 Festival with Fai rumore, which also took the critics' and press awards, and has won two David di Donatello awards for film songs. His last time in competition was 2024 with Ti muovi."
+  },
+  "giovani": false
+ },
+ {
+  "slug": "lumiero",
+  "artist": "Lumiero",
+  "song": "Ridere",
+  "last": "Esordio",
+  "photo": null,
+  "credit": null,
+  "bio": {
+   "it": "Altro debutto del cast 2027: Lumiero arriva all'Ariston con Ridere, scritta insieme a E. D'Erme.",
+   "fr": "Autre premier pas de l'affiche 2027 : Lumiero arrive à l'Ariston avec Ridere, coécrite avec E. D'Erme.",
+   "en": "Another debut in the 2027 line-up: Lumiero comes to the Ariston with Ridere, co-written with E. D'Erme."
+  },
+  "giovani": false
+ },
+ {
+  "slug": "achille-lauro",
+  "artist": "Achille Lauro",
+  "song": "Finché esistono le stelle",
+  "last": "2025",
+  "photo": "/img/festival/achille-lauro.jpg",
+  "credit": {
+   "file": "Achille_Lauro_(Feb_2025).png",
+   "author": "Radio Bruno",
+   "lic": "CC BY 3.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Achille_Lauro_(Feb_2025).png"
+  },
+  "bio": {
+   "it": "Lauro De Marinis, nato a Verona nel 1990 e cresciuto a Roma. A Sanremo ha fatto scandalo e storia: Rolls Royce nel 2019, Me ne frego nel 2020, settimo nel 2025 con Incoscienti giovani. Nel 2022 è andato all'Eurovision per San Marino e nel 2026 ha co-condotto la seconda serata del Festival.",
+   "fr": "Lauro De Marinis, né à Vérone en 1990 et grandi à Rome. À Sanremo, il a fait scandale et histoire : Rolls Royce en 2019, Me ne frego en 2020, septième en 2025 avec Incoscienti giovani. En 2022, il a représenté Saint-Marin à l'Eurovision, et en 2026 il a coprésenté la deuxième soirée du Festival.",
+   "en": "Lauro De Marinis, born in Verona in 1990 and raised in Rome. At Sanremo he has caused scandal and made history: Rolls Royce in 2019, Me ne frego in 2020, seventh in 2025 with Incoscienti giovani. In 2022 he went to Eurovision for San Marino, and in 2026 he co-hosted the Festival's second night."
+  },
+  "giovani": false
+ },
+ {
+  "slug": "primogenito",
+  "artist": "Primogenito",
+  "song": "Una carezza a mano chiusa",
+  "last": "Esordio",
+  "photo": null,
+  "credit": null,
+  "bio": {
+   "it": "Ha vinto Sanremo Giovani a pari merito con Santamarea e per questo entra direttamente tra gli artisti in gara. Porta all'Ariston Una carezza a mano chiusa.",
+   "fr": "Vainqueur ex aequo de Sanremo Giovani avec Santamarea, Primogenito rejoint directement les artistes en compétition et présente à l'Ariston Una carezza a mano chiusa.",
+   "en": "Joint winner of Sanremo Giovani with Santamarea, Primogenito goes straight into the main competition and brings Una carezza a mano chiusa to the Ariston."
+  },
+  "giovani": true
+ },
+ {
+  "slug": "santamarea",
+  "artist": "Santamarea",
+  "song": "Chiamami temporale",
+  "last": "Esordio",
+  "photo": null,
+  "credit": null,
+  "bio": {
+   "it": "Prima a Sanremo Giovani a pari merito con Primogenito, entra così nel cast dei 25. All'Ariston canta Chiamami temporale.",
+   "fr": "Vainqueur ex aequo de Sanremo Giovani avec Primogenito, Santamarea rejoint ainsi l'affiche des 25. À l'Ariston, la chanson est Chiamami temporale.",
+   "en": "Joint winner of Sanremo Giovani with Primogenito, and therefore one of the 25 in competition. At the Ariston the song is Chiamami temporale."
+  },
+  "giovani": true
+ }
+]

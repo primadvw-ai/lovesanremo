@@ -20,6 +20,7 @@ import Directory from '../views/Directory.astro';
 import DirectoryItem from '../views/DirectoryItem.astro';
 import Bike from '../views/Bike.astro';
 import Festival from '../views/Festival.astro';
+import FestivalBig from '../views/FestivalBig.astro';
 import BikeRoute from '../views/BikeRoute.astro';
 import bike from '../data/bike.json';
 import { DIR } from '../lib/directory';
@@ -34,6 +35,11 @@ export async function getStaticPaths() {
     paths.push({ params: { path: strip(url(lang)) }, props: { view: 'home', lang, alternates: alt() } });
     for (const s of ['esperienze', 'notizie', 'eventi', 'mercati', 'localita', 'bike', 'partner', 'chi', 'privacy', 'crediti', 'network', 'festival'] as Section[]) {
       paths.push({ params: { path: strip(url(lang, s)) }, props: { view: s, lang, alternates: alt(s) } });
+    }
+    {
+      const BIGS: Record<string, string> = { it: 'cantanti', fr: 'chanteurs', en: 'singers' };
+      const altBig = Object.fromEntries(LANGS.map((l) => [l, url(l, 'festival', BIGS[l])])) as Record<Lang, string>;
+      paths.push({ params: { path: strip(url(lang, 'festival', BIGS[lang])) }, props: { view: 'festivalbig', lang, alternates: altBig } });
     }
     for (const r of bike as any[]) paths.push({ params: { path: strip(url(lang, 'bike', r.slug)) }, props: { view: 'bikeroute', lang, entry: r, alternates: alt('bike', r.slug) } });
     for (const xp of await getExperiences(lang)) paths.push({ params: { path: strip(url(lang, 'esperienze', xp.slug)) }, props: { view: 'xp', lang, entry: xp, alternates: alt('esperienze', xp.slug) } });
@@ -64,4 +70,5 @@ const T = t(lang);
 {view === 'diritem' && <DirectoryItem lang={lang} d={d} i={entry} alternates={alternates} />}
 {view === 'network' && <Network lang={lang} alternates={alternates} />}
 {view === 'festival' && <Festival lang={lang} alternates={alternates} />}
+{view === 'festivalbig' && <FestivalBig lang={lang} alternates={alternates} />}
 {view === 'crediti' && <Credits lang={lang} alternates={alternates} />}

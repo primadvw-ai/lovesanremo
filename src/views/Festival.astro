@@ -6,10 +6,12 @@ import { url, type Lang } from '../lib/i18n';
 import { getArticles, fmtDate } from '../lib/data';
 import { crumbs } from '../lib/seo';
 import F from '../data/festival.json';
+import BIG from '../data/festival-big.json';
 interface Props { lang: Lang; alternates: Record<Lang, string> }
 const { lang, alternates } = Astro.props;
 const L = (o: Record<Lang, string>) => o[lang];
 const title = L({ it: 'Festival di Sanremo 2027', fr: 'Festival de Sanremo 2027', en: 'Sanremo Festival 2027' });
+const bigUrl = url(lang, 'festival', ({ it: 'cantanti', fr: 'chanteurs', en: 'singers' } as Record<string, string>)[lang]);
 const today = new Date().toISOString().slice(0, 10);
 const days = Math.max(0, Math.round((new Date(F.start + 'T20:00:00').valueOf() - Date.now()) / 864e5));
 const arts = await getArticles(lang);
@@ -56,7 +58,8 @@ const descr = L({ it: 'Festival di Sanremo 2027: date, serate, Big in gara, il n
         {F.big.length ? (
           <>
           <p>{L({ it: 'Annunciati da Stefano De Martino l’11 dicembre durante Sarà Sanremo, su Rai 1. Quest’anno gli artisti in gara sono 25: ai 23 Big si aggiungono i due vincitori a pari merito di Sanremo Giovani.', fr: 'Annoncés par Stefano De Martino le 11 décembre pendant Sarà Sanremo, sur Rai 1. Cette année, 25 artistes sont en compétition : aux 23 Big s’ajoutent les deux vainqueurs ex aequo de Sanremo Giovani.', en: 'Announced by Stefano De Martino on 11 December during Sarà Sanremo on Rai 1. This year 25 acts compete: the 23 Big names plus the two joint winners of Sanremo Giovani.' })}</p>
-          <ul class="fs-big">{F.big.map((b: any) => <li><b>{b.artist}</b>{b.song && <span>{b.song}</span>}{b.giovani && <em class="fs-gv">Sanremo Giovani</em>}</li>)}</ul>
+          <ul class="fs-big">{F.big.map((b: any) => <li><a class="fs-bl" href={bigUrl + '#' + (BIG.find((z: any) => z.artist === b.artist)?.slug ?? '')}><b>{b.artist}</b></a>{b.song && <span>{b.song}</span>}{b.giovani && <em class="fs-gv">Sanremo Giovani</em>}</li>)}</ul>
+          <p class="fs-links"><a href={bigUrl}>{L({ it: 'Chi sono i 25 cantanti in gara, con foto e biografie', fr: 'Qui sont les 25 chanteurs en compétition, avec photos et biographies', en: 'Who the 25 singers are, with photos and bios' })}</a></p>
           </>
         ) : (
           <p>{L({ it: `I 23 Big vengono annunciati da Stefano De Martino ${d(F.bigAnnounce, { weekday: 'long', day: 'numeric', month: 'long' })} alle 21.30 su Rai 1, durante Sarà Sanremo dal Teatro del Casinò. La lista completa sarà qui subito dopo l’annuncio.`, fr: `Les 23 Big seront annoncés par Stefano De Martino le ${d(F.bigAnnounce, { weekday: 'long', day: 'numeric', month: 'long' })} à 21h30 sur Rai 1, pendant Sarà Sanremo au Théâtre du Casino. La liste complète sera ici juste après l’annonce.`, en: `Stefano De Martino announces the 23 Big names on ${d(F.bigAnnounce, { weekday: 'long', day: 'numeric', month: 'long' })} at 9.30 pm on Rai 1, during Sarà Sanremo at the Casino theatre. The full list will be here right after.` })}</p>
@@ -158,6 +161,8 @@ const descr = L({ it: 'Festival di Sanremo 2027: date, serate, Big in gara, il n
   .fs-big { list-style: none; padding: 0; margin: 0; display: grid; grid-template-columns: repeat(2, 1fr); gap: 8px 24px; }
   .fs-big li { padding: 10px 0; border-bottom: 1px solid var(--filo); }
   .fs-big b { display: block; font-size: 17px; }
+  .fs-bl { color: inherit; text-decoration: none; }
+  .fs-bl:hover b { color: var(--lampone); }
   .fs-big span { color: var(--grigio); font-size: 14px; font-style: italic; }
   .fs-big .fs-gv { display: inline-block; margin-left: 8px; font-style: normal; font-size: 11px; letter-spacing: .08em; text-transform: uppercase; color: var(--lampone, #AD1F42); }
   .fs-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; }

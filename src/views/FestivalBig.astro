@@ -1,0 +1,73 @@
+---
+import Base from '../layouts/Base.astro';
+import PageHead from '../components/PageHead.astro';
+import { url, type Lang } from '../lib/i18n';
+import { crumbs } from '../lib/seo';
+import F from '../data/festival.json';
+import BIG from '../data/festival-big.json';
+interface Props { lang: Lang; alternates: Record<Lang, string> }
+const { lang, alternates } = Astro.props;
+const L = (o: Record<string, string>) => o[lang];
+const fest = L({ it: 'Festival di Sanremo 2027', fr: 'Festival de Sanremo 2027', en: 'Sanremo Festival 2027' });
+const title = L({ it: 'Cantanti di Sanremo 2027: chi sono i 25 artisti in gara', fr: 'Chanteurs de Sanremo 2027 : qui sont les 25 artistes en compétition', en: 'Sanremo 2027 singers: who are the 25 acts in competition' });
+const descr = L({ it: 'Chi sono i 25 cantanti in gara al Festival di Sanremo 2027: foto, brani, carriera e partecipazioni precedenti, da Annalisa a Achille Lauro, da Emma a Salmo.', fr: 'Qui sont les 25 chanteurs en compétition au Festival de Sanremo 2027 : photos, chansons, carrière et participations précédentes, d’Annalisa à Achille Lauro.', en: 'Who are the 25 singers competing at the 2027 Sanremo Festival: photos, songs, careers and past appearances, from Annalisa to Achille Lauro, Emma to Salmo.' });
+const lastLabel = (v: string) => v === 'Esordio'
+  ? L({ it: 'Esordio al Festival', fr: 'Premier Festival', en: 'Festival debut' })
+  : L({ it: `Ultima volta in gara: ${v}`, fr: `Dernière participation : ${v}`, en: `Last in competition: ${v}` });
+const initials = (n: string) => n.replace(/&/g, '').split(/\s+/).filter(Boolean).slice(0, 2).map((w) => w[0]).join('').toUpperCase();
+const sorted = [...BIG].sort((a: any, b: any) => a.artist.localeCompare(b.artist, 'it'));
+const jsonld = [
+  crumbs([{ name: 'Lovesanremo', url: url(lang) }, { name: fest, url: url(lang, 'festival') }, { name: title, url: alternates[lang] }]),
+  { '@context': 'https://schema.org', '@type': 'ItemList', name: title, numberOfItems: sorted.length,
+    itemListElement: sorted.map((b: any, i: number) => ({ '@type': 'ListItem', position: i + 1, url: `https://lovesanremo.eu${alternates[lang]}#${b.slug}`, name: `${b.artist}, ${b.song}` })) },
+];
+---
+<Base lang={lang} title={title} description={descr} image={'/img/festival/annalisa.jpg'} alternates={alternates} current="festival" jsonld={jsonld}>
+  <PageHead eyebrow={F.edition} title={L({ it: 'I 25 cantanti di Sanremo 2027.', fr: 'Les 25 chanteurs de Sanremo 2027.', en: 'The 25 singers of Sanremo 2027.' })} intro={L({ it: 'Dal 16 al 20 febbraio 2027 al Teatro Ariston. Ecco chi sono gli artisti in gara, con il brano che portano al Festival, la loro storia e le partecipazioni precedenti. In ordine alfabetico.', fr: 'Du 16 au 20 février 2027 au Théâtre Ariston. Voici qui sont les artistes en compétition, avec leur chanson, leur parcours et leurs participations précédentes. Par ordre alphabétique.', en: '16 to 20 February 2027 at the Teatro Ariston. Here is who is competing, with the song each act brings to the Festival, their story and past appearances. In alphabetical order.' })} crumbs={[['Lovesanremo', url(lang)], [fest, url(lang, 'festival')], [L({ it: 'I cantanti', fr: 'Les chanteurs', en: 'The singers' }), '']]} />
+  <div class="wrap bg">
+    <nav class="bg-idx" aria-label={L({ it: 'Indice degli artisti', fr: 'Index des artistes', en: 'Artist index' })}>
+      {sorted.map((b: any) => <a href={`#${b.slug}`}>{b.artist}</a>)}
+    </nav>
+    <div class="bg-grid">
+      {sorted.map((b: any) => (
+        <article class="bg-card" id={b.slug}>
+          <figure class="bg-ph">
+            {b.photo ? <img src={b.photo} alt={b.artist} loading="lazy" width="640" height="800" /> : <div class="bg-ini" aria-hidden="true">{b.artist}</div>}
+            {b.giovani && <span class="bg-tag">Sanremo Giovani</span>}
+          </figure>
+          <div class="bg-tx">
+            <h2>{b.artist}</h2>
+            <p class="bg-song">«{b.song}»</p>
+            <p class="bg-last">{lastLabel(b.last)}</p>
+            <p class="bg-bio">{b.bio[lang]}</p>
+            {b.credit && <p class="bg-cr">{L({ it: 'Foto', fr: 'Photo', en: 'Photo' })}: <a href={b.credit.url} target="_blank" rel="noopener">{b.credit.author}</a>, {b.credit.lic}</p>}
+          </div>
+        </article>
+      ))}
+    </div>
+    <p class="bg-back"><a href={url(lang, 'festival')}>{L({ it: 'Date, serate e guida pratica al Festival di Sanremo 2027', fr: 'Dates, soirées et guide pratique du Festival de Sanremo 2027', en: 'Dates, nights and practical guide to the 2027 Sanremo Festival' })}</a></p>
+  </div>
+</Base>
+<style>
+  .bg { padding-top: 8px; padding-bottom: 64px; }
+  .bg-idx { display: flex; flex-wrap: wrap; gap: 8px; margin: 0 0 32px; }
+  .bg-idx a { padding: 6px 12px; border: 1px solid var(--filo); border-radius: 999px; font-size: 14px; color: inherit; text-decoration: none; }
+  .bg-idx a:hover { border-color: var(--lampone); color: var(--lampone); }
+  .bg-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; }
+  .bg-card { background: var(--carta); border: 1px solid var(--filo); border-radius: 18px; overflow: hidden; scroll-margin-top: 90px; display: flex; flex-direction: column; }
+  .bg-ph { position: relative; margin: 0; aspect-ratio: 4 / 5; background: linear-gradient(150deg, var(--lampone, #AD1F42), #2b1530); }
+  .bg-ph img { width: 100%; height: 100%; object-fit: cover; display: block; }
+  .bg-ini { position: absolute; inset: 0; display: grid; place-items: center; font-family: var(--display); font-size: 44px; line-height: 1.05; padding: 24px; text-align: center; color: rgba(255,255,255,.92); }
+  .bg-tag { position: absolute; left: 12px; top: 12px; background: #fff; color: var(--lampone, #AD1F42); font-size: 11px; letter-spacing: .08em; text-transform: uppercase; padding: 5px 10px; border-radius: 999px; font-weight: 600; }
+  .bg-tx { padding: 18px 20px 22px; display: flex; flex-direction: column; gap: 6px; }
+  .bg-tx h2 { font-family: var(--display); font-size: 24px; line-height: 1.15; margin: 0; }
+  .bg-song { margin: 0; font-style: italic; font-size: 16px; }
+  .bg-last { margin: 0; font-size: 12px; letter-spacing: .06em; text-transform: uppercase; color: var(--lampone, #AD1F42); font-weight: 600; }
+  .bg-bio { margin: 6px 0 0; font-size: 15px; line-height: 1.55; color: var(--grigio); }
+  .bg-cr { margin: 8px 0 0; font-size: 11px; color: var(--grigio); opacity: .8; }
+  .bg-cr a { color: inherit; }
+  .bg-back { margin-top: 40px; }
+  .bg-back a { color: var(--lampone); font-weight: 600; }
+  @media (max-width: 980px) { .bg-grid { grid-template-columns: repeat(2, 1fr); } }
+  @media (max-width: 620px) { .bg-grid { grid-template-columns: 1fr; } }
+</style>
