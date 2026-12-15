@@ -1,6 +1,8 @@
 ---
 title: "Andreino Bistrot, nuovo locale a Sanremo tra sapori liguri e pizza"
 summary: "A Sanremo ha aperto Andreino Bistrot, un nuovo indirizzo che unisce cucina ligure, pizza croccante e momenti di musica."
+seoTitle: "Andreino Bistrot Sanremo: cucina ligure, pizza e musica"
+seoDesc: "Andreino Bistrot è il nuovo locale di Sanremo che unisce cucina ligure, pizza croccante e serate con musica: formula informale per cena e aperitivo."
 date: "2026-12-02T05:52:00.854Z"
 category: "enogastronomia"
 sponda: "sanremo"

@@ -1,6 +1,8 @@
 ---
 title: "Sanremo Festival 2027: dates, getting there and where to stay"
 summary: "16 to 20 February 2027 at the Ariston Theatre: the practical guide to Festival week in town and around."
+seoTitle: "Sanremo 2027: festival dates, tickets and where to stay"
+seoDesc: "The Sanremo Music Festival 2027 runs from 16 to 20 February at the Ariston Theatre, hosted by Stefano De Martino: dates, tickets, getting there and where to stay."
 date: 2026-11-28
 category: "eventi"
 sponda: "sanremo"
