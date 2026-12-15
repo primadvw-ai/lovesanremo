@@ -61,7 +61,7 @@
   "artist": "Centomilacarie",
   "song": "Felici con poco",
   "last": "Esordio",
-  "photo": null,
+  "photo": "/img/festival/centomilacarie.jpg",
   "credit": null,
   "bio": {
    "it": "Dietro il nome c'è Simone Colamussi, cantautore nato a Varese nel 2004. Dopo l'EP Neanche anch'io e singoli come Notte vodka, nel 2025 è uscito il suo primo album, Io nessuno. All'Ariston arriva al debutto.",
@@ -94,7 +94,7 @@
   "artist": "Tamango",
   "song": "Canzone per il festival della canzone",
   "last": "Esordio",
-  "photo": null,
+  "photo": "/img/festival/tamango.jpg",
   "credit": null,
   "bio": {
    "it": "Uno dei nomi nuovi del cast: Tamango debutta al Festival con un titolo che è già una dichiarazione d'intenti, Canzone per il festival della canzone.",
@@ -127,7 +127,7 @@
   "artist": "Fresh Mula",
   "song": "Grazie al cielo",
   "last": "Esordio",
-  "photo": null,
+  "photo": "/img/festival/fresh-mula.jpg",
   "credit": null,
   "bio": {
    "it": "Omar Gueye, nato a Treviglio nel 1998, rapper di origini senegalesi. Porta all'Ariston per la prima volta il suo rap con Grazie al cielo, scritta da lui.",
@@ -326,7 +326,7 @@
   "artist": "22Simba",
   "song": "Il vento",
   "last": "Esordio",
-  "photo": null,
+  "photo": "/img/festival/22simba.jpg",
   "credit": null,
   "bio": {
    "it": "Andrea Meazza, nato a Saronno nel 2002, è uno dei rapper della nuova generazione. Debutta all'Ariston con Il vento, scritta da lui.",
@@ -378,7 +378,7 @@
   "artist": "Lumiero",
   "song": "Ridere",
   "last": "Esordio",
-  "photo": null,
+  "photo": "/img/festival/lumiero.jpg",
   "credit": null,
   "bio": {
    "it": "Altro debutto del cast 2027: Lumiero arriva all'Ariston con Ridere, scritta insieme a E. D'Erme.",
@@ -411,7 +411,7 @@
   "artist": "Primogenito",
   "song": "Una carezza a mano chiusa",
   "last": "Esordio",
-  "photo": null,
+  "photo": "/img/festival/primogenito.jpg",
   "credit": null,
   "bio": {
    "it": "Ha vinto Sanremo Giovani a pari merito con Santamarea e per questo entra direttamente tra gli artisti in gara. Porta all'Ariston Una carezza a mano chiusa.",
@@ -425,7 +425,7 @@
   "artist": "Santamarea",
   "song": "Chiamami temporale",
   "last": "Esordio",
-  "photo": null,
+  "photo": "/img/festival/santamarea.jpg",
   "credit": null,
   "bio": {
    "it": "Prima a Sanremo Giovani a pari merito con Primogenito, entra così nel cast dei 25. All'Ariston canta Chiamami temporale.",
