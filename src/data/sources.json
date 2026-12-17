@@ -12,6 +12,79 @@
   ],
   "events": [
     {
+      "id": "redazione",
+      "name": "Redazione",
+      "type": "manual",
+      "items": [
+        {
+          "title": "Sanremo Christmas Vibes: videomapping e scenografie luminose",
+          "start": "2026-12-17",
+          "end": "2027-01-06",
+          "town": "Sanremo",
+          "place": "Piazza Borea d'Olmo, ore 17.30-23, ingresso libero",
+          "sponda": "sanremo",
+          "url": "https://www.thewomtravel.fr/italie/ligurie/sanremo-noel-2026-lumieres-nice.html",
+          "sourceName": "Wom Travel",
+          "category": "cultura"
+        },
+        {
+          "title": "Pista di pattinaggio su ghiaccio",
+          "start": "2026-12-17",
+          "end": "2027-01-06",
+          "town": "Sanremo",
+          "place": "Solettone di Piazza Colombo, ore 10-23",
+          "sponda": "sanremo",
+          "url": "https://www.thewomtravel.fr/italie/ligurie/sanremo-noel-2026-lumieres-nice.html",
+          "sourceName": "Wom Travel",
+          "category": "famiglie"
+        },
+        {
+          "title": "Luna Park di Natale",
+          "start": "2026-12-17",
+          "end": "2027-01-13",
+          "town": "Sanremo",
+          "place": "Piazzale Carlo Dapporto e Pian di Nave, ore 10-23",
+          "sponda": "sanremo",
+          "url": "https://www.thewomtravel.fr/italie/ligurie/sanremo-noel-2026-lumieres-nice.html",
+          "sourceName": "Wom Travel",
+          "category": "famiglie"
+        },
+        {
+          "title": "Musica in centro con Daniele Capozucca",
+          "start": "2026-12-19",
+          "end": "2026-12-19",
+          "town": "Sanremo",
+          "place": "Mercato Annonario, ore 11",
+          "sponda": "sanremo",
+          "url": "https://www.thewomtravel.fr/italie/ligurie/sanremo-noel-2026-lumieres-nice.html",
+          "sourceName": "Wom Travel",
+          "category": "cultura"
+        },
+        {
+          "title": "Musica al Mercato Annonario con il pianista Massimo D'Alessio",
+          "start": "2026-12-23",
+          "end": "2026-12-23",
+          "town": "Sanremo",
+          "place": "Mercato Annonario, ore 11",
+          "sponda": "sanremo",
+          "url": "https://www.thewomtravel.fr/italie/ligurie/sanremo-noel-2026-lumieres-nice.html",
+          "sourceName": "Wom Travel",
+          "category": "cultura"
+        },
+        {
+          "title": "Musica itinerante con Gerlando Tortorici",
+          "start": "2027-01-02",
+          "end": "2027-01-02",
+          "town": "Sanremo",
+          "place": "Mercato Annonario e vie del centro, ore 11",
+          "sponda": "sanremo",
+          "url": "https://www.thewomtravel.fr/italie/ligurie/sanremo-noel-2026-lumieres-nice.html",
+          "sourceName": "Wom Travel",
+          "category": "cultura"
+        }
+      ]
+    },
+    {
       "id": "eventiesagre-im",
       "name": "Eventi e Sagre",
       "type": "jsonld",
