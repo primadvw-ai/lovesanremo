@@ -157,8 +157,8 @@ async function extractEvents() {
   const limit = romeDate(new Date(Date.now() + 1000 * 60 * 60 * 24 * 180));
   done.events = (done.events || []).filter((e) => e.end >= today);
   const seen = new Set(done.evSeen || []);
-  const cutoff = Date.now() - 1000 * 60 * 60 * 72;
-  const cands = feed.items.filter((it) => !seen.has(it.url) && new Date(it.date) >= cutoff).slice(0, 30);
+  const cutoff = Date.now() - 1000 * 60 * 60 * 24 * 10;
+  const cands = feed.items.filter((it) => !seen.has(it.url) && new Date(it.date) >= cutoff).slice(0, 40);
   if (cands.length) {
     const list = cands.map((c, i) => `${i}. [${c.sourceName}${c.town ? ', ' + c.town : ''}] ${c.title}\n   ${(c.excerpt || '').slice(0, 300)}`).join('\n');
     const pick = await ask(`${EDITOR} Indica le notizie che annunciano un evento pubblico futuro nella zona del portale, a cui un visitatore può partecipare: concerti, feste, mercatini, mostre, spettacoli, presepi, manifestazioni, gare aperte al pubblico. Escludi eventi già passati, riunioni istituzionali, corsi, eventi fuori zona.`, `Oggi è ${today}. Scegli al massimo 6 notizie.\n\n${list}`, 400, EV_PICK);
