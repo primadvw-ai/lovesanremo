@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19T05:20:38.660Z",
+  "updated": "2026-12-19T14:15:07.265Z",
   "items": [
     {
       "title": "Sanremo, direttore generale di Amaie L’ipotesi di reato è corruzione",
@@ -603,41 +603,97 @@
     }
   ],
   "network": {
-    "updated": "2026-12-19T05:20:45.890Z",
+    "updated": "2026-12-19T14:15:15.004Z",
     "live": 23,
     "items": {
       "it": [
         {
-          "p": "loveportofino",
-          "t": "Rapallo ricorda Andrea Bacigalupo e i cinquant'anni del trapianto di midollo",
-          "s": "Rapallo rende omaggio ad Andrea Bacigalupo nel cinquantesimo anniversario del primo trapianto di midollo in Italia. Nel Tigullio si parla anche di turismo, sport e volontariato.",
+          "p": "lovegarda",
+          "t": "Desenzano, gli uffici comunali a Natale e Capodanno: le aperture",
+          "s": "Lo Sportello Servizi al Cittadino resta aperto durante le feste, con orario ridotto il 24 e il 31 dicembre. Chiuso lo sportello di Rivoltella il 30 dicembre.",
           "d": "2026-12-19",
-          "u": "https://loveportofino.eu/notizie/rapallo-ricorda-andrea-bacigalupo-e-i-cinquant-anni-del-trapianto-di-m/",
-          "i": "https://loveportofino.eu/img/loc-rapallo.jpg"
+          "u": "https://lovegarda.eu/notizie/desenzano-gli-uffici-comunali-a-natale-e-capodanno-le-aperture/",
+          "i": "https://lovegarda.eu/img/news-desenzano.jpg"
+        },
+        {
+          "p": "loveportofino",
+          "t": "Camogli, giovani e pescatori della Tonnarella insieme per Le Mani del Mare",
+          "s": "A Camogli parte un nuovo progetto che mette in contatto i ragazzi con i pescatori della Tonnarella, con il mare come filo conduttore.",
+          "d": "2026-12-19",
+          "u": "https://loveportofino.eu/notizie/camogli-giovani-e-pescatori-della-tonnarella-insieme-per-le-mani-del-m/",
+          "i": "https://loveportofino.eu/img/hero-2.jpg"
+        },
+        {
+          "p": "lovericcione",
+          "t": "Riccione, biglietti gratuiti per la Notte dei Sogni del 26 dicembre",
+          "s": "Da oggi si ritirano gli inviti gratuiti per la serata al palacongressi con il San Martino d'Oro, musica dal vivo e diretta televisiva.",
+          "d": "2026-12-19",
+          "u": "https://lovericcione.eu/notizie/riccione-biglietti-gratuiti-per-la-notte-dei-sogni-del-26-dicembre/",
+          "i": "https://lovericcione.eu/img/hero-1.jpg"
         },
         {
           "p": "lovejesolo",
-          "t": "Errore dell'arbitro su un rigore: Bibione-Jesolo da rigiocare per intero",
-          "s": "Il direttore di gara ha ammesso davanti al giudice sportivo di aver sbagliato ad annullare un gol su rigore. La sfida tra Bibione e Jesolo ricomincerà da zero.",
+          "t": "Un treno per le spiagge: a Jesolo rinasce l'idea della ferrovia sul litorale",
+          "s": "Torna a farsi sentire il progetto di un collegamento ferroviario per le località balneari, proposto come risposta al traffico sul litorale.",
           "d": "2026-12-19",
-          "u": "https://lovejesolo.eu/notizie/errore-dell-arbitro-su-un-rigore-bibione-jesolo-da-rigiocare-per-inter/",
+          "u": "https://lovejesolo.eu/notizie/un-treno-per-le-spiagge-a-jesolo-rinasce-l-idea-della-ferrovia-sul-lit/",
           "i": "https://lovejesolo.eu/img/loc-lido.jpg"
         },
         {
-          "p": "lovecapri",
-          "t": "Capri, stop ai botti: il Comune firma l'ordinanza in anticipo",
-          "s": "Il Comune di Capri ha deciso di anticipare l'ordinanza contro i fuochi d'artificio e i petardi, prima dei festeggiamenti di fine anno.",
+          "p": "lovelignano",
+          "t": "Calcio, il Legnago chiude l'anno sfidando il Lignano",
+          "s": "Per il Legnago la partita con il Lignano è l'ultimo impegno del 2026. L'obiettivo è chiudere l'anno solare con un risultato di prestigio.",
           "d": "2026-12-19",
-          "u": "https://lovecapri.eu/notizie/capri-stop-ai-botti-il-comune-firma-l-ordinanza-in-anticipo/",
+          "u": "https://lovelignano.eu/notizie/calcio-il-legnago-chiude-l-anno-sfidando-il-lignano/",
+          "i": "https://lovelignano.eu/img/loc-sabbiadoro.jpg"
+        },
+        {
+          "p": "loveamalfi",
+          "t": "A Maiori torna il calcetto di Natale per i ragazzi",
+          "s": "Dal 28 al 30 dicembre Maiori ospita la Xmas Cup, un torneo di calcetto pensato per i più giovani, in piena atmosfera natalizia.",
+          "d": "2026-12-19",
+          "u": "https://loveamalfi.eu/notizie/a-maiori-torna-il-calcetto-di-natale-per-i-ragazzi/",
+          "i": "https://loveamalfi.eu/img/loc-maiori.jpg"
+        },
+        {
+          "p": "lovecapri",
+          "t": "Capri, Hollywood 2026: due vincitori a pari merito",
+          "s": "L'edizione 2026 di Capri, Hollywood si chiude con un verdetto condiviso: Je' So Pazzo e Michael salgono insieme sul gradino più alto.",
+          "d": "2026-12-19",
+          "u": "https://lovecapri.eu/notizie/capri-hollywood-2026-due-vincitori-a-pari-merito/",
           "i": "https://lovecapri.eu/img/loc-capri.jpg"
         },
         {
           "p": "lovesalento",
-          "t": "Lecce, il futuro di Di Francesco in bilico dopo lo stop alla seduta",
-          "s": "Il tecnico giallorosso sarebbe vicino a lasciare la panchina. Cancellato l'allenamento di domenica, si parla di possibili dimissioni.",
+          "t": "Lecce travolto dall'Inter: cinque gol subiti e clima sempre più difficile",
+          "s": "Il Lecce incassa cinque reti dall'Inter. Per i nerazzurri è il rilancio, per i salentini e per l'allenatore Di Francesco la crisi si fa più seria.",
           "d": "2026-12-19",
-          "u": "https://lovesalento.eu/notizie/lecce-il-futuro-di-di-francesco-in-bilico-dopo-lo-stop-alla-seduta/",
+          "u": "https://lovesalento.eu/notizie/lecce-travolto-dall-inter-cinque-gol-subiti-e-clima-sempre-piu-diffici/",
           "i": "https://lovesalento.eu/img/loc-lecce.jpg"
+        },
+        {
+          "p": "lovetaormina",
+          "t": "La moda d'inverno sceglie Taormina: torna Taomoda",
+          "s": "Taomoda 2026 cambia stagione e si presenta in versione invernale, con grandi nomi attesi in città.",
+          "d": "2026-12-19",
+          "u": "https://lovetaormina.eu/notizie/la-moda-d-inverno-sceglie-taormina-torna-taomoda/",
+          "i": "https://lovetaormina.eu/img/hero-1.jpg"
+        },
+        {
+          "p": "lovesmeralda",
+          "t": "Arzachena guarda a 1,4 milioni di presenze e pianifica il 2027",
+          "s": "Ragnedda indica la crescita del turismo ad Arzachena e fissa due priorità per il 2027: la scuola e il palazzetto.",
+          "d": "2026-12-19",
+          "u": "https://lovesmeralda.eu/notizie/arzachena-guarda-a-1-4-milioni-di-presenze-e-pianifica-il-2027/",
+          "i": "https://lovesmeralda.eu/img/loc-baja.jpg"
+        },
+        {
+          "p": "lovecortina",
+          "t": "Skeleton, Bagnis è in testa alla Coppa del Mondo dopo la tappa di Cortina",
+          "s": "Dopo le gare di Cortina d'Ampezzo, l'azzurro Amedeo Bagnis guida la classifica generale della Coppa del Mondo di skeleton.",
+          "d": "2026-12-19",
+          "u": "https://lovecortina.eu/notizie/skeleton-bagnis-e-in-testa-alla-coppa-del-mondo-dopo-la-tappa-di-corti/",
+          "i": "https://lovecortina.eu/img/loc-cortina.jpg"
         },
         {
           "p": "lovecampiglio",
@@ -649,19 +705,27 @@
         },
         {
           "p": "lovecourmayeur",
-          "t": "La Thuile punta sulla telecabina Vedette, paragonata alla Stella di Pila",
-          "s": "A La Thuile la telecabina Vedette viene accostata alla Stella di Pila: un impianto che promette di avvicinare chi sale alla montagna.",
+          "t": "Sciare tra Italia e Francia: La Thuile e La Rosière unite da Espace San Bernardo",
+          "s": "Espace San Bernardo mette in collegamento La Thuile, in Valle d'Aosta, e La Rosière, in Francia: una giornata sugli sci in due Paesi diversi.",
           "d": "2026-12-19",
-          "u": "https://lovecourmayeur.eu/notizie/la-thuile-punta-sulla-telecabina-vedette-paragonata-alla-stella-di-pil/",
+          "u": "https://lovecourmayeur.eu/notizie/sciare-tra-italia-e-francia-la-thuile-e-la-rosiere-unite-da-espace-san/",
           "i": "https://lovecourmayeur.eu/img/loc-pre.jpg"
         },
         {
-          "p": "loveformentera",
-          "t": "Natale in corsia: l'ospedale di Formentera vince il premio per le decorazioni",
-          "s": "L'ospedale dell'isola è stato scelto come struttura meglio addobbata per le feste nel concorso natalizio dell'Area di Salute.",
+          "p": "lovetenerife",
+          "t": "Tornano i Teide de Oro: la radio di Tenerife premia per la 43ª volta",
+          "s": "Radio Club Tenerife organizza venerdì la 43ª edizione dei Teide de Oro 2026, appuntamento ormai storico per l'isola.",
           "d": "2026-12-19",
-          "u": "https://loveformentera.eu/it/notizie/natale-in-corsia-l-ospedale-di-formentera-vince-il-premio-per-le-decor/",
-          "i": "https://loveformentera.eu/img/hero-1.jpg"
+          "u": "https://lovetenerife.eu/it/notizie/tornano-i-teide-de-oro-la-radio-di-tenerife-premia-per-la-43-volta/",
+          "i": "https://lovetenerife.eu/img/loc-puerto.jpg"
+        },
+        {
+          "p": "loveformentera",
+          "t": "Torna in libreria la storia delle Pitiusas: quarta edizione per un libro molto venduto",
+          "s": "Esce la quarta edizione di «Historia de Ibiza y Formentera», un volume che ha avuto un buon successo di vendite.",
+          "d": "2026-12-19",
+          "u": "https://loveformentera.eu/it/notizie/torna-in-libreria-la-storia-delle-pitiusas-quarta-edizione-per-un-libr/",
+          "i": "https://loveformentera.eu/img/hero-3.jpg"
         },
         {
           "p": "lovemykonos",
@@ -670,14 +734,6 @@
           "d": "2026-12-19",
           "u": "https://lovemykonos.eu/it/notizie/mykonos-contro-karditsa-la-partita-del-19-dicembre-si-vede-in-diretta/",
           "i": "https://lovemykonos.eu/img/loc-chora.jpg"
-        },
-        {
-          "p": "lovegarda",
-          "t": "Sirmione, dove trovare informazioni e lasciare le valigie a dicembre",
-          "s": "L'Infopoint vicino al Castello Scaligero resta aperto solo in alcuni giorni di dicembre, dalle 10 alle 16. Offre informazioni in cinque lingue, deposito bagagli e biglietti.",
-          "d": "2026-12-18",
-          "u": "https://lovegarda.eu/notizie/sirmione-dove-trovare-informazioni-e-lasciare-le-valigie-a-dicembre/",
-          "i": "https://lovegarda.eu/img/sp-sirmione.jpg"
         },
         {
           "p": "loveiseo",
@@ -712,68 +768,12 @@
           "i": "https://loveforte.eu/img/loc-forte.jpg"
         },
         {
-          "p": "lovericcione",
-          "t": "Natale nei parchi della Romagna: musical, presepi in acqua e neve a Oltremare",
-          "s": "Tra Rimini, Cattolica e Riccione i parchi Costa Edutainment propongono un programma per famiglie: un musical, i presepi sommersi e Babbo Natale con la Befana.",
-          "d": "2026-12-18",
-          "u": "https://lovericcione.eu/notizie/natale-nei-parchi-della-romagna-musical-presepi-in-acqua-e-neve-a-oltr/",
-          "i": "https://lovericcione.eu/img/hero-2.jpg"
-        },
-        {
-          "p": "lovelignano",
-          "t": "Il presepe di Lignano e la memoria della solidarietà dopo il terremoto",
-          "s": "A Lignano il presepe diventa un richiamo alla solidarietà che seguì il sisma, in un messaggio legato al mondo della cultura.",
-          "d": "2026-12-18",
-          "u": "https://lovelignano.eu/notizie/il-presepe-di-lignano-e-la-memoria-della-solidarieta-dopo-il-terremoto/",
-          "i": "https://lovelignano.eu/img/loc-sabbiadoro.jpg"
-        },
-        {
-          "p": "loveamalfi",
-          "t": "Allerta gialla in Costiera, stop al traffico sulla Statale a Tordigliano",
-          "s": "Per il maltempo la Statale Amalfitana resta chiusa a Tordigliano. È in vigore l'allerta gialla e il 23 dicembre è previsto un nuovo vertice.",
-          "d": "2026-12-18",
-          "u": "https://loveamalfi.eu/notizie/allerta-gialla-in-costiera-stop-al-traffico-sulla-statale-a-tordiglian/",
-          "i": "https://loveamalfi.eu/img/hero-2.jpg"
-        },
-        {
-          "p": "lovetaormina",
-          "t": "Giardini Naxos, parte il cantiere della nuova chiesa dedicata a Sant'Annibale Maria Di Francia",
-          "s": "Sono iniziati a Giardini Naxos i lavori per costruire un nuovo luogo di culto intitolato a Sant'Annibale Maria Di Francia.",
-          "d": "2026-12-18",
-          "u": "https://lovetaormina.eu/notizie/giardini-naxos-parte-il-cantiere-della-nuova-chiesa-dedicata-a-sant-an/",
-          "i": "https://lovetaormina.eu/img/hero-4.jpg"
-        },
-        {
-          "p": "lovesmeralda",
-          "t": "Natale in musica: Enrico Ruggeri sale sul palco a Porto Cervo",
-          "s": "Il cantautore milanese Enrico Ruggeri sarà in concerto a Porto Cervo il 27 dicembre, un appuntamento musicale nel cuore della Costa Smeralda durante le feste.",
-          "d": "2026-12-18",
-          "u": "https://lovesmeralda.eu/notizie/natale-in-musica-enrico-ruggeri-sale-sul-palco-a-porto-cervo/",
-          "i": "https://lovesmeralda.eu/img/loc-portocervo.jpg"
-        },
-        {
-          "p": "lovecortina",
-          "t": "Bob e skeleton, la Coppa del Mondo torna sulla pista Eugenio Monti",
-          "s": "Il fine settimana sportivo di Cortina ruota attorno alla pista olimpica, sede delle gare di Coppa del Mondo di bob e skeleton. Fondazione Cortina presenta anche il programma della stagione.",
-          "d": "2026-12-18",
-          "u": "https://lovecortina.eu/notizie/bob-e-skeleton-la-coppa-del-mondo-torna-sulla-pista-eugenio-monti/",
-          "i": "https://lovecortina.eu/img/loc-cortina.jpg"
-        },
-        {
           "p": "lovelivigno",
           "t": "Livigno entra nel clima delle feste tra neve e piste aperte",
           "s": "A Livigno si scia e ci si diverte sulla neve, mentre l'attenzione si sposta già sulle vacanze di Natale e Capodanno.",
           "d": "2026-12-18",
           "u": "https://lovelivigno.eu/notizie/livigno-entra-nel-clima-delle-feste-tra-neve-e-piste-aperte/",
           "i": "https://lovelivigno.eu/img/loc-livigno.jpg"
-        },
-        {
-          "p": "lovetenerife",
-          "t": "Antonia Varela Pérez diventa Figlia Prediletta di Tenerife",
-          "s": "Il Cabildo, il governo dell'isola, ha conferito ad Antonia Varela Pérez il titolo onorifico di Hija Predilecta de la Isla.",
-          "d": "2026-12-18",
-          "u": "https://lovetenerife.eu/it/notizie/antonia-varela-perez-diventa-figlia-prediletta-di-tenerife/",
-          "i": "https://lovetenerife.eu/img/hero-2.jpg"
         },
         {
           "p": "lovesantorini",
@@ -792,20 +792,76 @@
           "i": "https://lovecervinia.eu/img/loc-valtournenche.jpg"
         },
         {
-          "p": "loveportofino",
-          "t": "Rapallo, una scultura scomparsa dopo la guerra torna in basilica",
-          "s": "La basilica di Rapallo ha ritrovato un'opera scultorea che si credeva perduta dal dopoguerra. Viene descritta come un pezzo di grande rarità.",
+          "p": "lovegarda",
+          "t": "A Toscolano Maderno un museo conserva la memoria della Grande Guerra",
+          "s": "Il MU.RE. di Palazzo Benamati custodisce i reperti trovati sui monti dell'Alto Garda. Il museo organizza incontri e cerca volontari per le aperture.",
           "d": "2026-12-19",
-          "u": "https://loveportofino.eu/notizie/rapallo-una-scultura-scomparsa-dopo-la-guerra-torna-in-basilica/",
+          "u": "https://lovegarda.eu/notizie/a-toscolano-maderno-un-museo-conserva-la-memoria-della-grande-guerra/",
+          "i": "https://lovegarda.eu/img/sp-riva.jpg"
+        },
+        {
+          "p": "loveportofino",
+          "t": "A Rapallo il presepe racconta la città attraverso sette diorami",
+          "s": "Il presepe dei Pescatori dilettanti di Rapallo propone sette diorami dedicati ai sestrieri, le storiche suddivisioni della città.",
+          "d": "2026-12-19",
+          "u": "https://loveportofino.eu/notizie/a-rapallo-il-presepe-racconta-la-citta-attraverso-sette-diorami/",
           "i": "https://loveportofino.eu/img/loc-rapallo.jpg"
         },
         {
-          "p": "lovesalento",
-          "t": "Lecce travolto dall'Inter, e la protesta cresce",
-          "s": "Gli errori dei giallorossi aprono la strada alla goleada nerazzurra. Intorno alla squadra la contestazione diventa più forte.",
+          "p": "lovericcione",
+          "t": "Riccione, Capodanno in musica: nuova arena sul lungomare e tuffo in mare",
+          "s": "Dal 30 dicembre al primo gennaio concerti, dj set e fuochi d'artificio a ingresso libero tra Grand Hotel, spiaggia e Palazzo dei Congressi.",
           "d": "2026-12-19",
-          "u": "https://lovesalento.eu/notizie/lecce-travolto-dall-inter-e-la-protesta-cresce/",
+          "u": "https://lovericcione.eu/notizie/riccione-capodanno-in-musica-nuova-arena-sul-lungomare-e-tuffo-in-mare/",
+          "i": "https://lovericcione.eu/img/rc-riccione.jpg"
+        },
+        {
+          "p": "lovejesolo",
+          "t": "Errore dell'arbitro su un rigore: Bibione-Jesolo da rigiocare per intero",
+          "s": "Il direttore di gara ha ammesso davanti al giudice sportivo di aver sbagliato ad annullare un gol su rigore. La sfida tra Bibione e Jesolo ricomincerà da zero.",
+          "d": "2026-12-19",
+          "u": "https://lovejesolo.eu/notizie/errore-dell-arbitro-su-un-rigore-bibione-jesolo-da-rigiocare-per-inter/",
+          "i": "https://lovejesolo.eu/img/loc-lido.jpg"
+        },
+        {
+          "p": "loveamalfi",
+          "t": "A Maiori arriva O' Barão, il Brasile a tavola in Costiera",
+          "s": "Nuova apertura a Maiori: O' Barão porta la cucina brasiliana sulla Costiera Amalfitana, accanto ai sapori della tradizione locale.",
+          "d": "2026-12-19",
+          "u": "https://loveamalfi.eu/notizie/a-maiori-arriva-o-barao-il-brasile-a-tavola-in-costiera/",
+          "i": "https://loveamalfi.eu/img/loc-maiori.jpg"
+        },
+        {
+          "p": "lovecapri",
+          "t": "A Capri una grande antologica dedicata al pittore Felice Giordano",
+          "s": "Alla Fondazione Serena Messanelli Zweig di Capri è aperta fino al 18 gennaio la mostra antologica su Felice Giordano (1880-1964).",
+          "d": "2026-12-19",
+          "u": "https://lovecapri.eu/notizie/a-capri-una-grande-antologica-dedicata-al-pittore-felice-giordano/",
+          "i": "https://lovecapri.eu/img/loc-capri.jpg"
+        },
+        {
+          "p": "lovesalento",
+          "t": "Lecce, Di Francesco lascia la panchina: tre nomi per la successione",
+          "s": "L'allenatore Di Francesco si è dimesso dal Lecce. Per il dopo si parla di Liverani, Ballardini e Sottil.",
+          "d": "2026-12-19",
+          "u": "https://lovesalento.eu/notizie/lecce-di-francesco-lascia-la-panchina-tre-nomi-per-la-successione/",
           "i": "https://lovesalento.eu/img/loc-lecce.jpg"
+        },
+        {
+          "p": "lovetaormina",
+          "t": "Capodanno a Taormina: si va verso il 2027 con musica e festa all'aperto",
+          "s": "La città del teatro antico si organizza per salutare l'anno nuovo con un appuntamento di musica e intrattenimento in piazza.",
+          "d": "2026-12-19",
+          "u": "https://lovetaormina.eu/notizie/capodanno-a-taormina-si-va-verso-il-2027-con-musica-e-festa-all-aperto/",
+          "i": "https://lovetaormina.eu/img/hero-1.jpg"
+        },
+        {
+          "p": "lovesmeralda",
+          "t": "Christas Wonderland, a Arzachena l'idea di Nicoletta Orecchioni",
+          "s": "Nicoletta Orecchioni racconta come è nato Christas Wonderland, progetto di Arzachena che viene indicato come un'idea vincente.",
+          "d": "2026-12-19",
+          "u": "https://lovesmeralda.eu/notizie/christas-wonderland-a-arzachena-l-idea-di-nicoletta-orecchioni/",
+          "i": "https://lovesmeralda.eu/img/loc-baja.jpg"
         },
         {
           "p": "lovecampiglio",
@@ -817,11 +873,27 @@
         },
         {
           "p": "lovecourmayeur",
-          "t": "Stagione invernale a Courmayeur: piste nuove, passeggiate e serate in quota",
-          "s": "Courmayeur si prepara all'inverno con novità sulle piste, proposte per camminare sulla neve e cene in altitudine.",
+          "t": "A La Thuile apre ufficialmente la nuova telecabina Vedette",
+          "s": "Inaugurato a La Thuile l'impianto Vedette, una telecabina presentata con lo slogan The front line of Mont Blanc.",
           "d": "2026-12-19",
-          "u": "https://lovecourmayeur.eu/notizie/stagione-invernale-a-courmayeur-piste-nuove-passeggiate-e-serate-in-qu/",
-          "i": "https://lovecourmayeur.eu/img/loc-courmayeur.jpg"
+          "u": "https://lovecourmayeur.eu/notizie/a-la-thuile-apre-ufficialmente-la-nuova-telecabina-vedette/",
+          "i": "https://lovecourmayeur.eu/img/loc-pre.jpg"
+        },
+        {
+          "p": "lovetenerife",
+          "t": "Il Cabildo di Tenerife si veste di Natale con Ilusiones de Navidad",
+          "s": "La facciata del Cabildo, il governo dell'isola, si trasforma in uno scenario di fantasia grazie alla proposta natalizia Ilusiones de Navidad.",
+          "d": "2026-12-19",
+          "u": "https://lovetenerife.eu/it/notizie/il-cabildo-di-tenerife-si-veste-di-natale-con-ilusiones-de-navidad/",
+          "i": "https://lovetenerife.eu/img/hero-1.jpg"
+        },
+        {
+          "p": "loveformentera",
+          "t": "Arriva la perturbazione Diane: vento forte, pioggia e mare grosso alle Pitiusas",
+          "s": "La tempesta Diane si prepara a colpire Ibiza e Formentera con raffiche intense, piogge e mareggiate.",
+          "d": "2026-12-19",
+          "u": "https://loveformentera.eu/it/notizie/arriva-la-perturbazione-diane-vento-forte-pioggia-e-mare-grosso-alle-p/",
+          "i": "https://loveformentera.eu/img/hero-2.jpg"
         },
         {
           "p": "lovemykonos",
@@ -830,14 +902,6 @@
           "d": "2026-12-19",
           "u": "https://lovemykonos.eu/it/notizie/emily-in-paris-a-mykonos-quanto-e-costata-allo-stato-greco/",
           "i": "https://lovemykonos.eu/img/hero-2.jpg"
-        },
-        {
-          "p": "lovegarda",
-          "t": "Film d'avventura a Riva: l'8 maggio 2027 arriva l'Outdoor Film Tour",
-          "s": "Riva del Garda sarà l'unica tappa italiana dell'European Outdoor Film Tour 2027, in programma sabato 8 maggio nella Sala Garda durante gli Activation Days.",
-          "d": "2026-12-18",
-          "u": "https://lovegarda.eu/notizie/film-d-avventura-a-riva-l-8-maggio-2027-arriva-l-outdoor-film-tour/",
-          "i": "https://lovegarda.eu/img/sp-riva.jpg"
         },
         {
           "p": "loveiseo",
@@ -862,104 +926,96 @@
           "d": "2026-12-18",
           "u": "https://lovemaggiore.eu/notizie/battelli-sul-lago-maggiore-il-sindacato-sev-chiede-al-governo-di-non-f/",
           "i": "https://lovemaggiore.eu/img/hero-1.jpg"
-        },
-        {
-          "p": "loveforte",
-          "t": "Ultimo fine settimana di calcio del 2026, il Viareggio apre il turno",
-          "s": "Parte l'ultimo weekend calcistico dell'anno e il Viareggio è tra le squadre che scendono in campo per prime, già domani.",
-          "d": "2026-12-18",
-          "u": "https://loveforte.eu/notizie/ultimo-fine-settimana-di-calcio-del-2026-il-viareggio-apre-il-turno/",
-          "i": "https://loveforte.eu/img/loc-viareggio.jpg"
-        },
-        {
-          "p": "lovericcione",
-          "t": "Venerus a Riccione: la radio diventa un concerto allo Spazio Tondelli",
-          "s": "Sabato 19 dicembre alle 21 Venerus porta a Riccione Mixed Feelings Broadcasting Live, versione dal vivo del suo programma su LifeGate Radio.",
-          "d": "2026-12-18",
-          "u": "https://lovericcione.eu/notizie/venerus-a-riccione-la-radio-diventa-un-concerto-allo-spazio-tondelli/",
-          "i": "https://lovericcione.eu/img/hero-1.jpg"
-        },
-        {
-          "p": "lovejesolo",
-          "t": "Stop ai collegamenti durante il Natale, Cavallino-Treporti protesta con Actv",
-          "s": "La sospensione di alcuni collegamenti nel periodo natalizio apre un confronto tra il Comune di Cavallino-Treporti e l'azienda di trasporto Actv.",
-          "d": "2026-12-18",
-          "u": "https://lovejesolo.eu/notizie/stop-ai-collegamenti-durante-il-natale-cavallino-treporti-protesta-con/",
-          "i": "https://lovejesolo.eu/img/loc-cavallino.jpg"
-        },
-        {
-          "p": "lovelignano",
-          "t": "Lignano e Pasiano verso la finale di Coppa Italia",
-          "s": "Cresce l'attesa per la finale di Coppa Italia che vede di fronte Lignano e Pasiano. Le due realtà si preparano a una sfida da non sottovalutare.",
-          "d": "2026-12-18",
-          "u": "https://lovelignano.eu/notizie/lignano-e-pasiano-verso-la-finale-di-coppa-italia/",
-          "i": "https://lovelignano.eu/img/loc-sabbiadoro.jpg"
-        },
-        {
-          "p": "loveamalfi",
-          "t": "A Maiori il Natale si prepara con la parrocchia di Santa Maria a Mare",
-          "s": "È stato diffuso il calendario delle celebrazioni natalizie 2026 della parrocchia di Santa Maria a Mare, a Maiori.",
-          "d": "2026-12-18",
-          "u": "https://loveamalfi.eu/notizie/a-maiori-il-natale-si-prepara-con-la-parrocchia-di-santa-maria-a-mare/",
-          "i": "https://loveamalfi.eu/img/loc-maiori.jpg"
-        },
-        {
-          "p": "lovecapri",
-          "t": "Quindici giovani da Capri verso New York: le borse di studio per gli ambasciatori ONU",
-          "s": "Sono quindici le borse di studio destinate ai giovani ambasciatori delle Nazioni Unite, un percorso che collega Capri a New York.",
-          "d": "2026-12-18",
-          "u": "https://lovecapri.eu/notizie/quindici-giovani-da-capri-verso-new-york-le-borse-di-studio-per-gli-am/",
-          "i": "https://lovecapri.eu/img/loc-capri.jpg"
-        },
-        {
-          "p": "lovetaormina",
-          "t": "A Giardini Naxos si brinda con le storie di Mario D'Agostino",
-          "s": "Un racconto che unisce bevande e persone a Giardini Naxos, con Mario D'Agostino e i suoi pazienti al centro della scena.",
-          "d": "2026-12-18",
-          "u": "https://lovetaormina.eu/notizie/a-giardini-naxos-si-brinda-con-le-storie-di-mario-d-agostino/",
-          "i": "https://lovetaormina.eu/img/hero-4.jpg"
-        },
-        {
-          "p": "lovesmeralda",
-          "t": "Voci gospel dagli Stati Uniti in piazza ad Arzachena",
-          "s": "Il canto gospel di matrice americana arriva in Piazza Risorgimento, nel centro di Arzachena, e porta musica e atmosfera di festa nel cuore del paese.",
-          "d": "2026-12-18",
-          "u": "https://lovesmeralda.eu/notizie/voci-gospel-dagli-stati-uniti-in-piazza-ad-arzachena/",
-          "i": "https://lovesmeralda.eu/img/loc-baja.jpg"
         }
       ],
       "fr": [
         {
-          "p": "loveportofino",
-          "t": "Rapallo Honours Andrea Bacigalupo on 50 Years of Italy's First Bone Marrow Transplant",
-          "s": "Rapallo pays tribute to Andrea Bacigalupo on the 50th anniversary of Italy's first bone marrow transplant. Tourism, sport and volunteering are also in the news around the Tigullio.",
+          "p": "lovegarda",
+          "t": "Desenzano: town hall service desk hours over the festive season",
+          "s": "Desenzano's citizen services desk stays open during the holidays, with mornings only on 24 and 31 December. The Rivoltella desk is closed on 30 December.",
           "d": "2026-12-19",
-          "u": "https://loveportofino.eu/en/news/rapallo-ricorda-andrea-bacigalupo-e-i-cinquant-anni-del-trapianto-di-m/",
-          "i": "https://loveportofino.eu/img/loc-rapallo.jpg"
+          "u": "https://lovegarda.eu/en/news/desenzano-gli-uffici-comunali-a-natale-e-capodanno-le-aperture/",
+          "i": "https://lovegarda.eu/img/news-desenzano.jpg"
+        },
+        {
+          "p": "loveportofino",
+          "t": "Camogli: Young People and Tonnarella Fishermen Team Up for Le Mani del Mare",
+          "s": "A new project begins in Camogli, bringing young people together with the fishermen of the Tonnarella, with the sea as common ground.",
+          "d": "2026-12-19",
+          "u": "https://loveportofino.eu/en/news/camogli-giovani-e-pescatori-della-tonnarella-insieme-per-le-mani-del-m/",
+          "i": "https://loveportofino.eu/img/hero-2.jpg"
+        },
+        {
+          "p": "lovericcione",
+          "t": "Riccione hands out free invitations for the Notte dei Sogni on 26 December",
+          "s": "Free invitations are available from today for the evening at the Palacongressi, with the San Martino d'Oro awards, live music and a TV broadcast.",
+          "d": "2026-12-19",
+          "u": "https://lovericcione.eu/en/news/riccione-biglietti-gratuiti-per-la-notte-dei-sogni-del-26-dicembre/",
+          "i": "https://lovericcione.eu/img/hero-1.jpg"
         },
         {
           "p": "lovejesolo",
-          "t": "Referee admits penalty blunder: Bibione-Jesolo to be replayed in full",
-          "s": "The referee told the sports judge he was wrong to disallow a penalty goal. The match between Bibione and Jesolo will start again from zero.",
+          "t": "A train to the beaches: the Jesolo coastal railway idea is back",
+          "s": "The project of a rail link to the seaside resorts is under discussion again, put forward as a way to ease traffic along the coast.",
           "d": "2026-12-19",
-          "u": "https://lovejesolo.eu/en/news/errore-dell-arbitro-su-un-rigore-bibione-jesolo-da-rigiocare-per-inter/",
+          "u": "https://lovejesolo.eu/en/news/un-treno-per-le-spiagge-a-jesolo-rinasce-l-idea-della-ferrovia-sul-lit/",
           "i": "https://lovejesolo.eu/img/loc-lido.jpg"
         },
         {
-          "p": "lovecapri",
-          "t": "Capri Moves Early on Its Ban on Fireworks and Firecrackers",
-          "s": "Capri's town council has brought forward its ordinance against fireworks and firecrackers, ahead of the New Year celebrations.",
+          "p": "lovelignano",
+          "t": "Football: Legnago wraps up the year against Lignano",
+          "s": "For Legnago, the match against Lignano is the last of 2026. The aim is to end the calendar year on a high.",
           "d": "2026-12-19",
-          "u": "https://lovecapri.eu/en/news/capri-stop-ai-botti-il-comune-firma-l-ordinanza-in-anticipo/",
+          "u": "https://lovelignano.eu/en/news/calcio-il-legnago-chiude-l-anno-sfidando-il-lignano/",
+          "i": "https://lovelignano.eu/img/loc-sabbiadoro.jpg"
+        },
+        {
+          "p": "loveamalfi",
+          "t": "Christmas five-a-side tournament for young players in Maiori",
+          "s": "From 28 to 30 December, Maiori hosts the Xmas Cup, a three day five-a-side football tournament for the youngest players.",
+          "d": "2026-12-19",
+          "u": "https://loveamalfi.eu/en/news/a-maiori-torna-il-calcetto-di-natale-per-i-ragazzi/",
+          "i": "https://loveamalfi.eu/img/loc-maiori.jpg"
+        },
+        {
+          "p": "lovecapri",
+          "t": "Capri, Hollywood 2026: Two Winners Share the Top Prize",
+          "s": "The 2026 edition of Capri, Hollywood ends with a shared verdict: Je' So Pazzo and Michael take first place together.",
+          "d": "2026-12-19",
+          "u": "https://lovecapri.eu/en/news/capri-hollywood-2026-due-vincitori-a-pari-merito/",
           "i": "https://lovecapri.eu/img/loc-capri.jpg"
         },
         {
           "p": "lovesalento",
-          "t": "Lecce : l'avenir de Di Francesco en suspens après l'annulation de la séance",
-          "s": "L'entraîneur des Giallorossi serait proche du départ. L'entraînement de dimanche est annulé et l'on évoque une possible démission.",
+          "t": "Le Lecce balayé par l'Inter : cinq buts encaissés et un climat de plus en plus tendu",
+          "s": "Le Lecce encaisse cinq buts face à l'Inter. Pour les Milanais, c'est un nouveau départ ; pour les Salentins et leur entraîneur Di Francesco, la crise devient sérieuse.",
           "d": "2026-12-19",
-          "u": "https://lovesalento.eu/fr/actualites/lecce-il-futuro-di-di-francesco-in-bilico-dopo-lo-stop-alla-seduta/",
+          "u": "https://lovesalento.eu/fr/actualites/lecce-travolto-dall-inter-cinque-gol-subiti-e-clima-sempre-piu-diffici/",
           "i": "https://lovesalento.eu/img/loc-lecce.jpg"
+        },
+        {
+          "p": "lovetaormina",
+          "t": "Fashion in winter: Taomoda comes to Taormina",
+          "s": "Taomoda 2026 is going wintry, with big names expected in town.",
+          "d": "2026-12-19",
+          "u": "https://lovetaormina.eu/en/news/la-moda-d-inverno-sceglie-taormina-torna-taomoda/",
+          "i": "https://lovetaormina.eu/img/hero-1.jpg"
+        },
+        {
+          "p": "lovesmeralda",
+          "t": "Arzachena eyes 1.4 million tourist presences and plans for 2027",
+          "s": "Ragnedda points to tourism growth in Arzachena and names two priorities for 2027: the school and the sports hall.",
+          "d": "2026-12-19",
+          "u": "https://lovesmeralda.eu/en/news/arzachena-guarda-a-1-4-milioni-di-presenze-e-pianifica-il-2027/",
+          "i": "https://lovesmeralda.eu/img/loc-baja.jpg"
+        },
+        {
+          "p": "lovecortina",
+          "t": "Skeleton: Bagnis takes the World Cup lead after the Cortina stop",
+          "s": "After the races in Cortina d'Ampezzo, Italy's Amedeo Bagnis tops the overall skeleton World Cup standings.",
+          "d": "2026-12-19",
+          "u": "https://lovecortina.eu/en/news/skeleton-bagnis-e-in-testa-alla-coppa-del-mondo-dopo-la-tappa-di-corti/",
+          "i": "https://lovecortina.eu/img/loc-cortina.jpg"
         },
         {
           "p": "lovecampiglio",
@@ -971,19 +1027,27 @@
         },
         {
           "p": "lovecourmayeur",
-          "t": "La Thuile bets on the Vedette gondola, compared to Pila's Stella",
-          "s": "In La Thuile the Vedette gondola is likened to Pila's Stella, a lift meant to bring visitors a little closer to the sky.",
+          "t": "Skiing Across Two Countries: La Thuile and La Rosière in Espace San Bernardo",
+          "s": "The Espace San Bernardo ski area links La Thuile in Aosta Valley with La Rosière in France, offering a ski day in two countries.",
           "d": "2026-12-19",
-          "u": "https://lovecourmayeur.eu/en/news/la-thuile-punta-sulla-telecabina-vedette-paragonata-alla-stella-di-pil/",
+          "u": "https://lovecourmayeur.eu/en/news/sciare-tra-italia-e-francia-la-thuile-e-la-rosiere-unite-da-espace-san/",
           "i": "https://lovecourmayeur.eu/img/loc-pre.jpg"
         },
         {
-          "p": "loveformentera",
-          "t": "Christmas on the ward: Formentera's hospital wins the festive decoration prize",
-          "s": "The island's hospital has been named the best decorated for the holidays in the Christmas contest run by the regional Health Area.",
+          "p": "lovetenerife",
+          "t": "Teide de Oro awards return: Tenerife radio marks its 43rd edition",
+          "s": "Radio Club Tenerife holds the 43rd Teide de Oro awards on Friday, a long-running date on the island's calendar.",
           "d": "2026-12-19",
-          "u": "https://loveformentera.eu/news/natale-in-corsia-l-ospedale-di-formentera-vince-il-premio-per-le-decor/",
-          "i": "https://loveformentera.eu/img/hero-1.jpg"
+          "u": "https://lovetenerife.eu/news/tornano-i-teide-de-oro-la-radio-di-tenerife-premia-per-la-43-volta/",
+          "i": "https://lovetenerife.eu/img/loc-puerto.jpg"
+        },
+        {
+          "p": "loveformentera",
+          "t": "The history of the Pitiusas returns to bookshops with a fourth edition",
+          "s": "A fourth edition of «Historia de Ibiza y Formentera» has been published, a title that has sold well.",
+          "d": "2026-12-19",
+          "u": "https://loveformentera.eu/news/torna-in-libreria-la-storia-delle-pitiusas-quarta-edizione-per-un-libr/",
+          "i": "https://loveformentera.eu/img/hero-3.jpg"
         },
         {
           "p": "lovemykonos",
@@ -992,14 +1056,6 @@
           "d": "2026-12-19",
           "u": "https://lovemykonos.eu/news/mykonos-contro-karditsa-la-partita-del-19-dicembre-si-vede-in-diretta/",
           "i": "https://lovemykonos.eu/img/loc-chora.jpg"
-        },
-        {
-          "p": "lovegarda",
-          "t": "Sirmione in December: where to get tourist info, store luggage and buy tickets",
-          "s": "The Infopoint near the Scaliger Castle is open only on certain December days, from 10 am to 4 pm. It offers help in five languages, luggage storage and tickets.",
-          "d": "2026-12-18",
-          "u": "https://lovegarda.eu/en/news/sirmione-dove-trovare-informazioni-e-lasciare-le-valigie-a-dicembre/",
-          "i": "https://lovegarda.eu/img/sp-sirmione.jpg"
         },
         {
           "p": "loveiseo",
@@ -1034,68 +1090,12 @@
           "i": "https://loveforte.eu/img/loc-forte.jpg"
         },
         {
-          "p": "lovericcione",
-          "t": "Christmas in Romagna's parks: a musical, sunken nativity scenes and snow at Oltremare",
-          "s": "Costa Edutainment parks in Rimini, Cattolica and Riccione offer a family programme with a musical, underwater nativity scenes, Santa Claus and the Befana.",
-          "d": "2026-12-18",
-          "u": "https://lovericcione.eu/en/news/natale-nei-parchi-della-romagna-musical-presepi-in-acqua-e-neve-a-oltr/",
-          "i": "https://lovericcione.eu/img/hero-2.jpg"
-        },
-        {
-          "p": "lovelignano",
-          "t": "Lignano's nativity scene recalls the solidarity that followed the earthquake",
-          "s": "In Lignano, the nativity scene becomes a reminder of the solidarity shown after the earthquake, in a message tied to the cultural sphere.",
-          "d": "2026-12-18",
-          "u": "https://lovelignano.eu/en/news/il-presepe-di-lignano-e-la-memoria-della-solidarieta-dopo-il-terremoto/",
-          "i": "https://lovelignano.eu/img/loc-sabbiadoro.jpg"
-        },
-        {
-          "p": "loveamalfi",
-          "t": "Yellow alert on the Amalfi Coast as coastal road closes at Tordigliano",
-          "s": "Bad weather has closed the Amalfi coastal road at Tordigliano. A yellow alert is in force and a new meeting is planned for 23 December.",
-          "d": "2026-12-18",
-          "u": "https://loveamalfi.eu/en/news/allerta-gialla-in-costiera-stop-al-traffico-sulla-statale-a-tordiglian/",
-          "i": "https://loveamalfi.eu/img/hero-2.jpg"
-        },
-        {
-          "p": "lovetaormina",
-          "t": "Giardini Naxos starts building its new church to Saint Annibale Maria Di Francia",
-          "s": "Work has begun in Giardini Naxos on a new place of worship dedicated to Saint Annibale Maria Di Francia.",
-          "d": "2026-12-18",
-          "u": "https://lovetaormina.eu/en/news/giardini-naxos-parte-il-cantiere-della-nuova-chiesa-dedicata-a-sant-an/",
-          "i": "https://lovetaormina.eu/img/hero-4.jpg"
-        },
-        {
-          "p": "lovesmeralda",
-          "t": "Christmas Season Sounds: Enrico Ruggeri Takes the Stage in Porto Cervo",
-          "s": "Italian singer-songwriter Enrico Ruggeri will perform in Porto Cervo on 27 December, bringing live music to the heart of the Costa Smeralda over the holidays.",
-          "d": "2026-12-18",
-          "u": "https://lovesmeralda.eu/en/news/natale-in-musica-enrico-ruggeri-sale-sul-palco-a-porto-cervo/",
-          "i": "https://lovesmeralda.eu/img/loc-portocervo.jpg"
-        },
-        {
-          "p": "lovecortina",
-          "t": "Bobsleigh and skeleton World Cup returns to the Eugenio Monti track",
-          "s": "Cortina's sporting weekend centres on the Olympic track, which hosts the bobsleigh and skeleton World Cup races. Fondazione Cortina also presented its programme for the season.",
-          "d": "2026-12-18",
-          "u": "https://lovecortina.eu/en/news/bob-e-skeleton-la-coppa-del-mondo-torna-sulla-pista-eugenio-monti/",
-          "i": "https://lovecortina.eu/img/loc-cortina.jpg"
-        },
-        {
           "p": "lovelivigno",
           "t": "Livigno gets into the holiday spirit with snow and open slopes",
           "s": "Skiing and snow fun are in full swing in Livigno, while attention is already turning to Christmas and New Year.",
           "d": "2026-12-18",
           "u": "https://lovelivigno.eu/en/news/livigno-entra-nel-clima-delle-feste-tra-neve-e-piste-aperte/",
           "i": "https://lovelivigno.eu/img/loc-livigno.jpg"
-        },
-        {
-          "p": "lovetenerife",
-          "t": "Antonia Varela Pérez Named a Favourite Daughter of Tenerife",
-          "s": "The Cabildo, Tenerife's island government, has granted Antonia Varela Pérez the honorary title of Hija Predilecta de la Isla.",
-          "d": "2026-12-18",
-          "u": "https://lovetenerife.eu/news/antonia-varela-perez-diventa-figlia-prediletta-di-tenerife/",
-          "i": "https://lovetenerife.eu/img/hero-2.jpg"
         },
         {
           "p": "lovesantorini",
@@ -1114,20 +1114,76 @@
           "i": "https://lovecervinia.eu/img/loc-valtournenche.jpg"
         },
         {
-          "p": "loveportofino",
-          "t": "Rapallo Basilica Recovers Sculpture Lost After the War",
-          "s": "The basilica in Rapallo has found an artwork that had been considered lost since the post-war years. It is described as an extremely rare piece.",
+          "p": "lovegarda",
+          "t": "A small museum in Toscolano Maderno keeps the memory of the Great War alive",
+          "s": "The MU.RE. in Palazzo Benamati holds finds from the mountains of the upper Lake Garda area. It runs events and is looking for volunteers to keep its doors open.",
           "d": "2026-12-19",
-          "u": "https://loveportofino.eu/en/news/rapallo-una-scultura-scomparsa-dopo-la-guerra-torna-in-basilica/",
+          "u": "https://lovegarda.eu/en/news/a-toscolano-maderno-un-museo-conserva-la-memoria-della-grande-guerra/",
+          "i": "https://lovegarda.eu/img/sp-riva.jpg"
+        },
+        {
+          "p": "loveportofino",
+          "t": "Rapallo's Nativity Scene Tells the Town's Story in Seven Dioramas",
+          "s": "The nativity scene by Rapallo's Pescatori dilettanti features seven dioramas dedicated to the town's historic districts, the sestrieri.",
+          "d": "2026-12-19",
+          "u": "https://loveportofino.eu/en/news/a-rapallo-il-presepe-racconta-la-citta-attraverso-sette-diorami/",
           "i": "https://loveportofino.eu/img/loc-rapallo.jpg"
         },
         {
-          "p": "lovesalento",
-          "t": "Le Lecce balayé par l'Inter, la contestation monte",
-          "s": "Les erreurs des Giallorossi ouvrent la voie à une large victoire de l'Inter. Autour de l'équipe, la contestation se durcit.",
+          "p": "lovericcione",
+          "t": "New Year in Riccione: a new seafront arena, live music and a dip in the sea",
+          "s": "From 30 December to 1 January, Riccione offers free concerts, DJ sets and fireworks over the sea.",
           "d": "2026-12-19",
-          "u": "https://lovesalento.eu/fr/actualites/lecce-travolto-dall-inter-e-la-protesta-cresce/",
+          "u": "https://lovericcione.eu/en/news/riccione-capodanno-in-musica-nuova-arena-sul-lungomare-e-tuffo-in-mare/",
+          "i": "https://lovericcione.eu/img/rc-riccione.jpg"
+        },
+        {
+          "p": "lovejesolo",
+          "t": "Referee admits penalty blunder: Bibione-Jesolo to be replayed in full",
+          "s": "The referee told the sports judge he was wrong to disallow a penalty goal. The match between Bibione and Jesolo will start again from zero.",
+          "d": "2026-12-19",
+          "u": "https://lovejesolo.eu/en/news/errore-dell-arbitro-su-un-rigore-bibione-jesolo-da-rigiocare-per-inter/",
+          "i": "https://lovejesolo.eu/img/loc-lido.jpg"
+        },
+        {
+          "p": "loveamalfi",
+          "t": "O' Barão opens in Maiori, bringing Brazil to the Amalfi Coast table",
+          "s": "A new restaurant in Maiori, O' Barão, adds Brazilian cooking to the Amalfi Coast's food scene alongside local tradition.",
+          "d": "2026-12-19",
+          "u": "https://loveamalfi.eu/en/news/a-maiori-arriva-o-barao-il-brasile-a-tavola-in-costiera/",
+          "i": "https://loveamalfi.eu/img/loc-maiori.jpg"
+        },
+        {
+          "p": "lovecapri",
+          "t": "Capri hosts major retrospective of painter Felice Giordano",
+          "s": "The Fondazione Serena Messanelli Zweig on Capri is showing a retrospective of Felice Giordano (1880-1964) until 18 January.",
+          "d": "2026-12-19",
+          "u": "https://lovecapri.eu/en/news/a-capri-una-grande-antologica-dedicata-al-pittore-felice-giordano/",
+          "i": "https://lovecapri.eu/img/loc-capri.jpg"
+        },
+        {
+          "p": "lovesalento",
+          "t": "Lecce : Di Francesco quitte le banc, trois noms pour lui succéder",
+          "s": "L'entraîneur Di Francesco a démissionné du Lecce. Liverani, Ballardini et Sottil sont cités pour la suite.",
+          "d": "2026-12-19",
+          "u": "https://lovesalento.eu/fr/actualites/lecce-di-francesco-lascia-la-panchina-tre-nomi-per-la-successione/",
           "i": "https://lovesalento.eu/img/loc-lecce.jpg"
+        },
+        {
+          "p": "lovetaormina",
+          "t": "New Year's Eve in Taormina: Welcoming 2027 with Music and Celebration in the Square",
+          "s": "The town of the ancient theatre is getting ready to see in the new year with an open-air evening of music and entertainment.",
+          "d": "2026-12-19",
+          "u": "https://lovetaormina.eu/en/news/capodanno-a-taormina-si-va-verso-il-2027-con-musica-e-festa-all-aperto/",
+          "i": "https://lovetaormina.eu/img/hero-1.jpg"
+        },
+        {
+          "p": "lovesmeralda",
+          "t": "Christas Wonderland in Arzachena: Nicoletta Orecchioni on her idea",
+          "s": "Nicoletta Orecchioni explains how Christas Wonderland came about, a project in Arzachena described as a winning idea.",
+          "d": "2026-12-19",
+          "u": "https://lovesmeralda.eu/en/news/christas-wonderland-a-arzachena-l-idea-di-nicoletta-orecchioni/",
+          "i": "https://lovesmeralda.eu/img/loc-baja.jpg"
         },
         {
           "p": "lovecampiglio",
@@ -1139,11 +1195,27 @@
         },
         {
           "p": "lovecourmayeur",
-          "t": "Winter in Courmayeur: new slopes, walks and dinners up the mountain",
-          "s": "Courmayeur kicks off the winter with changes on the slopes, snow walks and dining at altitude.",
+          "t": "La Thuile officially opens its new Vedette gondola",
+          "s": "La Thuile has inaugurated the Vedette gondola lift, presented under the slogan The front line of Mont Blanc.",
           "d": "2026-12-19",
-          "u": "https://lovecourmayeur.eu/en/news/stagione-invernale-a-courmayeur-piste-nuove-passeggiate-e-serate-in-qu/",
-          "i": "https://lovecourmayeur.eu/img/loc-courmayeur.jpg"
+          "u": "https://lovecourmayeur.eu/en/news/a-la-thuile-apre-ufficialmente-la-nuova-telecabina-vedette/",
+          "i": "https://lovecourmayeur.eu/img/loc-pre.jpg"
+        },
+        {
+          "p": "lovetenerife",
+          "t": "Tenerife's Cabildo Gets a Christmas Makeover with Ilusiones de Navidad",
+          "s": "The facade of the Cabildo, the island's government, becomes a fantasy backdrop thanks to the Christmas project Ilusiones de Navidad.",
+          "d": "2026-12-19",
+          "u": "https://lovetenerife.eu/news/il-cabildo-di-tenerife-si-veste-di-natale-con-ilusiones-de-navidad/",
+          "i": "https://lovetenerife.eu/img/hero-1.jpg"
+        },
+        {
+          "p": "loveformentera",
+          "t": "Storm Diane heads for the Pitiusas with strong winds, rain and rough seas",
+          "s": "Storm Diane is expected to hit Ibiza and Formentera with strong gusts, rain and heavy seas.",
+          "d": "2026-12-19",
+          "u": "https://loveformentera.eu/news/arriva-la-perturbazione-diane-vento-forte-pioggia-e-mare-grosso-alle-p/",
+          "i": "https://loveformentera.eu/img/hero-2.jpg"
         },
         {
           "p": "lovemykonos",
@@ -1152,14 +1224,6 @@
           "d": "2026-12-19",
           "u": "https://lovemykonos.eu/news/emily-in-paris-a-mykonos-quanto-e-costata-allo-stato-greco/",
           "i": "https://lovemykonos.eu/img/hero-2.jpg"
-        },
-        {
-          "p": "lovegarda",
-          "t": "Adventure films in Riva: Outdoor Film Tour on 8 May 2027",
-          "s": "Riva del Garda will be the only Italian stop of the 2027 European Outdoor Film Tour, with a screening on Saturday 8 May during the Activation Days.",
-          "d": "2026-12-18",
-          "u": "https://lovegarda.eu/en/news/film-d-avventura-a-riva-l-8-maggio-2027-arriva-l-outdoor-film-tour/",
-          "i": "https://lovegarda.eu/img/sp-riva.jpg"
         },
         {
           "p": "loveiseo",
@@ -1184,104 +1248,96 @@
           "d": "2026-12-18",
           "u": "https://lovemaggiore.eu/en/news/battelli-sul-lago-maggiore-il-sindacato-sev-chiede-al-governo-di-non-f/",
           "i": "https://lovemaggiore.eu/img/hero-1.jpg"
-        },
-        {
-          "p": "loveforte",
-          "t": "Last football weekend of 2026: Viareggio kick off the round tomorrow",
-          "s": "The final football weekend of the year begins, and Viareggio are among the sides taking the field first, already tomorrow.",
-          "d": "2026-12-18",
-          "u": "https://loveforte.eu/en/news/ultimo-fine-settimana-di-calcio-del-2026-il-viareggio-apre-il-turno/",
-          "i": "https://loveforte.eu/img/loc-viareggio.jpg"
-        },
-        {
-          "p": "lovericcione",
-          "t": "Venerus in Riccione: from the radio studio to the Spazio Tondelli stage",
-          "s": "On Saturday 19 December at 9 pm, Venerus brings his LifeGate Radio show to Riccione as the live event Mixed Feelings Broadcasting Live.",
-          "d": "2026-12-18",
-          "u": "https://lovericcione.eu/en/news/venerus-a-riccione-la-radio-diventa-un-concerto-allo-spazio-tondelli/",
-          "i": "https://lovericcione.eu/img/hero-1.jpg"
-        },
-        {
-          "p": "lovejesolo",
-          "t": "No Services Over Christmas: Cavallino-Treporti Pushes Back Against Actv",
-          "s": "The suspension of some connections over the Christmas period has set Cavallino-Treporti against transport operator Actv.",
-          "d": "2026-12-18",
-          "u": "https://lovejesolo.eu/en/news/stop-ai-collegamenti-durante-il-natale-cavallino-treporti-protesta-con/",
-          "i": "https://lovejesolo.eu/img/loc-cavallino.jpg"
-        },
-        {
-          "p": "lovelignano",
-          "t": "Lignano and Pasiano look ahead to the Coppa Italia final",
-          "s": "Anticipation is growing for the Coppa Italia final between Lignano and Pasiano, as both sides prepare for an important match.",
-          "d": "2026-12-18",
-          "u": "https://lovelignano.eu/en/news/lignano-e-pasiano-verso-la-finale-di-coppa-italia/",
-          "i": "https://lovelignano.eu/img/loc-sabbiadoro.jpg"
-        },
-        {
-          "p": "loveamalfi",
-          "t": "Christmas in Maiori: the parish of Santa Maria a Mare unveils its programme",
-          "s": "The parish of Santa Maria a Mare in Maiori has released its calendar of Christmas celebrations for 2026.",
-          "d": "2026-12-18",
-          "u": "https://loveamalfi.eu/en/news/a-maiori-il-natale-si-prepara-con-la-parrocchia-di-santa-maria-a-mare/",
-          "i": "https://loveamalfi.eu/img/loc-maiori.jpg"
-        },
-        {
-          "p": "lovecapri",
-          "t": "Fifteen young people from Capri to New York: scholarships for UN youth ambassadors",
-          "s": "Fifteen scholarships are set aside for young ambassadors of the United Nations, linking Capri with New York.",
-          "d": "2026-12-18",
-          "u": "https://lovecapri.eu/en/news/quindici-giovani-da-capri-verso-new-york-le-borse-di-studio-per-gli-am/",
-          "i": "https://lovecapri.eu/img/loc-capri.jpg"
-        },
-        {
-          "p": "lovetaormina",
-          "t": "Stories to Sip Slowly in Giardini Naxos with Mario D'Agostino",
-          "s": "A story from Giardini Naxos that puts Mario D'Agostino and his \"patients\" at the center.",
-          "d": "2026-12-18",
-          "u": "https://lovetaormina.eu/en/news/a-giardini-naxos-si-brinda-con-le-storie-di-mario-d-agostino/",
-          "i": "https://lovetaormina.eu/img/hero-4.jpg"
-        },
-        {
-          "p": "lovesmeralda",
-          "t": "American gospel voices fill the square in Arzachena",
-          "s": "American gospel music comes to Piazza Risorgimento in the centre of Arzachena, bringing live music and a festive mood to the town.",
-          "d": "2026-12-18",
-          "u": "https://lovesmeralda.eu/en/news/voci-gospel-dagli-stati-uniti-in-piazza-ad-arzachena/",
-          "i": "https://lovesmeralda.eu/img/loc-baja.jpg"
         }
       ],
       "en": [
         {
-          "p": "loveportofino",
-          "t": "Rapallo Honours Andrea Bacigalupo on 50 Years of Italy's First Bone Marrow Transplant",
-          "s": "Rapallo pays tribute to Andrea Bacigalupo on the 50th anniversary of Italy's first bone marrow transplant. Tourism, sport and volunteering are also in the news around the Tigullio.",
+          "p": "lovegarda",
+          "t": "Desenzano: town hall service desk hours over the festive season",
+          "s": "Desenzano's citizen services desk stays open during the holidays, with mornings only on 24 and 31 December. The Rivoltella desk is closed on 30 December.",
           "d": "2026-12-19",
-          "u": "https://loveportofino.eu/en/news/rapallo-ricorda-andrea-bacigalupo-e-i-cinquant-anni-del-trapianto-di-m/",
-          "i": "https://loveportofino.eu/img/loc-rapallo.jpg"
+          "u": "https://lovegarda.eu/en/news/desenzano-gli-uffici-comunali-a-natale-e-capodanno-le-aperture/",
+          "i": "https://lovegarda.eu/img/news-desenzano.jpg"
+        },
+        {
+          "p": "loveportofino",
+          "t": "Camogli: Young People and Tonnarella Fishermen Team Up for Le Mani del Mare",
+          "s": "A new project begins in Camogli, bringing young people together with the fishermen of the Tonnarella, with the sea as common ground.",
+          "d": "2026-12-19",
+          "u": "https://loveportofino.eu/en/news/camogli-giovani-e-pescatori-della-tonnarella-insieme-per-le-mani-del-m/",
+          "i": "https://loveportofino.eu/img/hero-2.jpg"
+        },
+        {
+          "p": "lovericcione",
+          "t": "Riccione hands out free invitations for the Notte dei Sogni on 26 December",
+          "s": "Free invitations are available from today for the evening at the Palacongressi, with the San Martino d'Oro awards, live music and a TV broadcast.",
+          "d": "2026-12-19",
+          "u": "https://lovericcione.eu/en/news/riccione-biglietti-gratuiti-per-la-notte-dei-sogni-del-26-dicembre/",
+          "i": "https://lovericcione.eu/img/hero-1.jpg"
         },
         {
           "p": "lovejesolo",
-          "t": "Referee admits penalty blunder: Bibione-Jesolo to be replayed in full",
-          "s": "The referee told the sports judge he was wrong to disallow a penalty goal. The match between Bibione and Jesolo will start again from zero.",
+          "t": "A train to the beaches: the Jesolo coastal railway idea is back",
+          "s": "The project of a rail link to the seaside resorts is under discussion again, put forward as a way to ease traffic along the coast.",
           "d": "2026-12-19",
-          "u": "https://lovejesolo.eu/en/news/errore-dell-arbitro-su-un-rigore-bibione-jesolo-da-rigiocare-per-inter/",
+          "u": "https://lovejesolo.eu/en/news/un-treno-per-le-spiagge-a-jesolo-rinasce-l-idea-della-ferrovia-sul-lit/",
           "i": "https://lovejesolo.eu/img/loc-lido.jpg"
         },
         {
-          "p": "lovecapri",
-          "t": "Capri Moves Early on Its Ban on Fireworks and Firecrackers",
-          "s": "Capri's town council has brought forward its ordinance against fireworks and firecrackers, ahead of the New Year celebrations.",
+          "p": "lovelignano",
+          "t": "Football: Legnago wraps up the year against Lignano",
+          "s": "For Legnago, the match against Lignano is the last of 2026. The aim is to end the calendar year on a high.",
           "d": "2026-12-19",
-          "u": "https://lovecapri.eu/en/news/capri-stop-ai-botti-il-comune-firma-l-ordinanza-in-anticipo/",
+          "u": "https://lovelignano.eu/en/news/calcio-il-legnago-chiude-l-anno-sfidando-il-lignano/",
+          "i": "https://lovelignano.eu/img/loc-sabbiadoro.jpg"
+        },
+        {
+          "p": "loveamalfi",
+          "t": "Christmas five-a-side tournament for young players in Maiori",
+          "s": "From 28 to 30 December, Maiori hosts the Xmas Cup, a three day five-a-side football tournament for the youngest players.",
+          "d": "2026-12-19",
+          "u": "https://loveamalfi.eu/en/news/a-maiori-torna-il-calcetto-di-natale-per-i-ragazzi/",
+          "i": "https://loveamalfi.eu/img/loc-maiori.jpg"
+        },
+        {
+          "p": "lovecapri",
+          "t": "Capri, Hollywood 2026: Two Winners Share the Top Prize",
+          "s": "The 2026 edition of Capri, Hollywood ends with a shared verdict: Je' So Pazzo and Michael take first place together.",
+          "d": "2026-12-19",
+          "u": "https://lovecapri.eu/en/news/capri-hollywood-2026-due-vincitori-a-pari-merito/",
           "i": "https://lovecapri.eu/img/loc-capri.jpg"
         },
         {
           "p": "lovesalento",
-          "t": "Lecce: Di Francesco's future uncertain after training session is cancelled",
-          "s": "The coach of the Giallorossi is reportedly close to leaving. Sunday's training is off and a possible resignation is being discussed.",
+          "t": "Lecce swept aside by Inter: five goals conceded and a tougher mood ahead",
+          "s": "Lecce concede five goals to Inter. For the Milan side it is a fresh start; for Lecce and coach Di Francesco, the crisis is getting serious.",
           "d": "2026-12-19",
-          "u": "https://lovesalento.eu/en/news/lecce-il-futuro-di-di-francesco-in-bilico-dopo-lo-stop-alla-seduta/",
+          "u": "https://lovesalento.eu/en/news/lecce-travolto-dall-inter-cinque-gol-subiti-e-clima-sempre-piu-diffici/",
           "i": "https://lovesalento.eu/img/loc-lecce.jpg"
+        },
+        {
+          "p": "lovetaormina",
+          "t": "Fashion in winter: Taomoda comes to Taormina",
+          "s": "Taomoda 2026 is going wintry, with big names expected in town.",
+          "d": "2026-12-19",
+          "u": "https://lovetaormina.eu/en/news/la-moda-d-inverno-sceglie-taormina-torna-taomoda/",
+          "i": "https://lovetaormina.eu/img/hero-1.jpg"
+        },
+        {
+          "p": "lovesmeralda",
+          "t": "Arzachena eyes 1.4 million tourist presences and plans for 2027",
+          "s": "Ragnedda points to tourism growth in Arzachena and names two priorities for 2027: the school and the sports hall.",
+          "d": "2026-12-19",
+          "u": "https://lovesmeralda.eu/en/news/arzachena-guarda-a-1-4-milioni-di-presenze-e-pianifica-il-2027/",
+          "i": "https://lovesmeralda.eu/img/loc-baja.jpg"
+        },
+        {
+          "p": "lovecortina",
+          "t": "Skeleton: Bagnis takes the World Cup lead after the Cortina stop",
+          "s": "After the races in Cortina d'Ampezzo, Italy's Amedeo Bagnis tops the overall skeleton World Cup standings.",
+          "d": "2026-12-19",
+          "u": "https://lovecortina.eu/en/news/skeleton-bagnis-e-in-testa-alla-coppa-del-mondo-dopo-la-tappa-di-corti/",
+          "i": "https://lovecortina.eu/img/loc-cortina.jpg"
         },
         {
           "p": "lovecampiglio",
@@ -1293,19 +1349,27 @@
         },
         {
           "p": "lovecourmayeur",
-          "t": "La Thuile bets on the Vedette gondola, compared to Pila's Stella",
-          "s": "In La Thuile the Vedette gondola is likened to Pila's Stella, a lift meant to bring visitors a little closer to the sky.",
+          "t": "Skiing Across Two Countries: La Thuile and La Rosière in Espace San Bernardo",
+          "s": "The Espace San Bernardo ski area links La Thuile in Aosta Valley with La Rosière in France, offering a ski day in two countries.",
           "d": "2026-12-19",
-          "u": "https://lovecourmayeur.eu/en/news/la-thuile-punta-sulla-telecabina-vedette-paragonata-alla-stella-di-pil/",
+          "u": "https://lovecourmayeur.eu/en/news/sciare-tra-italia-e-francia-la-thuile-e-la-rosiere-unite-da-espace-san/",
           "i": "https://lovecourmayeur.eu/img/loc-pre.jpg"
         },
         {
-          "p": "loveformentera",
-          "t": "Christmas on the ward: Formentera's hospital wins the festive decoration prize",
-          "s": "The island's hospital has been named the best decorated for the holidays in the Christmas contest run by the regional Health Area.",
+          "p": "lovetenerife",
+          "t": "Teide de Oro awards return: Tenerife radio marks its 43rd edition",
+          "s": "Radio Club Tenerife holds the 43rd Teide de Oro awards on Friday, a long-running date on the island's calendar.",
           "d": "2026-12-19",
-          "u": "https://loveformentera.eu/news/natale-in-corsia-l-ospedale-di-formentera-vince-il-premio-per-le-decor/",
-          "i": "https://loveformentera.eu/img/hero-1.jpg"
+          "u": "https://lovetenerife.eu/news/tornano-i-teide-de-oro-la-radio-di-tenerife-premia-per-la-43-volta/",
+          "i": "https://lovetenerife.eu/img/loc-puerto.jpg"
+        },
+        {
+          "p": "loveformentera",
+          "t": "The history of the Pitiusas returns to bookshops with a fourth edition",
+          "s": "A fourth edition of «Historia de Ibiza y Formentera» has been published, a title that has sold well.",
+          "d": "2026-12-19",
+          "u": "https://loveformentera.eu/news/torna-in-libreria-la-storia-delle-pitiusas-quarta-edizione-per-un-libr/",
+          "i": "https://loveformentera.eu/img/hero-3.jpg"
         },
         {
           "p": "lovemykonos",
@@ -1314,14 +1378,6 @@
           "d": "2026-12-19",
           "u": "https://lovemykonos.eu/news/mykonos-contro-karditsa-la-partita-del-19-dicembre-si-vede-in-diretta/",
           "i": "https://lovemykonos.eu/img/loc-chora.jpg"
-        },
-        {
-          "p": "lovegarda",
-          "t": "Sirmione in December: where to get tourist info, store luggage and buy tickets",
-          "s": "The Infopoint near the Scaliger Castle is open only on certain December days, from 10 am to 4 pm. It offers help in five languages, luggage storage and tickets.",
-          "d": "2026-12-18",
-          "u": "https://lovegarda.eu/en/news/sirmione-dove-trovare-informazioni-e-lasciare-le-valigie-a-dicembre/",
-          "i": "https://lovegarda.eu/img/sp-sirmione.jpg"
         },
         {
           "p": "loveiseo",
@@ -1356,68 +1412,12 @@
           "i": "https://loveforte.eu/img/loc-forte.jpg"
         },
         {
-          "p": "lovericcione",
-          "t": "Christmas in Romagna's parks: a musical, sunken nativity scenes and snow at Oltremare",
-          "s": "Costa Edutainment parks in Rimini, Cattolica and Riccione offer a family programme with a musical, underwater nativity scenes, Santa Claus and the Befana.",
-          "d": "2026-12-18",
-          "u": "https://lovericcione.eu/en/news/natale-nei-parchi-della-romagna-musical-presepi-in-acqua-e-neve-a-oltr/",
-          "i": "https://lovericcione.eu/img/hero-2.jpg"
-        },
-        {
-          "p": "lovelignano",
-          "t": "Lignano's nativity scene recalls the solidarity that followed the earthquake",
-          "s": "In Lignano, the nativity scene becomes a reminder of the solidarity shown after the earthquake, in a message tied to the cultural sphere.",
-          "d": "2026-12-18",
-          "u": "https://lovelignano.eu/en/news/il-presepe-di-lignano-e-la-memoria-della-solidarieta-dopo-il-terremoto/",
-          "i": "https://lovelignano.eu/img/loc-sabbiadoro.jpg"
-        },
-        {
-          "p": "loveamalfi",
-          "t": "Yellow alert on the Amalfi Coast as coastal road closes at Tordigliano",
-          "s": "Bad weather has closed the Amalfi coastal road at Tordigliano. A yellow alert is in force and a new meeting is planned for 23 December.",
-          "d": "2026-12-18",
-          "u": "https://loveamalfi.eu/en/news/allerta-gialla-in-costiera-stop-al-traffico-sulla-statale-a-tordiglian/",
-          "i": "https://loveamalfi.eu/img/hero-2.jpg"
-        },
-        {
-          "p": "lovetaormina",
-          "t": "Giardini Naxos starts building its new church to Saint Annibale Maria Di Francia",
-          "s": "Work has begun in Giardini Naxos on a new place of worship dedicated to Saint Annibale Maria Di Francia.",
-          "d": "2026-12-18",
-          "u": "https://lovetaormina.eu/en/news/giardini-naxos-parte-il-cantiere-della-nuova-chiesa-dedicata-a-sant-an/",
-          "i": "https://lovetaormina.eu/img/hero-4.jpg"
-        },
-        {
-          "p": "lovesmeralda",
-          "t": "Christmas Season Sounds: Enrico Ruggeri Takes the Stage in Porto Cervo",
-          "s": "Italian singer-songwriter Enrico Ruggeri will perform in Porto Cervo on 27 December, bringing live music to the heart of the Costa Smeralda over the holidays.",
-          "d": "2026-12-18",
-          "u": "https://lovesmeralda.eu/en/news/natale-in-musica-enrico-ruggeri-sale-sul-palco-a-porto-cervo/",
-          "i": "https://lovesmeralda.eu/img/loc-portocervo.jpg"
-        },
-        {
-          "p": "lovecortina",
-          "t": "Bobsleigh and skeleton World Cup returns to the Eugenio Monti track",
-          "s": "Cortina's sporting weekend centres on the Olympic track, which hosts the bobsleigh and skeleton World Cup races. Fondazione Cortina also presented its programme for the season.",
-          "d": "2026-12-18",
-          "u": "https://lovecortina.eu/en/news/bob-e-skeleton-la-coppa-del-mondo-torna-sulla-pista-eugenio-monti/",
-          "i": "https://lovecortina.eu/img/loc-cortina.jpg"
-        },
-        {
           "p": "lovelivigno",
           "t": "Livigno gets into the holiday spirit with snow and open slopes",
           "s": "Skiing and snow fun are in full swing in Livigno, while attention is already turning to Christmas and New Year.",
           "d": "2026-12-18",
           "u": "https://lovelivigno.eu/en/news/livigno-entra-nel-clima-delle-feste-tra-neve-e-piste-aperte/",
           "i": "https://lovelivigno.eu/img/loc-livigno.jpg"
-        },
-        {
-          "p": "lovetenerife",
-          "t": "Antonia Varela Pérez Named a Favourite Daughter of Tenerife",
-          "s": "The Cabildo, Tenerife's island government, has granted Antonia Varela Pérez the honorary title of Hija Predilecta de la Isla.",
-          "d": "2026-12-18",
-          "u": "https://lovetenerife.eu/news/antonia-varela-perez-diventa-figlia-prediletta-di-tenerife/",
-          "i": "https://lovetenerife.eu/img/hero-2.jpg"
         },
         {
           "p": "lovesantorini",
@@ -1436,20 +1436,76 @@
           "i": "https://lovecervinia.eu/img/loc-valtournenche.jpg"
         },
         {
-          "p": "loveportofino",
-          "t": "Rapallo Basilica Recovers Sculpture Lost After the War",
-          "s": "The basilica in Rapallo has found an artwork that had been considered lost since the post-war years. It is described as an extremely rare piece.",
+          "p": "lovegarda",
+          "t": "A small museum in Toscolano Maderno keeps the memory of the Great War alive",
+          "s": "The MU.RE. in Palazzo Benamati holds finds from the mountains of the upper Lake Garda area. It runs events and is looking for volunteers to keep its doors open.",
           "d": "2026-12-19",
-          "u": "https://loveportofino.eu/en/news/rapallo-una-scultura-scomparsa-dopo-la-guerra-torna-in-basilica/",
+          "u": "https://lovegarda.eu/en/news/a-toscolano-maderno-un-museo-conserva-la-memoria-della-grande-guerra/",
+          "i": "https://lovegarda.eu/img/sp-riva.jpg"
+        },
+        {
+          "p": "loveportofino",
+          "t": "Rapallo's Nativity Scene Tells the Town's Story in Seven Dioramas",
+          "s": "The nativity scene by Rapallo's Pescatori dilettanti features seven dioramas dedicated to the town's historic districts, the sestrieri.",
+          "d": "2026-12-19",
+          "u": "https://loveportofino.eu/en/news/a-rapallo-il-presepe-racconta-la-citta-attraverso-sette-diorami/",
           "i": "https://loveportofino.eu/img/loc-rapallo.jpg"
         },
         {
-          "p": "lovesalento",
-          "t": "Lecce swept aside by Inter as protest grows louder",
-          "s": "Mistakes by the Giallorossi open the door to a heavy Inter win, while the discontent around the team gets sharper.",
+          "p": "lovericcione",
+          "t": "New Year in Riccione: a new seafront arena, live music and a dip in the sea",
+          "s": "From 30 December to 1 January, Riccione offers free concerts, DJ sets and fireworks over the sea.",
           "d": "2026-12-19",
-          "u": "https://lovesalento.eu/en/news/lecce-travolto-dall-inter-e-la-protesta-cresce/",
+          "u": "https://lovericcione.eu/en/news/riccione-capodanno-in-musica-nuova-arena-sul-lungomare-e-tuffo-in-mare/",
+          "i": "https://lovericcione.eu/img/rc-riccione.jpg"
+        },
+        {
+          "p": "lovejesolo",
+          "t": "Referee admits penalty blunder: Bibione-Jesolo to be replayed in full",
+          "s": "The referee told the sports judge he was wrong to disallow a penalty goal. The match between Bibione and Jesolo will start again from zero.",
+          "d": "2026-12-19",
+          "u": "https://lovejesolo.eu/en/news/errore-dell-arbitro-su-un-rigore-bibione-jesolo-da-rigiocare-per-inter/",
+          "i": "https://lovejesolo.eu/img/loc-lido.jpg"
+        },
+        {
+          "p": "loveamalfi",
+          "t": "O' Barão opens in Maiori, bringing Brazil to the Amalfi Coast table",
+          "s": "A new restaurant in Maiori, O' Barão, adds Brazilian cooking to the Amalfi Coast's food scene alongside local tradition.",
+          "d": "2026-12-19",
+          "u": "https://loveamalfi.eu/en/news/a-maiori-arriva-o-barao-il-brasile-a-tavola-in-costiera/",
+          "i": "https://loveamalfi.eu/img/loc-maiori.jpg"
+        },
+        {
+          "p": "lovecapri",
+          "t": "Capri hosts major retrospective of painter Felice Giordano",
+          "s": "The Fondazione Serena Messanelli Zweig on Capri is showing a retrospective of Felice Giordano (1880-1964) until 18 January.",
+          "d": "2026-12-19",
+          "u": "https://lovecapri.eu/en/news/a-capri-una-grande-antologica-dedicata-al-pittore-felice-giordano/",
+          "i": "https://lovecapri.eu/img/loc-capri.jpg"
+        },
+        {
+          "p": "lovesalento",
+          "t": "Lecce: Di Francesco steps down, three names in the running to replace him",
+          "s": "Coach Di Francesco has resigned from Lecce. Liverani, Ballardini and Sottil are the names mentioned for the job.",
+          "d": "2026-12-19",
+          "u": "https://lovesalento.eu/en/news/lecce-di-francesco-lascia-la-panchina-tre-nomi-per-la-successione/",
           "i": "https://lovesalento.eu/img/loc-lecce.jpg"
+        },
+        {
+          "p": "lovetaormina",
+          "t": "New Year's Eve in Taormina: Welcoming 2027 with Music and Celebration in the Square",
+          "s": "The town of the ancient theatre is getting ready to see in the new year with an open-air evening of music and entertainment.",
+          "d": "2026-12-19",
+          "u": "https://lovetaormina.eu/en/news/capodanno-a-taormina-si-va-verso-il-2027-con-musica-e-festa-all-aperto/",
+          "i": "https://lovetaormina.eu/img/hero-1.jpg"
+        },
+        {
+          "p": "lovesmeralda",
+          "t": "Christas Wonderland in Arzachena: Nicoletta Orecchioni on her idea",
+          "s": "Nicoletta Orecchioni explains how Christas Wonderland came about, a project in Arzachena described as a winning idea.",
+          "d": "2026-12-19",
+          "u": "https://lovesmeralda.eu/en/news/christas-wonderland-a-arzachena-l-idea-di-nicoletta-orecchioni/",
+          "i": "https://lovesmeralda.eu/img/loc-baja.jpg"
         },
         {
           "p": "lovecampiglio",
@@ -1461,11 +1517,27 @@
         },
         {
           "p": "lovecourmayeur",
-          "t": "Winter in Courmayeur: new slopes, walks and dinners up the mountain",
-          "s": "Courmayeur kicks off the winter with changes on the slopes, snow walks and dining at altitude.",
+          "t": "La Thuile officially opens its new Vedette gondola",
+          "s": "La Thuile has inaugurated the Vedette gondola lift, presented under the slogan The front line of Mont Blanc.",
           "d": "2026-12-19",
-          "u": "https://lovecourmayeur.eu/en/news/stagione-invernale-a-courmayeur-piste-nuove-passeggiate-e-serate-in-qu/",
-          "i": "https://lovecourmayeur.eu/img/loc-courmayeur.jpg"
+          "u": "https://lovecourmayeur.eu/en/news/a-la-thuile-apre-ufficialmente-la-nuova-telecabina-vedette/",
+          "i": "https://lovecourmayeur.eu/img/loc-pre.jpg"
+        },
+        {
+          "p": "lovetenerife",
+          "t": "Tenerife's Cabildo Gets a Christmas Makeover with Ilusiones de Navidad",
+          "s": "The facade of the Cabildo, the island's government, becomes a fantasy backdrop thanks to the Christmas project Ilusiones de Navidad.",
+          "d": "2026-12-19",
+          "u": "https://lovetenerife.eu/news/il-cabildo-di-tenerife-si-veste-di-natale-con-ilusiones-de-navidad/",
+          "i": "https://lovetenerife.eu/img/hero-1.jpg"
+        },
+        {
+          "p": "loveformentera",
+          "t": "Storm Diane heads for the Pitiusas with strong winds, rain and rough seas",
+          "s": "Storm Diane is expected to hit Ibiza and Formentera with strong gusts, rain and heavy seas.",
+          "d": "2026-12-19",
+          "u": "https://loveformentera.eu/news/arriva-la-perturbazione-diane-vento-forte-pioggia-e-mare-grosso-alle-p/",
+          "i": "https://loveformentera.eu/img/hero-2.jpg"
         },
         {
           "p": "lovemykonos",
@@ -1474,14 +1546,6 @@
           "d": "2026-12-19",
           "u": "https://lovemykonos.eu/news/emily-in-paris-a-mykonos-quanto-e-costata-allo-stato-greco/",
           "i": "https://lovemykonos.eu/img/hero-2.jpg"
-        },
-        {
-          "p": "lovegarda",
-          "t": "Adventure films in Riva: Outdoor Film Tour on 8 May 2027",
-          "s": "Riva del Garda will be the only Italian stop of the 2027 European Outdoor Film Tour, with a screening on Saturday 8 May during the Activation Days.",
-          "d": "2026-12-18",
-          "u": "https://lovegarda.eu/en/news/film-d-avventura-a-riva-l-8-maggio-2027-arriva-l-outdoor-film-tour/",
-          "i": "https://lovegarda.eu/img/sp-riva.jpg"
         },
         {
           "p": "loveiseo",
@@ -1506,70 +1570,6 @@
           "d": "2026-12-18",
           "u": "https://lovemaggiore.eu/en/news/battelli-sul-lago-maggiore-il-sindacato-sev-chiede-al-governo-di-non-f/",
           "i": "https://lovemaggiore.eu/img/hero-1.jpg"
-        },
-        {
-          "p": "loveforte",
-          "t": "Last football weekend of 2026: Viareggio kick off the round tomorrow",
-          "s": "The final football weekend of the year begins, and Viareggio are among the sides taking the field first, already tomorrow.",
-          "d": "2026-12-18",
-          "u": "https://loveforte.eu/en/news/ultimo-fine-settimana-di-calcio-del-2026-il-viareggio-apre-il-turno/",
-          "i": "https://loveforte.eu/img/loc-viareggio.jpg"
-        },
-        {
-          "p": "lovericcione",
-          "t": "Venerus in Riccione: from the radio studio to the Spazio Tondelli stage",
-          "s": "On Saturday 19 December at 9 pm, Venerus brings his LifeGate Radio show to Riccione as the live event Mixed Feelings Broadcasting Live.",
-          "d": "2026-12-18",
-          "u": "https://lovericcione.eu/en/news/venerus-a-riccione-la-radio-diventa-un-concerto-allo-spazio-tondelli/",
-          "i": "https://lovericcione.eu/img/hero-1.jpg"
-        },
-        {
-          "p": "lovejesolo",
-          "t": "No Services Over Christmas: Cavallino-Treporti Pushes Back Against Actv",
-          "s": "The suspension of some connections over the Christmas period has set Cavallino-Treporti against transport operator Actv.",
-          "d": "2026-12-18",
-          "u": "https://lovejesolo.eu/en/news/stop-ai-collegamenti-durante-il-natale-cavallino-treporti-protesta-con/",
-          "i": "https://lovejesolo.eu/img/loc-cavallino.jpg"
-        },
-        {
-          "p": "lovelignano",
-          "t": "Lignano and Pasiano look ahead to the Coppa Italia final",
-          "s": "Anticipation is growing for the Coppa Italia final between Lignano and Pasiano, as both sides prepare for an important match.",
-          "d": "2026-12-18",
-          "u": "https://lovelignano.eu/en/news/lignano-e-pasiano-verso-la-finale-di-coppa-italia/",
-          "i": "https://lovelignano.eu/img/loc-sabbiadoro.jpg"
-        },
-        {
-          "p": "loveamalfi",
-          "t": "Christmas in Maiori: the parish of Santa Maria a Mare unveils its programme",
-          "s": "The parish of Santa Maria a Mare in Maiori has released its calendar of Christmas celebrations for 2026.",
-          "d": "2026-12-18",
-          "u": "https://loveamalfi.eu/en/news/a-maiori-il-natale-si-prepara-con-la-parrocchia-di-santa-maria-a-mare/",
-          "i": "https://loveamalfi.eu/img/loc-maiori.jpg"
-        },
-        {
-          "p": "lovecapri",
-          "t": "Fifteen young people from Capri to New York: scholarships for UN youth ambassadors",
-          "s": "Fifteen scholarships are set aside for young ambassadors of the United Nations, linking Capri with New York.",
-          "d": "2026-12-18",
-          "u": "https://lovecapri.eu/en/news/quindici-giovani-da-capri-verso-new-york-le-borse-di-studio-per-gli-am/",
-          "i": "https://lovecapri.eu/img/loc-capri.jpg"
-        },
-        {
-          "p": "lovetaormina",
-          "t": "Stories to Sip Slowly in Giardini Naxos with Mario D'Agostino",
-          "s": "A story from Giardini Naxos that puts Mario D'Agostino and his \"patients\" at the center.",
-          "d": "2026-12-18",
-          "u": "https://lovetaormina.eu/en/news/a-giardini-naxos-si-brinda-con-le-storie-di-mario-d-agostino/",
-          "i": "https://lovetaormina.eu/img/hero-4.jpg"
-        },
-        {
-          "p": "lovesmeralda",
-          "t": "American gospel voices fill the square in Arzachena",
-          "s": "American gospel music comes to Piazza Risorgimento in the centre of Arzachena, bringing live music and a festive mood to the town.",
-          "d": "2026-12-18",
-          "u": "https://lovesmeralda.eu/en/news/voci-gospel-dagli-stati-uniti-in-piazza-ad-arzachena/",
-          "i": "https://lovesmeralda.eu/img/loc-baja.jpg"
         }
       ]
     }
