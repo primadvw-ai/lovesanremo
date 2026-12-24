@@ -1,24 +1,6 @@
 {
  "items": [
   {
-   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPaTJHOHRrbzg5dnZtYlN0amZyeTliVkFacVpUamRHSjZEYWsxclVuYjBJM1ozOTkzc1hkRWdacTVXVmFXSzRGSnk1bFlGeGJBdjAwQ24zOUZmNnlYMHV0NXBSQjc1ZzdoemRGOVRxaEtVUDQ3MWxXd3V3ZXozYUVJX3JUeHlFZ3pNdXNFc1ZMcG05RzZRYWRtMWVrOVpVTERkYzJaZzhfMm55Qkp6cDFldmRFQ0lQRzVaOEo4WXl6cw?oc=5",
-   "title": "Ecoisole a Bordighera, bocchette aperte per manutenzione: previsti nuovi interventi",
-   "day": "2026-11-28",
-   "skipped": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQZ28wOGhNeTJFaUwxRWpiVVM5S2w4UFF5YnF2alpaaHJCVnpFUVJIYkdMd0ZublZNUjNGUXdxV1F2OTYtOVloMzVJSUVmX0ZlUkZtUFliVmVQM3NDb3ZMNU93VVlobDFNdUtKcnlTNHNFd0RwSWZBdlJsQ290YjZ5dm9BRm1OREhmY1lBQlZ0YWktbU5ST3JRY25tWEJSOEw0MG5fMXJ2aEJ3ajA2dXJCTFJYZGZkMGFNV1NyYkhR?oc=5",
-   "title": "Bordighera, il teatro diventa occasione di riflessione sulla disabilità con ‘Benvenuta Memole’",
-   "day": "2026-11-28",
-   "skipped": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNbm5GMFBVN2d6d0dRQW42cVhicjlqUlJVd3NyMi1qX2wyTnhKOHRSSXZFX2Y1Z1dWZy11T0wzUnRWdXV3bG90OUJhWXlWZFB6eDNGU25Hb084b0NQaFVwVFp5WllvamtkRUdvOUpEc1pvZU9aTUdmdXNMTTViYWhsbXNCRXlrd25mT3JtQTVnVTFZTDFFRTVRUTlsR1BYM24zd3VkR29fWHk4Z0NUR3NieGRhQlNlMVVIN29GOUZldXJMOC0xdjEzakpZdEtjREdxemc?oc=5",
-   "title": "ANPI Sanremo, rinnovato il direttivo: Amelia Narciso nuova presidente, Gustavo Ottolenghi presidente onorario",
-   "day": "2026-11-28",
-   "skipped": true
-  },
-  {
    "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOZFc4NXVBVi0zaVBKNG9pazFYc3BXTGxCNVRCVXZlNHhrZWp5a3I0Y2o3WEtLdUlOM25ZMDUxbWFGcDZyLVlMQklFT1VLSEItLXJQRGpvd2NRNFBiQUhTaXh2X29IbUdpX01QNEZieUxMN1lFd0c4X1hGUVd5cFU3RmhmcER2UlhwUWgyejUyTWpDS0pINVhDNFktaElQRVFaeEpQZEpMQ05tZjg4NXpsTDVUclFDaDV5WS1kb1NDT3puSWMtUUFTS3NzM3AycVFyNzVjekVwTzl0aWg2VVpYRk5tdTF0Ynl1d0hFcNIB7AFBVV95cUxOZFc4NXVBVi0zaVBKNG9pazFYc3BXTGxCNVRCVXZlNHhrZWp5a3I0Y2o3WEtLdUlOM25ZMDUxbWFGcDZyLVlMQklFT1VLSEItLXJQRGpvd2NRNFBiQUhTaXh2X29IbUdpX01QNEZieUxMN1lFd0c4X1hGUVd5cFU3RmhmcER2UlhwUWgyejUyTWpDS0pINVhDNFktaElQRVFaeEpQZEpMQ05tZjg4NXpsTDVUclFDaDV5WS1kb1NDT3puSWMtUUFTS3NzM3AycVFyNzVjekVwTzl0aWg2VVpYRk5tdTF0Ynl1d0hFcA?oc=5",
    "title": "WSOP Circuit Sanremo, Bernardi vince l'High Roller: l'Italia sale a quattro anelli",
    "day": "2026-11-28",
@@ -3599,6 +3581,24 @@
    "title": "Salmo a Sanremo 2027: \"È il momento giusto, è cambiato il Festival e sono cambiato io\"",
    "day": "2026-12-24",
    "slug": "salmo-e-il-festival-2027-per-l-artista-e-arrivata-l-ora"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBMWjMwa0NUei1XVmNZQjI0M0x2S3JxNWVmRUtPdTNCNl9LMng3ekVvZ3FHVzZON2VSOUp0c3BfLXBaWFpqTlZpc2FHYWJLNVZhbE9pb24wcWhCU1RzVHNZdWd3aVAxMmtULUNCSUx0YXAtc29FTVFsa0RuOVbSAYIBQVVfeXFMTUVTb0JRMnFZQ0FEd1ZZcmpDS2h2TllLZVFpNTFTTVBCT1hKb21aRGI1bUN6OGRHR0EzRUNwVmNES3RhNTlGbFBtV05MVVIwZ0Vza1BvWGdYSW94Wm1VblNUc0o4elh4QnZfYXJFOXh6Y1VETEdQLTQ5WUZUb1dnZkdEdw?oc=5",
+   "title": "Sanremo 2027, partito il conto alla rovescia: Achille Lauro favorito nelle quote di Betflag",
+   "day": "2026-12-24",
+   "skipped": true
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOdHhJeGplOFpLTnl3WFpfUW5qcFdYZXNyTml2cHNCVG1TaUk4RFc1TWxKUnN3Ml9xRDN1TGdNWThINDRDYWlDMmZGQ3hTOFhwNHNGSDFWYWQ1c0FibjhEQkI4WHdkN2FGQVd0YzlVVjdaM0ZiaGVSTnFFRHl5b2J3TDJtbHhxOGFmSm51eDNtWXpORFN0eFRiQXJWWUg4VkpBN1pXd1VyV29fQmgzTnJXcDZCQUU1OGp0V2pNS1Q0OVVQOHBWSmVteUM3X19nbTk4d1E?oc=5",
+   "title": "Bordighera, spazi del Palazzetto dello Sport verso una nuova vita al servizio delle associazioni",
+   "day": "2026-12-24",
+   "skipped": true
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPMGRoSDhKdDZLdE1rM2dDR1EzT2R4TjJHc3Zacmo3aEpXU1RFNzNQM2hmcC13YzlHakVKcy15UWtOeU9RLTNzV0ZyZGsyMnpHS2NmYXFlMDRTbzlOUWhqRjZBbTV0dFhoQVpNNGVGLUFfNzhmMExNbGRKenNyQ0JkWXE0RmNvdFluMGZuNEkwM1FGcUE5VFAw0gGcAUFVX3lxTE05bTRZM0tnWkNNelY3UVVZUFZNMG5kblBoSWFyeHZlMXpsSG45RTVzZDVxVG83ZkdhR2I2cFVjRWxtRkk1NW5TSDdJT2F6SnFvWGItczZwTDc3OUVGLWlSLW9sYTR6WWhUeExiYVBIeFRPYnotYjB1aTFSZW9xUEtTQm5ZU2pEV3FCVjZOUTZNMEFBVndGZnlyN0VoZQ?oc=5",
+   "title": "Sanremo 2027, svelata la lista dei 'no' di De Martino: da Nek, Sangiovanni e il figlio di Sal Da Vinci , tutti gli esclusi 'eccellenti'",
+   "day": "2026-12-24",
+   "slug": "festival-di-sanremo-2027-i-nomi-rimasti-fuori-dalle-scelte-di-de-marti"
   }
  ],
  "events": [
@@ -3942,6 +3942,10 @@
   "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPckdEaDJkV2dXaVFYS0EtYzljbXo5UXlEbEprdWdMTjJnZ2VuUWdNc2h3cTE3cnJoTGxZQ3VhYy1wRW4tWEU5M3JwSkdqOHQ1UUtWLW1LekNaLW5ub0JRelh5a2JVOXdMZkhLakNsc0ZhQWJ5VW51ejlwa1VqczBJNGUza2R2ZEFqSTB2dzV4MzJHaWVmMHJNcHg1cE56RXJ4NHpZT0dUM0Z2Rzh1REFHQ1BPNC1iczdRVTZTSV9BNGk0cV91VWRFRmpiSnY5cWVtOFM5LVpCT3BzU052MVpmS3E1RmQzWlFjNGV0NnhfMVo0anhZY2Y3bWE2TQ?oc=5",
   "https://news.google.com/rss/articles/CBMingFBVV95cUxQdlhMUGUwM0xRcTRYZ25sT0IwRmdrdDV6UEhEY2VpZXNZNUZjSXBCVFpiYldDUXV2M05TaVJWVXpqaTVzc3lVaFNmQ054SVpreUlzbGNONlk5RE16N1k2Qm8yLWVMeGVFOGN4WnlHLWwyMTMzQzBadWhhR0tOMks2XzBBLTFha2ZlRi1uVldpLXlLa2dVMTIxU3dhMmM2QdIBowFBVV95cUxNSlJMendDS0lLdGRYaWx4bmNSS3VXdHphZlFPVkhuNGdHMElzUTVNczVWWl9xaWN0STJiZkZoOEIwWGVXTW5hWFJlSEhGbjVfM0dSTml2dWJQeGU5WHU3LTRNeG1oUWJkdGF0Y0x0WkwteW1MOE9QeTgycHlrUFFtcXNYV1N6X2FTdWhjNFlueUdJUksyeEU0ekRGTzNUNm9SbjdJ?oc=5",
   "https://news.google.com/rss/articles/CBMijgFBVV95cUxPZ0k3VkFJX200UEhicVJQdTJTYkhDUmNHX1ZHNm9QUkFIRVpUWUQ3eFhlZ1pYNmxLRXlIYk1peV9xb3JOMGJxRGZadE9BLTM1eTdjZEhRUGZOZWNOUThFd1lsZ3kzTG5CZUlvR0RlUnZ6elNRNDduQ0dlcEN4U1ZfSnBwQzlTd2U3OWx0MVZn?oc=5",
-  "https://news.google.com/rss/articles/CBMirgFBVV95cUxPTng3VHl6QzNNVUdwZFIyRDZ5Y0U4QVRxMFBZNjZwamlRVFdoakNFaHkzVGJVRlEtbGJ6Wlk4eDlEUHdiWGw5RkZIa09PUnZnUWNabUxUeVBaRWtZUi0tU1JXUWxqbTk0RHp0Q2lJV3RYTzJvcDZHbE04SFRXeEJLaVVjSGRYUDBxVUhSdjhWUWo4b2t5STFNRlFxZTJ3ZzlsVTlWSl9RRm44WWRMZXc?oc=5"
+  "https://news.google.com/rss/articles/CBMirgFBVV95cUxPTng3VHl6QzNNVUdwZFIyRDZ5Y0U4QVRxMFBZNjZwamlRVFdoakNFaHkzVGJVRlEtbGJ6Wlk4eDlEUHdiWGw5RkZIa09PUnZnUWNabUxUeVBaRWtZUi0tU1JXUWxqbTk0RHp0Q2lJV3RYTzJvcDZHbE04SFRXeEJLaVVjSGRYUDBxVUhSdjhWUWo4b2t5STFNRlFxZTJ3ZzlsVTlWSl9RRm44WWRMZXc?oc=5",
+  "https://news.google.com/rss/articles/CBMifkFVX3lxTE54ajljcDhWc25MemFFVFY5cjRLRFZwZ0lJekVKWFpuLXQweUFZOFYyY0tMNGpIYndPR1htNTMxWmtzRHJRQVlJSU5pOTh6c04zOE5WSDZ5RDlxM2doelJkNWpDbFY4cWNKaDJENG9NclF6eDRTWURUc0FLQ09LQdIBhgFBVV95cUxPRHM0a0lqdmFpNWRkV25wdElaN09QVTk5dzlzbDNDbVdWczMwcmxOd2RGbXc4Wk9WTmlBZmY5b2tLbkhETk9UUUc1aGMwME4wdGl3NGJoaWY3c2RWZmRqOVlqVnBpSzNwQlllamRTUUtLYlpwNm10c25MbWNLcFRRclBicjBzdw?oc=5",
+  "https://news.google.com/rss/articles/CBMilwFBVV95cUxPMGRoSDhKdDZLdE1rM2dDR1EzT2R4TjJHc3Zacmo3aEpXU1RFNzNQM2hmcC13YzlHakVKcy15UWtOeU9RLTNzV0ZyZGsyMnpHS2NmYXFlMDRTbzlOUWhqRjZBbTV0dFhoQVpNNGVGLUFfNzhmMExNbGRKenNyQ0JkWXE0RmNvdFluMGZuNEkwM1FGcUE5VFAw0gGcAUFVX3lxTE05bTRZM0tnWkNNelY3UVVZUFZNMG5kblBoSWFyeHZlMXpsSG45RTVzZDVxVG83ZkdhR2I2cFVjRWxtRkk1NW5TSDdJT2F6SnFvWGItczZwTDc3OUVGLWlSLW9sYTR6WWhUeExiYVBIeFRPYnotYjB1aTFSZW9xUEtTQm5ZU2pEV3FCVjZOUTZNMEFBVndGZnlyN0VoZQ?oc=5",
+  "https://news.google.com/rss/articles/CBMifEFVX3lxTFBMWjMwa0NUei1XVmNZQjI0M0x2S3JxNWVmRUtPdTNCNl9LMng3ekVvZ3FHVzZON2VSOUp0c3BfLXBaWFpqTlZpc2FHYWJLNVZhbE9pb24wcWhCU1RzVHNZdWd3aVAxMmtULUNCSUx0YXAtc29FTVFsa0RuOVbSAYIBQVVfeXFMTUVTb0JRMnFZQ0FEd1ZZcmpDS2h2TllLZVFpNTFTTVBCT1hKb21aRGI1bUN6OGRHR0EzRUNwVmNES3RhNTlGbFBtV05MVVIwZ0Vza1BvWGdYSW94Wm1VblNUc0o4elh4QnZfYXJFOXh6Y1VETEdQLTQ5WUZUb1dnZkdEdw?oc=5",
+  "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOdHhJeGplOFpLTnl3WFpfUW5qcFdYZXNyTml2cHNCVG1TaUk4RFc1TWxKUnN3Ml9xRDN1TGdNWThINDRDYWlDMmZGQ3hTOFhwNHNGSDFWYWQ1c0FibjhEQkI4WHdkN2FGQVd0YzlVVjdaM0ZiaGVSTnFFRHl5b2J3TDJtbHhxOGFmSm51eDNtWXpORFN0eFRiQXJWWUg4VkpBN1pXd1VyV29fQmgzTnJXcDZCQUU1OGp0V2pNS1Q0OVVQOHBWSmVteUM3X19nbTk4d1E?oc=5"
  ]
 }
