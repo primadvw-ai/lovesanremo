@@ -1,18 +1,6 @@
 {
  "items": [
   {
-   "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOZFc4NXVBVi0zaVBKNG9pazFYc3BXTGxCNVRCVXZlNHhrZWp5a3I0Y2o3WEtLdUlOM25ZMDUxbWFGcDZyLVlMQklFT1VLSEItLXJQRGpvd2NRNFBiQUhTaXh2X29IbUdpX01QNEZieUxMN1lFd0c4X1hGUVd5cFU3RmhmcER2UlhwUWgyejUyTWpDS0pINVhDNFktaElQRVFaeEpQZEpMQ05tZjg4NXpsTDVUclFDaDV5WS1kb1NDT3puSWMtUUFTS3NzM3AycVFyNzVjekVwTzl0aWg2VVpYRk5tdTF0Ynl1d0hFcNIB7AFBVV95cUxOZFc4NXVBVi0zaVBKNG9pazFYc3BXTGxCNVRCVXZlNHhrZWp5a3I0Y2o3WEtLdUlOM25ZMDUxbWFGcDZyLVlMQklFT1VLSEItLXJQRGpvd2NRNFBiQUhTaXh2X29IbUdpX01QNEZieUxMN1lFd0c4X1hGUVd5cFU3RmhmcER2UlhwUWgyejUyTWpDS0pINVhDNFktaElQRVFaeEpQZEpMQ05tZjg4NXpsTDVUclFDaDV5WS1kb1NDT3puSWMtUUFTS3NzM3AycVFyNzVjekVwTzl0aWg2VVpYRk5tdTF0Ynl1d0hFcA?oc=5",
-   "title": "WSOP Circuit Sanremo, Bernardi vince l'High Roller: l'Italia sale a quattro anelli",
-   "day": "2026-11-28",
-   "skipped": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPTzgxSkpjRTUxektyaFAtUGdsdFNOVjNlWENQNlBEM0FvajBfc0o5M05OSlZXRHltWnlZcHFDM19vZlN3QlNTS3h4aWdvOGt1T0ctd0ktWDUtWFFGS2UtRjlIOElBWHJ0Q0xoV0FvMlY0dkw4b3FmZS1MeE9mWHFKVHhyaWExbWdFYVpPT0VkcEZIeXNmazNyQ0V1X2tzM0x2ZmFPNjRXR29vSnJfLTczZmdxNE41ZmEzZjdOckxPQW5oZ1RYeWc1Y09GQlpxN3ZC?oc=5",
-   "title": "Bordighera, al teatro Golzi va in scena «Benvenuta Memole»: ridere per riflettere sulla disabilità",
-   "day": "2026-11-28",
-   "skipped": true
-  },
-  {
    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxObjRhaWZnQW9HOVpiYnBJenllWEFvY0JVVy1obGlNN3F5SWRKS1lpZUhmM0RwMjZRSW1ZX1paREVNLUd2SGdmcDVYUzdLUDJ4TmROb2dNcFNXUDhqSVhCYkZnclRVa0ZHT0VaXy1nWERNdThMamZ4RGdvdEliNzhacVFmbmNHSFM3SUNBcC16VGxBcDk5d0ZNRjh3X3gzd29QZzNDRmJWSk5VcHFUQkNpZEZxbkhnaEJtLWc?oc=5",
    "title": "Area Sanremo 2026: Lens, Primogenito e Nausica e l’Inganno volano a “Sarà Sanremo”",
    "day": "2026-11-28",
@@ -3599,32 +3587,21 @@
    "title": "Sanremo 2027, svelata la lista dei 'no' di De Martino: da Nek, Sangiovanni e il figlio di Sal Da Vinci , tutti gli esclusi 'eccellenti'",
    "day": "2026-12-24",
    "slug": "festival-di-sanremo-2027-i-nomi-rimasti-fuori-dalle-scelte-di-de-marti"
-  }
- ],
- "events": [
-  {
-   "title": "Presepe francescano dei Cappuccini (dal 24 dicembre)",
-   "start": "2026-12-24",
-   "end": "2026-12-24",
-   "town": "Sanremo",
-   "place": "Frati Cappuccini",
-   "sponda": "ponente",
-   "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNSUtreUFnblBlYzc5YW1nZjRhY1NOdU1BWC1BWm1vbnFmY1QxajdQeXFNanFGY1pJQkg1ejJ4YW84SG9BZkYyUjZzT2djcDFFMzJBREdaSDEwTWM4R1RMUFZuOXM0R3pqQXFabTg3NmI4Q29nTExGeFRrMWtVSGJwMHpoTTRIbDdiY3NuR0lPYWE0WkZZaTF4SUFKckNUR1ZVdlRVdFBGRmFSc1hHT3Axd2pZeDFQUDhtNXdJRnFHS1REU2tCdW9jdjcyVENlaGQtMkU2NTMwU0Rkbll3T05lVWJlTllUMVlZU3V3bVBCWmZuUQ?oc=5",
-   "source": "notizie",
-   "sourceName": "Diocesi Ventimiglia – Sanremo"
   },
   {
-   "title": "Babbo Natale arriva dal mare con i Canottieri",
-   "start": "2026-12-24",
-   "end": "2026-12-24",
-   "town": "Sanremo",
-   "place": "",
-   "sponda": "sanremo",
-   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBZR2o4OF9IZDdycnU3NjlvLThXNzQ0c1k0Y3lxUHNSOS11VUQ4ZVJpd1QzT3BDamFJN2cwRXIzZlp0RWNoS3RvNHlJUGhsT3l1V09YVTEzcmxpcl81a2lXLWljaUo0WlVhc3djajdaazdZMTdpclhzckV3?oc=5",
-   "source": "notizie",
-   "sourceName": "Riviera Time"
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNa3lNWGxfbFFtYXdRN0w3OVBjdHFHZUdCSjNvN2pjZmFmMzF0Q0JoMGFydWdBTFVxTW50dUd0djhkTVY3TUpLNHNoVjBldXdwcFo2UV9rcHFiXzRNNTM5WjBaVy00MXpVdWIzaDczS2ozOVpTZlN3RkZ2a1hxZTNKeE5CbWY?oc=5",
+   "title": "Altro calcio | Natale 1955, si scende in campo: il Lecco sbanca Sanremo con Raffin e Cergoli",
+   "day": "2026-12-25",
+   "skipped": true
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPLVI5SDh0NkVxU01aeUhCeDZRbHNzMEVJOXpaelFDc1ozWE1QVVNtT3dwemF0TFpYMUZ1YXJTNzVJWE9leGNhamkxLThJTHhZekFvQ3hOY2RGdnlSQjBPaE9IeGRFdnIzZUZ4TTFjS0l1dGtzUFMxalVBZ1RUZ1ltdHZrSmdQdDNvaF9EclBMX2RTcUxSLUw4aE1YeHYzcHpGSWpydW5YWXV1ZFZkMDlCa25KUWlwTUFEMlcw?oc=5",
+   "title": "Taggia, due biciclette in regalo all’Emporio solidale con il progetto “Mettiamoci a pedalare”",
+   "day": "2026-12-25",
+   "slug": "a-taggia-due-bici-donate-per-la-solidarieta"
   }
  ],
+ "events": [],
  "evSeen": [
   "https://news.google.com/rss/articles/CBMixwJBVV95cUxNTVRVZHY4b21yanZTOEU5WUpGYUtUT1ktLUZha0lqb2RNSWRxUW8xZ29WbE9Fa0JxNGc4NjhCRi0yM2NyRFI4Qy1QRTc1dGtydV9Nbm0wM3R5ZWkySU5PcnlqNzR3Y05tM2pTeUlVTWo3ZVFpY0RRZW4wd3g2ejc5Umc2c292emJabEVJbzJzUGlBbkxHeEl6UjRhWV9VNEJOMjdDZ3ZzeG9sZ1Z3LVFleE5YTHMtb3UzdFFGWkR0enVsUXRhbWRwS29CNEZtdzBXc3FEa0dpWktTLTc5bTFISFd0d1pfTU8tTS01SVNXTnRSY2ZCajZyYzNLeDMwM3V3Sm1ZU3h6bkJhR1hiX0RoX3BYVlBnLVJXdnR4X3FBb2xWSzVCZ1lqT2tKek5PUDhfQ1A5TlFScTd6amczVTItaTlvZXAxX1E?oc=5",
   "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPQWVUektHdXpGS3A4am1XQlg1bmJuakpWM1F2RVlEcEZaZ0lNYU9MYm5nQjNlaGQ2WXVWRjV2N1ZpbXR0clZBWFd1eWVuWTlqS1M5VUsteWVrRGtEdFpkOEVZYjFLVXlSTmNpd2V0ajE3bUVYS0RROGFYUDFncGE3SHRnbGw5R0Z0Y1g3clFHaldTdVpKMXZFS1laU2lMRUFZS3FtMGp4T2h2MzYzRUpka1BMMVJvNG9IVmFnQ24yYXJ1MDI4V1Zja1M1blBFOFpk?oc=5",
@@ -3946,6 +3923,8 @@
   "https://news.google.com/rss/articles/CBMifkFVX3lxTE54ajljcDhWc25MemFFVFY5cjRLRFZwZ0lJekVKWFpuLXQweUFZOFYyY0tMNGpIYndPR1htNTMxWmtzRHJRQVlJSU5pOTh6c04zOE5WSDZ5RDlxM2doelJkNWpDbFY4cWNKaDJENG9NclF6eDRTWURUc0FLQ09LQdIBhgFBVV95cUxPRHM0a0lqdmFpNWRkV25wdElaN09QVTk5dzlzbDNDbVdWczMwcmxOd2RGbXc4Wk9WTmlBZmY5b2tLbkhETk9UUUc1aGMwME4wdGl3NGJoaWY3c2RWZmRqOVlqVnBpSzNwQlllamRTUUtLYlpwNm10c25MbWNLcFRRclBicjBzdw?oc=5",
   "https://news.google.com/rss/articles/CBMilwFBVV95cUxPMGRoSDhKdDZLdE1rM2dDR1EzT2R4TjJHc3Zacmo3aEpXU1RFNzNQM2hmcC13YzlHakVKcy15UWtOeU9RLTNzV0ZyZGsyMnpHS2NmYXFlMDRTbzlOUWhqRjZBbTV0dFhoQVpNNGVGLUFfNzhmMExNbGRKenNyQ0JkWXE0RmNvdFluMGZuNEkwM1FGcUE5VFAw0gGcAUFVX3lxTE05bTRZM0tnWkNNelY3UVVZUFZNMG5kblBoSWFyeHZlMXpsSG45RTVzZDVxVG83ZkdhR2I2cFVjRWxtRkk1NW5TSDdJT2F6SnFvWGItczZwTDc3OUVGLWlSLW9sYTR6WWhUeExiYVBIeFRPYnotYjB1aTFSZW9xUEtTQm5ZU2pEV3FCVjZOUTZNMEFBVndGZnlyN0VoZQ?oc=5",
   "https://news.google.com/rss/articles/CBMifEFVX3lxTFBMWjMwa0NUei1XVmNZQjI0M0x2S3JxNWVmRUtPdTNCNl9LMng3ekVvZ3FHVzZON2VSOUp0c3BfLXBaWFpqTlZpc2FHYWJLNVZhbE9pb24wcWhCU1RzVHNZdWd3aVAxMmtULUNCSUx0YXAtc29FTVFsa0RuOVbSAYIBQVVfeXFMTUVTb0JRMnFZQ0FEd1ZZcmpDS2h2TllLZVFpNTFTTVBCT1hKb21aRGI1bUN6OGRHR0EzRUNwVmNES3RhNTlGbFBtV05MVVIwZ0Vza1BvWGdYSW94Wm1VblNUc0o4elh4QnZfYXJFOXh6Y1VETEdQLTQ5WUZUb1dnZkdEdw?oc=5",
-  "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOdHhJeGplOFpLTnl3WFpfUW5qcFdYZXNyTml2cHNCVG1TaUk4RFc1TWxKUnN3Ml9xRDN1TGdNWThINDRDYWlDMmZGQ3hTOFhwNHNGSDFWYWQ1c0FibjhEQkI4WHdkN2FGQVd0YzlVVjdaM0ZiaGVSTnFFRHl5b2J3TDJtbHhxOGFmSm51eDNtWXpORFN0eFRiQXJWWUg4VkpBN1pXd1VyV29fQmgzTnJXcDZCQUU1OGp0V2pNS1Q0OVVQOHBWSmVteUM3X19nbTk4d1E?oc=5"
+  "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOdHhJeGplOFpLTnl3WFpfUW5qcFdYZXNyTml2cHNCVG1TaUk4RFc1TWxKUnN3Ml9xRDN1TGdNWThINDRDYWlDMmZGQ3hTOFhwNHNGSDFWYWQ1c0FibjhEQkI4WHdkN2FGQVd0YzlVVjdaM0ZiaGVSTnFFRHl5b2J3TDJtbHhxOGFmSm51eDNtWXpORFN0eFRiQXJWWUg4VkpBN1pXd1VyV29fQmgzTnJXcDZCQUU1OGp0V2pNS1Q0OVVQOHBWSmVteUM3X19nbTk4d1E?oc=5",
+  "https://news.google.com/rss/articles/CBMihAFBVV95cUxNa3lNWGxfbFFtYXdRN0w3OVBjdHFHZUdCSjNvN2pjZmFmMzF0Q0JoMGFydWdBTFVxTW50dUd0djhkTVY3TUpLNHNoVjBldXdwcFo2UV9rcHFiXzRNNTM5WjBaVy00MXpVdWIzaDczS2ozOVpTZlN3RkZ2a1hxZTNKeE5CbWY?oc=5",
+  "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPLVI5SDh0NkVxU01aeUhCeDZRbHNzMEVJOXpaelFDc1ozWE1QVVNtT3dwemF0TFpYMUZ1YXJTNzVJWE9leGNhamkxLThJTHhZekFvQ3hOY2RGdnlSQjBPaE9IeGRFdnIzZUZ4TTFjS0l1dGtzUFMxalVBZ1RUZ1ltdHZrSmdQdDNvaF9EclBMX2RTcUxSLUw4aE1YeHYzcHpGSWpydW5YWXV1ZFZkMDlCa25KUWlwTUFEMlcw?oc=5"
  ]
 }
