@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T05:59:50.824Z",
+ "updated": "2026-12-26T14:56:05.972Z",
  "events": [
   {
    "id": "luna-park-di-natale-2026-12-17",
@@ -52,6 +52,19 @@
    "url": "https://www.thewomtravel.fr/italie/ligurie/sanremo-noel-2026-lumieres-nice.html",
    "sourceName": "Wom Travel",
    "source": "redazione"
+  },
+  {
+   "id": "milano-sanremo-2027-03-20",
+   "category": "altro",
+   "title": "Milano-Sanremo",
+   "start": "2027-03-20",
+   "end": "2027-03-20",
+   "town": "Sanremo",
+   "place": "",
+   "sponda": "sanremo",
+   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNbEhhQ3UwQnZCVXUyb3MzV21peTRpVGF6cWFiSFZ6MS1wX0xWU3d3NFh1blJ6bko4NWliQ1RqZGxWRVJGQnotaTNCQlBKVVZja2pwUUFDMnQ5ZURWQTRrUC01NFMwZm9zZ055TzhaRFRLYVBDUThCV0E2MUMtSFJtTlBjbGdLanM?oc=5",
+   "source": "notizie",
+   "sourceName": "Liguriasport"
   }
  ]
 }
