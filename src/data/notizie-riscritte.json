@@ -1,18 +1,6 @@
 {
  "items": [
   {
-   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOV0dEenI3TUJ6V0piMUpwSDJoYkNrXzExUWVkZ0xkNUdwa21MeWphd0ZWcUVnU3ZaWjU0bHJfQXV1NHhTak1fOW55cFpJVE9xYjIzY0pudThtQngxUlZwc0hWanh2YWJzSHRYY1BKU19rcTM0OHRQc1JjMHJwa1c2LUlCZnh6Nm1HQ2tkS1VVUFdBNlpiMk5lblZocHhDTHN0eW1Da2FoTjhlXzhWdzZQLTJOblU2OVh4d0lmYkNmeVh1MkNweHpIOWpaS2REOUNfSmNmaEVkZ9IB1wFBVV95cUxOV0dEenI3TUJ6V0piMUpwSDJoYkNrXzExUWVkZ0xkNUdwa21MeWphd0ZWcUVnU3ZaWjU0bHJfQXV1NHhTak1fOW55cFpJVE9xYjIzY0pudThtQngxUlZwc0hWanh2YWJzSHRYY1BKU19rcTM0OHRQc1JjMHJwa1c2LUlCZnh6Nm1HQ2tkS1VVUFdBNlpiMk5lblZocHhDTHN0eW1Da2FoTjhlXzhWdzZQLTJOblU2OVh4d0lmYkNmeVh1MkNweHpIOWpaS2REOUNfSmNmaEVkZw?oc=5",
-   "title": "Sanremo, maratona record di iscrizioni il turismo legato alla ciclabile",
-   "day": "2026-11-28",
-   "skipped": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOdExVcC1iVnRGMnA4aWJUZ2FwOHFvdjhnOVF1Z0xFOE5LLXg0RkZieklYcXBPel9kRlNsNUlZbFU0S0F1Uk5KeDJuTXQxTTFvN2xzMnhIWmREQlpGUWwxdmRUV0lfNWNmYmFtMk1LaFZfT2Y5WEd0YkVfUldRWmlrRm5sT2k2NnpWMmJQX2hKSkFuVmVBb0RTOXltcFBaMHdKZjBWY3lRVEJNRWhmbGVsRDdscXBBcE50TnNOVtIBvAFBVV95cUxOdExVcC1iVnRGMnA4aWJUZ2FwOHFvdjhnOVF1Z0xFOE5LLXg0RkZieklYcXBPel9kRlNsNUlZbFU0S0F1Uk5KeDJuTXQxTTFvN2xzMnhIWmREQlpGUWwxdmRUV0lfNWNmYmFtMk1LaFZfT2Y5WEd0YkVfUldRWmlrRm5sT2k2NnpWMmJQX2hKSkFuVmVBb0RTOXltcFBaMHdKZjBWY3lRVEJNRWhmbGVsRDdscXBBcE50TnNOVg?oc=5",
-   "title": "Taggia, dalla costa alle vette del Monte Saccarello",
-   "day": "2026-11-28",
-   "skipped": true
-  },
-  {
    "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNYnFEMGxLemJ3R0wxTGE2NXdDQUtrb2UyOVAwVUx2WHVSQmhjV0hMay16RDl5VHpZS3RvOU5fLXFSbFh2UGtaUnRIaHdOOW5LSU9Hazd2RzRwdmhXTmlhd0FEanRwR0hKbGpfV3B1TXVjLXFvX0IyZ3BiSjR5Q3JrLVlFTU9vdkhEM01uRUVsajBxTW1nRDBPUGJEZmxucXBKZUFfNG8xOHN3dnJ1SDBQdWpINlJ1Tm05RS1iUW0xWVpPV04tOHgycUdUNDFzb1REeE1uX1hndFltWEtfc09aNVVCMlVQWFF0VHJhY3hJNlDSAfABQVVfeXFMTWJxRDBsS3pid0dMMUxhNjV3Q0FLa29lMjlQMFVMdlh1UkJoY1dITGstekQ5eVR6WUt0bzlOXy1xUmxYdlBrWlJ0SGh3TjluS0lPR2s3dkc0cHZoV05pYXdBRGp0cEdISmxqX1dwdU11Yy1xb19CMmdwYko0eUNyay1ZRU1Pb3ZIRDNNbkVFbGowcU1tZ0QwT1BiRGZsbnFwSmVBXzRvMThzd3ZydUgwUHVqSDZSdU5tOUUtYlFtMVlaT1dOLTh4MnFHVDQxc29URHhNbl9YZ3RZbVhLX3NPWjVVQjJVUFhRdFRyYWN4STZQ?oc=5",
    "title": "Sanremo: “Dobbiamo metterci il corpo. Legarci agli alberi di via Semeria è l’ultima spiaggia”",
    "day": "2026-11-28",
@@ -3599,6 +3587,18 @@
    "title": "Sanremo 77, chi sono i Big favoriti per vincere la serata Eurovision: i nomi da tenere d'occhio",
    "day": "2026-12-26",
    "slug": "sanremo-77-si-apre-il-toto-nomi-per-la-serata-eurovision"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOclh2X1ZyaTNTMHNWNzVla2VCN0xJZTY3ZWlWeXZEY29KRU5FZ1daZDJuV0lSQkxmQWdCRGUzeWJMcjQzLUdTWVN5WlpzTjVuZ09vRHJXbU5xY09TN0VLbUh0dkV1TDBxakZRSHg2UDJTdHRNblZNb2MwZ1RJMm5XVktvQUpBdndMclk5dWwycDdxT0tjM1F1YVhxdnA2TE95YmpIU3dFbUtrc3FxbkE?oc=5",
+   "title": "Nel promo di Sanremo 2027 Stefano De Martino diventa un imbianchino",
+   "day": "2026-12-26",
+   "slug": "pennello-in-mano-per-de-martino-il-festival-2027-si-annuncia-cosi"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOS2VvNU9qTmVyN3oycjA0Zmc5bFhsUUNoS19RRDJhcVc0VnJLRklELUJKblFZUjM4LUNCYk9rWGZ1ZGVpYk4wVmV3blFnTjQyT0F0VzJGZjlZa2NueV9vZDNuaHpIaXMyaEpTTHFwQXZuVDk0d2VzYjBoTlkwblpKd1VVM1NZekRLcVQ2ODhfMGlkbHZ2enFjQXAzWGQzaENGOWRSMDZLWnRONlBnQS1oQV9yVEU?oc=5",
+   "title": "Tre giovani talenti del Sanremo Baseball subito al lavoro nei Winter Camp",
+   "day": "2026-12-26",
+   "slug": "baseball-a-sanremo-tre-giovani-si-allenano-anche-d-inverno"
   }
  ],
  "events": [
@@ -3953,6 +3953,9 @@
   "https://news.google.com/rss/articles/CBMiugFBVV95cUxQYjBkVHlfRlJEaVFZY1I3ak9KbGdNTTlqWjN6M05UbU01V19BT18wWDJ3RjFHanJwcGN4cmhvSUtZQnVxNmFKeU9JcVR2ejY2S1ZaMXZCS0RERlQxUzVkTG1NTmxlTjdNMFY4MmNOaDJfdm1iVjEyaTZ1TjRNdFVXczVYckxGRnlNNndsMEVtRHJ6TnZGd2h2dTVtU3AtUThDdHlXWGktalVvTlNEeTJRV3FveTZjamNvNXc?oc=5",
   "https://news.google.com/rss/articles/CBMihwFBVV95cUxNbEhhQ3UwQnZCVXUyb3MzV21peTRpVGF6cWFiSFZ6MS1wX0xWU3d3NFh1blJ6bko4NWliQ1RqZGxWRVJGQnotaTNCQlBKVVZja2pwUUFDMnQ5ZURWQTRrUC01NFMwZm9zZ055TzhaRFRLYVBDUThCV0E2MUMtSFJtTlBjbGdLanM?oc=5",
   "https://news.google.com/rss/articles/CBMixgFBVV95cUxOMURlRks5WXhrZGRnVmJIX20zNWxyWGRYWE9qYWN1cnlXWUhrMUlVVU1kX2ptd2RpejBVaXl0bXA2UmpvX05wLWZtc3ptVWdFNHRfaHB2U3dIOW9abVdZUzQtMjMyT0xqM1F5VHpkdzZ0a0VpaTF3NWtKbXNrWUZYd1lQTmFnb283UnZheEV6UUtQdERoMFhWVjRyTFBrMjRrY3hpVURkbmI4dzRzQUhZMWFqZE1FMnJpaE9zNG1LVllWZnU5ZFE?oc=5",
-  "https://news.google.com/rss/articles/CBMipAFBVV95cUxPOTlaWW5PNHpsUURTelptbnRYWExuVGxPb2VROWs2SDlLLTN5dDZoVE8xaTlTeVpuUHJUVGp3a2VEbDYtMlAxTkgtbThMdERwV2tRbWt3VkMzbnRQOEFxLW9kTEpZT3NPYUpIdVBSY29hT09Lb3BjSVE4aDhrVnY1eDFIcUZBdXJlNzV6QnZrdGJKaXpaWWxtcWdtcXk2dXBJdTM0a9IBpAFBVV95cUxPOTlaWW5PNHpsUURTelptbnRYWExuVGxPb2VROWs2SDlLLTN5dDZoVE8xaTlTeVpuUHJUVGp3a2VEbDYtMlAxTkgtbThMdERwV2tRbWt3VkMzbnRQOEFxLW9kTEpZT3NPYUpIdVBSY29hT09Lb3BjSVE4aDhrVnY1eDFIcUZBdXJlNzV6QnZrdGJKaXpaWWxtcWdtcXk2dXBJdTM0aw?oc=5"
+  "https://news.google.com/rss/articles/CBMipAFBVV95cUxPOTlaWW5PNHpsUURTelptbnRYWExuVGxPb2VROWs2SDlLLTN5dDZoVE8xaTlTeVpuUHJUVGp3a2VEbDYtMlAxTkgtbThMdERwV2tRbWt3VkMzbnRQOEFxLW9kTEpZT3NPYUpIdVBSY29hT09Lb3BjSVE4aDhrVnY1eDFIcUZBdXJlNzV6QnZrdGJKaXpaWWxtcWdtcXk2dXBJdTM0a9IBpAFBVV95cUxPOTlaWW5PNHpsUURTelptbnRYWExuVGxPb2VROWs2SDlLLTN5dDZoVE8xaTlTeVpuUHJUVGp3a2VEbDYtMlAxTkgtbThMdERwV2tRbWt3VkMzbnRQOEFxLW9kTEpZT3NPYUpIdVBSY29hT09Lb3BjSVE4aDhrVnY1eDFIcUZBdXJlNzV6QnZrdGJKaXpaWWxtcWdtcXk2dXBJdTM0aw?oc=5",
+  "https://news.google.com/rss/articles/CBMirgFBVV95cUxOclh2X1ZyaTNTMHNWNzVla2VCN0xJZTY3ZWlWeXZEY29KRU5FZ1daZDJuV0lSQkxmQWdCRGUzeWJMcjQzLUdTWVN5WlpzTjVuZ09vRHJXbU5xY09TN0VLbUh0dkV1TDBxakZRSHg2UDJTdHRNblZNb2MwZ1RJMm5XVktvQUpBdndMclk5dWwycDdxT0tjM1F1YVhxdnA2TE95YmpIU3dFbUtrc3FxbkE?oc=5",
+  "https://news.google.com/rss/articles/CBMitAFBVV95cUxOS2VvNU9qTmVyN3oycjA0Zmc5bFhsUUNoS19RRDJhcVc0VnJLRklELUJKblFZUjM4LUNCYk9rWGZ1ZGVpYk4wVmV3blFnTjQyT0F0VzJGZjlZa2NueV9vZDNuaHpIaXMyaEpTTHFwQXZuVDk0d2VzYjBoTlkwblpKd1VVM1NZekRLcVQ2ODhfMGlkbHZ2enFjQXAzWGQzaENGOWRSMDZLWnRONlBnQS1oQV9yVEU?oc=5",
+  "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNWmt0a3h1SkV2RzlKRWFHVXZHbVN1UUxNVlVZelh3RTc5bVY3QThVeFN0cUZPdTdvcFVYMV9JWTJQamxjZ0FYNVB1dGd6am0tUkRyTXZrbHlQMHZSaWR2SV9raUVxQlNkd1ZhX3VVUkdGS2VzYkc0UVk5bVliakVucFRJZ01mQUhEcEZQd0tzdGhxb01iekFnS1pHaXFnenJDOGNJOEdUcVVyQ2QzbGRBRjJrbjNJVElNZ3hwYVhJa3ZEcHVNWDZuaA?oc=5"
  ]
 }
