@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T05:52:29.658Z",
+ "updated": "2026-12-27T15:23:51.010Z",
  "events": [
   {
    "id": "luna-park-di-natale-2026-12-17",
@@ -52,6 +52,19 @@
    "url": "https://www.thewomtravel.fr/italie/ligurie/sanremo-noel-2026-lumieres-nice.html",
    "sourceName": "Wom Travel",
    "source": "redazione"
+  },
+  {
+   "id": "dragon-winter-series-a-sanremo-terzo-appuntamento-2027-01-08",
+   "category": "altro",
+   "title": "Dragon Winter Series a Sanremo, terzo appuntamento",
+   "start": "2027-01-08",
+   "end": "2027-01-08",
+   "town": "Sanremo",
+   "place": "",
+   "sponda": "sanremo",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPY1ZXWU1VZC1pMGZ6WU84a01zZF9BT0FIQWlQMUpXVnFNNnBsdkdtYXFGOGlTa3E1alU3NFRUNWlSME1PMmVjOTJxX3RRN09Pc2piZXR3d2VxajdXTVN5eFRJNjdJakVZdmZrYkdXUDVIeThlZFRKMFpFSUNubEJwTVA5R0tGa2Q5dXFUTEMtUTRtR1ROdmdIcjN3bmRETGs1ZWk1dG1DU1cxOTlWYlNDMg?oc=5",
+   "source": "notizie",
+   "sourceName": "Liguriasport"
   },
   {
    "id": "milano-sanremo-2027-03-20",
