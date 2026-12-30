@@ -8,6 +8,7 @@ image: "/img/loc-sanremo.jpg"
 source: "Sanremo Live & Love"
 sourceUrl: "https://news.google.com/rss/articles/CBMidEFVX3lxTFBwTVY0UFNFTzkyLW1wMzdqUExFbDE5azV4X0l5c1JnVjlkcTlneHlPdVRXdXo3QkhEY0M4VmZJdVB3YWw0a3hFRGN0aXZSaFpiX1VNX3BYSjZHQXFXa2Y3bFJQaVJ0QjhnZDRiN2dBYkpHSjZP?oc=5"
 news: true
+draft: true
 ---
 Une longue attente touche à sa fin. Les Jalisse reviennent au Festival de Sanremo, dans l'édition 2027, avec une chanson intitulée « Dai e dai ».
 
