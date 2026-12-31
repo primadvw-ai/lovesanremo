@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T22:11:18.448Z",
+ "updated": "2026-12-31T06:33:27.925Z",
  "events": [
   {
    "id": "luna-park-di-natale-2026-12-17",
@@ -65,6 +65,19 @@
    "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOaE5RcTRkY1RzWjYyQmJPLU5HX1NVd3Vpd183Q1J6SHFMcm1EUmtkS1NlWDF5dmxPT3gxSjhtOHFpaTE1SmEzeEl4MWR4M2JJT3JDNjhJaGFQdm5BOGRiYi03SE81ZVNra2psSVdYNEJmV0F6TFI2N2VtOF9teGozRFF1b0lXWlhxSkhlS0ZiTFBrS3RWczhIUlVLVFcyVlZqbEVRdjZueDdfYTFoT2U0d1FKajcyZUMtTS0xQlJRc2dVVllOeFRzakNB?oc=5",
    "source": "notizie",
    "sourceName": "Riviera Time"
+  },
+  {
+   "id": "cimento-invernale-a-diano-2027-01-02",
+   "category": "altro",
+   "title": "Cimento invernale a Diano",
+   "start": "2027-01-02",
+   "end": "2027-01-02",
+   "town": "Diano",
+   "place": "",
+   "sponda": "ponente",
+   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPRnhHdDlyY2dCc2FqSmpGS0ZPNGExcl81RW9WWEhzcWF1b1ZBTVZSOVBKNWhJd1JsWHNlNnBMQnlzQVNjLWM3YWQ1enZMZnFXNHFteWMyanBMUG1fUXU0LUNYWE5NWmd5VkpoTWd6Wklqek00V19pbkIwU1FtMG42N1JYQklxbDdsWTZ2M0pFQlVoV2h5NG53LW95NmVQallJS1FDSnlJUTVCakgyM0ZDZGNLY2FWT2dOWHZhYzNpVlBNM29BVHRyTm5sMUxGUQ?oc=5",
+   "source": "notizie",
+   "sourceName": "La Stampa"
   },
   {
    "id": "musica-itinerante-con-gerlando-tortorici-2027-01-02",
