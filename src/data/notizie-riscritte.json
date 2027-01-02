@@ -1,96 +1,6 @@
 {
  "items": [
   {
-   "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxQdUtILV93SUw2RDI4b1o5SDNlaFF6NmhXb1hfbE1Tc0ljZGxnV0RxdFJrOExDQkxhcWJtSWV1dTE4bkRMUHl3MHYtQTdDbWFjM01UQjNmV0Jwb1hVRFJpZk83Qzh2eE9rS2tGNE1uY3dFM2dtUFFjRVJXdEEzSDFISnlnM1Q5MkFlaDJZX3lfa3l5M2EzSnB0ejI2aVpHMUxucmw3a0p0Q3hNX0pMbTRTTGRIOVZzNmxDVVZpOWxaWHFoVVVlYlkyTmRGMjJITFZsSktLWS1YNGl1UU1zcy10UEVCb19CUWRSVE03T0lfcm9EdWdrUHJibFVxa9IBgAJBVV95cUxNaGpKRGJucVV3amJmczhJaF9oWEtFc08zajVxb1hBUHM2TkN0VXlUd0U3RkF0QlNKTWN0ZDZFLWpjekYxRW9wX0h3Rl96SjhPNEh5TWkyRi1YTVFER2RPTXNndEhMNmlCRV92WTJKdWZSR0VVaVFOcmlrNzllWjRYaGhSSmYtSU8zSTRtakMtd29zWE9TVkQyRURZNjdFcHR5V3VxNy1tSGtpMl9LYzlZRnVNMUxMNmM0TExNZ1lfQ0xuSzFBSUhWRjE5SWNqNHlOQ3BaZUNMR3Z1TC1Pek9wazVxNlFLMW1MRlFiWDlRNEZSU1Vob2dnYmx5UDM3WlhG?oc=5",
-   "title": "Sanremo, domani pomeriggio in corso Imperatrice una raccolta alimentare promossa da Gioventù Nazionale",
-   "day": "2026-12-05",
-   "skipped": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPdnJHNmxqbF9qWmFvbjdPT08zQ2dyYWpqbEM2NjVoR3FlbUhhc3hrLS1wb0xEZ0tENFFaTFNzSVhkclZfVFZESWlaUm9IUGxzSW1vclpYeVhBcWhFbkhCR0tpSkNRTWptTnZ6SUlHQ1lvMV9jdVAyUFBpdkR4VkVqLURoVVBuaEVJR0F6Zndxdi1hWENXYjZZZnVUc0kxd3FsMXlpUFF3V3ZnanY4T3c?oc=5",
-   "title": "Sanremo, svincolo Aurelia Bis a San Martino: via libera urbanistico della Regione",
-   "day": "2026-12-05",
-   "skipped": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPT05EQ0I5V0F1QVJPQm9CUWVHTnc5NmRFTmJDVFZSNkJ0aU5NUXhRbkFCMEY0OVNkbFFWdDhvSmNaT19BMFd6UEU3bzNaUmJQc2phMER0TjBXNmFqWHhlNUIyc25SaWZ1VWRqblBXcnRzOFI2TVlxQVhmLXhOR1Z1eTgwT0w0a0xKM3VMZHVPVE9QYXZfWmdCNWRCamx3dXBuWUxGZWdtLWNkOWJ4cGNMMmVPQ0c0dGU2TDhaVGp0VllodkNrZURQZTNEZVg2TnQ4RHc?oc=5",
-   "title": "Ventimiglia, il Sestiere Burgu si prepara al Natale: sabato pomeriggio festa per grandi e piccini",
-   "day": "2026-12-05",
-   "skipped": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNS21UbnhFbWxQRmpqd2NFY0c5U3ZkNFQ2WmFBRU9DVC1TOEFUX1otUE9Gb0lWQW1ZdVFRZW5iNUljejBsT2VsNzlhaUxrdExCU2RMSUg4V1dKWk81YUdVdThnNF9IWFNUOVFScm5HR0ZOQ0RBVkNxaDdKMWQ0SERocnBndkp5LXZLUHdfV2tZMHhVVDhNSElYVA?oc=5",
-   "title": "X Factor 2026, parlano i ragazzi: dal sogno di Sanremo del vincitore Alex Fontana ai fischi del Forum per il terzo posto di Patrizia",
-   "day": "2026-12-05",
-   "skipped": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQWWJFVnQwRXRleWpfMTFscjZQbUpKR0twdlJuWWUxWGltQU9hRVk1SzNYLXhwbzdFMm0yR3VGTXVvM2RSMVFRSUotbTh6c2F3TkpqRmZBVmE3c1U2UlFldGp3OFJzbW54NTlBY2UwdmpBTlMxTTA0WFA4aUhqY2Y5YUUwaWRDN0pqU0E2WkRod0FoTUlPLXczMlVvbWVTd9IBowFBVV95cUxOMFh2RXF3QjdmeTh5YmVFZXJKRWRlaG1od0owWVpMMEZnOVpocjRBQzlYV1VmM3lxXzc5TXFjQk1jZllNZlRmb0laUHNjajVkRFNLMWg5NXVNOGl2dTMtUVVndUVaRUo1bVI2NGZUMWx0NktmdDNFZ3dzanRSbTRxamM1VVNlQk8zVFY0QXZBb2tZMjdwM2lTTzNoVjhSc2htUWww?oc=5",
-   "title": "Sfera Ebbasta si prende ogni cosa, Gianna Nannini travolgente, Nada sfida Sanremo. Le pagelle dei nuovi singoli del 4 dicembre 2026",
-   "day": "2026-12-05",
-   "skipped": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPeTMzOEhqN0t0T0x6VjhCRzF0VVMyQVBHV3k5czBrZTRONVFCT1l4QmZqdmphTUFQWUhnMDdKYWtjZWtlWUkxLUM3RlV6VERPdXJxU3BDek90eGxYenVnYXJuTUhlUkIzcUZpMkliYUlyLXY0ZzB1YVdManBDR0JuWjltR3NUM2xueEFabFk5RGxuWG95TWNvUjFPNkl2TWREcmJsWU0zMXctOENzY1h2Y0NuNA?oc=5",
-   "title": "Calciomercato, Armando Miceli saluta la Virtus Sanremese e firma con il Ventimiglia",
-   "day": "2026-12-05",
-   "skipped": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMitAJBVV95cUxNZ1VEV2lTYWpidmFpZGhPZHlZT3llU3hXSmpPSnl0YnFRTUY5RXhmZ3h2dkptMUNOQzgxNjgzam9TcWZVYm42Q2lHcWRIX1lraFhVcGRVelRHbmxlQUVYWUUxbW12UUNqVzJNSnR0VHdJczlhbVpCaFd2Qm54eXRocloxTnhWdUlWSnFmaFduVGM4RFg2Vm13RFR3M3FweDU3c1Y3ZHBnTlQ2SFVSOU9iTmFvSDNyakhQMkhkUWZiMWRYYW1oQVRNWFVtWmQ5dGpVcElRdU5JaktHSjlWWHF1UTdIVXYwYXRudHRScHNtbUtDNzBMekhMbFFNaGI1RTllNHI0OWhwSi1LMU5veTRlNnZSQkVMNFB3UFlxSEhFMl9tZ0NtWjFrU2tCb3VNWjRlTnJyQQ?oc=5",
-   "title": "Sanremo, la De.Co. del Gambero Viola. L’assessore Lombardi: \"Il turista della nostra enogastronomia sceglie la qualità, spende extra 115 € al giorno rispetto ai 102 di media giornaliera\"",
-   "day": "2026-12-05",
-   "skipped": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQZENGQ2Q1cDFNZzJpejVsZEtOUjUwMnhpVWNvY2xiY3dhckVVU01rQXhac1lvNTNZSG5wS19oZFRKaG91b1F1LVl0cUkwQkdjNmMxUjdkZU14X3Rxd21NWV9SZ0ZFYWFyczdsWktkYUZBUjd6X2hrc1NmZFdrMFFlUEwyTmxKRFhuVkhnMkpCUGxWTUtMdHVDWlRBcks3TVV1bTE3ak95TU10WE1ZSEZUYXBTVWg4aHQyQ3FLRHdJblhaeFh6dHpaRGphUWpsOGZHZVlOZmc5UlZZeTdIdU1QQnlxR2h0TDRDSHJtUHIwd01BYm9k?oc=5",
-   "title": "Savona in libreria \"Pompeo Mariani e la poesia della natura\". Il \"Monet italiano\" a Bordighera. Un caso unico nella storia della pittura",
-   "day": "2026-12-05",
-   "skipped": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQQTVnU1FDNU9HMXFMSWNXSHpNOEtVdS0tT1BrQTNad2twZ19EaDg4UkRzaGQ3bW5Vbk12ZlRxc21VYVVlWGxrc19fR25pbktOaVVmelN1OHlsQlZNV1ltdlN6andjYVU2MU5JYlVmc0ZzWUhyOUVQNTJGRG9KdUxDcWg2OWQyYmlBVXhOQmN4UVhfQks2ZkdHY3dIaVhsdkZubGRNWjcwQkFSSWxNamhEcm1jYWc0YlNPU3pHV2VRMjdFNnlsQS1sNkZ6cHE1NzZfX2NSVDRtQVFqTHZMRnM2M04zV1ZzNFU5cU1xbUNNTQ?oc=5",
-   "title": "Bordighera celebra Monet a cento anni dalla scomparsa: al via il primo Festival dedicato al maestro dell’Impressionismo",
-   "day": "2026-12-05",
-   "slug": "bordighera-rende-omaggio-a-monet-con-un-festival-tutto-per-lui"
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPS3lUWmduc2stVV95VFlTTGREZTlSZU55T1JWVjBNa3JIV3Nya3VNclVYRHZuY2Z3dEM0UTM5LXlJcUNGc1d4OGt1RlZZcXV1UGhGWDZNRG5pSmlrOVp6bkFNRmNlenAyR256LTZSMEUwRUlhZnhhLXIwb1BtbVd1Nzg3X3BMakVWU0llZHFIOEE4QTIxNVUtWlNPY05uMFFEZEZYWE1DM1hFWHRQamFXQVY2T0YtLWVJbHFReUEzVWFYZk5TWGRXdWZ2UTNNQQ?oc=5",
-   "title": "Emma Marrone sarà al Festival di Sanremo 2027: torna in gara e si candida alla vittoria finale",
-   "day": "2026-12-05",
-   "slug": "emma-marrone-torna-all-ariston-sara-tra-i-big-del-festival-2027"
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE10Q2xqRm9ucFRVQlRLY3ljYUxra2RNWWVuSHZPRUlPZVNEUXJabkJLMUZURkZYNFM2cnJrTGtnT3UxaFBzdVJIOUVEb1BoR3p3dzJIcVcxTjBKUXU0akxVT3dKaUdzczVkNXotTDhibw?oc=5",
-   "title": "Sanremo Marathon, al via sul lungomare la Ospedaletti Run",
-   "day": "2026-12-05",
-   "skipped": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPbzhDWmI4eGdJZmt1ZXpLT2hZcklFaVFoWU9sbUFFWnZDMU9IRUpWMWVrclFUVHhaenMtYkJramFIR3hzdjJwbVk2bllFMVhaRlhUT0Z0Wkp3Rjh6SXVZRjVGdW5obzVWaWJta2Y0UWZhamliVHNjNTFOSEJPNkUzWGRDVVd6b1l0YVhhQjF5ekw5RW5kU3JDbkt6VUpHb1FpcFVjZWJJeGx0XzYzWVIyaGhkRFhzSkxnck5Hem9aWXcxMGdwSXc?oc=5",
-   "title": "Il mercato annonario di Sanremo aperto fino alle 17 tutti i sabati del periodo festivo",
-   "day": "2026-12-05",
-   "slug": "sanremo-il-mercato-coperto-allunga-l-orario-il-sabato-durante-le-feste"
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxPQXZIWEFhdU52SjFzRFk5aXlfQUdCd3BIc2VmYU1qNWJlX2tpLW5mTjVZVjM1UkxnTWFwQm5kSlVWRWFyVk85TnB6eWtHVml3Z25Ib0pNSV91VktRNEVGbWxxbUNPQ0pLZ1VDSkd2SXZPU05KT09xaHE2Tk5yMG0tek5kSFFsYk1IdmZFenF5M1JYQnNDek9SZlRtSGxON19aWnBObi1jNElaNTlCUGhBcVVLbGZ2SnBpZWRhWjRmWHJtMEw1Tm1vbWxOVHNOdm1UNjU3ck12S25kTGlMR2dOcGxFMHptejNrYTMzaE9tR3FEM0lfOE0wQmNYWDdsTWFs0gGAAkFVX3lxTE9BdkhYQWF1TnZKMXNEWTlpeV9BR0J3cEhzZWZhTWo1YmVfa2ktbmZONVlWMzVSTGdNYXBCbmRKVVZFYXJWTzlOcHp5a0dWaXdnbkhvSk1JX3VWS1E0RUZtbHFtQ09DSktnVUNKR3ZJdk9TTkpPT3FocTZOTnIwbS16TmRIUWxiTUh2ZkV6cXkzUlhCc0N6T1JmVG1IbE43X1pacE5uLWM0SVo1OUJQaEFxVUtsZnZKcGllZGFaNGZYcm0wTDVObW9tbE5Uc052bVQ2NTdyTXZLbmRMaUxHZ05wbEUwem16M2thMzNoT21HcUQzSV84TTBCY1hYN2xNYWw?oc=5",
-   "title": "Cuneo-Ventimiglia, la grande dimenticata: mentre il Tenda festeggia, la ferrovia colleziona disservizi e mesi di chiusura",
-   "day": "2026-12-06",
-   "skipped": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPS1VXVUVtV0NuU3FTLV9zaWRoT09PNi1EZHdjOXF4N1FSNjdKNjdVY3N1T0l5M0Mtay11WlFYUUpTVVNwUDI3VTJzRy1oTnBhWnBjdlNkZDlqSjZ0SllJaHZOdHNJTklrN3YtSGdfajRXNHFIVzB2OEdOVU9ucDZGNV94OHJYdlEtR05CRA?oc=5",
-   "title": "Bordighera, aumentano le tariffe del porto. “È un incremento necessario”",
-   "day": "2026-12-06",
-   "skipped": true
-  },
-  {
-   "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQSmYydkJtVTlwTDFXd01weHhTY2lHdkUwemRnQThBODVaYjdYUzBVX1FiT1Z5YVNsZWl5NWRVbEtTdnpKcTdyYU01Q21WX1dtY3p1SFZteDk5d1hJRk10dWktSk5SWllCQXVDZ1hoLUJicWZudGViNnhzcTNBcUxsMzB3QTFZY2wyMmpSRWNQeUp1RklDbWxsbE42M2VLN2Q5eER1dDlWMmRfdGd1RjF4bG11VXQtWUpVc2x6dE9tOXZHdnFjT0RBbmFOQWF2dVRraVZaWlVUNllfN21Lb20zanVOV0FmSWlVdlAw?oc=5",
-   "title": "Sanremo, il pomeriggio dell’annonario è un flop. Ignorata l’ordinanza, banchi chiusi alle 14",
-   "day": "2026-12-06",
-   "skipped": true
-  },
-  {
    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOaWgyS1RTdjNoYzVJODVLaXBIaEtwSWJQN2xzLWpmWEFYY1U1WU0wLURHd2M4cGJKWW9iY0gxVGNmQk13V3gzTF9hbEljNnBaWDVSM3B2SFRiT01uaDNjWC1iOGxTbmRfVkRsc3JLUkZSRHliclVhcXpGbUVyenVicWdwQUowUzhxTDNrdzR6d0lMcXMwbU15aEt4dkxvdw?oc=5",
    "title": "Abate, nuova gioielleria a Sanremo nel segno di 106 anni di storia",
    "day": "2026-12-06",
@@ -3638,6 +3548,110 @@
    "title": "Casinò di Sanremo, 60 milioni d’incasso. In crescita anche i visitatori",
    "day": "2027-01-02",
    "slug": "sanremo-il-casino-a-quota-60-milioni-e-con-piu-visitatori"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOTGZnckJHRm1XbnVjakdXOVhlRkxDS0czQlNkMXN1ZVhRMDE3U3IzeTNyZ2t6VEFTS3dqdHdLcjNlNnhWa3NxVjdGN1FSSnA5X3pVOG9SaG9HZ1dBQlhNWWpuaUVsdl9XMEZ6M1BrZUpYN3FVVWV5S2FrdmFXMHFOR1ktWmk5Q3pESkFyQXlPaw?oc=5",
+   "title": "McDonald’s lancia il menù dedicato a Sanremo 77",
+   "day": "2027-01-02",
+   "skipped": true,
+   "reason": "scartata"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOaXNIc3Z6clNXejVsTUVoSTlwbWJ1ajZCT3NyR1hOaWhwTjNkREdJdVdLbFQ1ZmE1WndRMDFCWTA5Mm1DY0czQnRaSXAyTEszNEJqTjhaUjBBVG8zUkEyMG45b1d0eUpqSWx6S1pxMllIZGZyMHVsblNnQlljeDdLcjcwdHVsSmdkNE1KSDVXZ3VlSVZibjljb1E3dzMzdTFnRkg1YUJpeWZjYjJDdHBiVVVuM1VfMWtrVXc?oc=5",
+   "title": "Sanremo alle porte. A Castellaneta anteprima con il Superminifestival. Finale all’Epifania",
+   "day": "2027-01-02",
+   "skipped": true,
+   "reason": "scartata"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOZmZVcVd6SDh4Ty10OFBXR0pPMmJKYjBRWVluaHl5Wi1xVF9ibGNpejNuUFhnbGpJTnJuRTRLN19wY0lIQmVNblFsMVJvTjhseXVIVU1uTF9fTnZnbGpEQXQ2NWhVeC16ZXRaUzFHLTQ0SzB5ZnpNX3Q2VnFBaDZiMXhtTl9mT2FxU3d6eWQxUVFkemVCaGRacHM3NzU2cHBOX2lMT3FpdF9rQ05PVndGckFGenVqRDNVMTdiamV3R0p2ZXUzak1FUndWUnJKQ3o4Q0VFUXUyaXY5eVNOTHB6RQ?oc=5",
+   "title": "Dalla Sicilia a Sanremo: il ritorno dell'agrigentino Marco Celauro sul palco del Sanremo Cristian Music",
+   "day": "2027-01-02",
+   "skipped": true,
+   "reason": "scartata"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxONGllcXpsejZJb2xueS1QOEpkVEs4Z0VhUU1iWFJpdjhPY1BvY01yeTNFdWVLZmRMcTdpaE43N3k5SEctLW9VUzJMYmw0eENhRVMyZmlwenZTTTlIMDN0RWIxWFNTUm5fd3JaZnc5QUQ0cnVoRUpOLUNhVFpLWXNOUGVVQk56eHJfR01zdkVHLVp2WmpBdmhHdE1Ua1VTNk5LY0J1UklURzU2VW9GZFVXS3dNbHFxRXNTVGpjRy1SblhIelNtVE1DLTkwV2VKQjYy?oc=5",
+   "title": "Maltempo, stop al traffico sulla statale dei Balzi Rossi a Ventimiglia",
+   "day": "2027-01-02",
+   "skipped": true,
+   "reason": "scartata"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOUW1ZYUtUWUVJaUNZU0pwVXBOaTlpemtqN3l2di1BdnJYQ0dsVjlDR00xNjNIOHB2WVpfcHpGSEkyMTYxS2tZWGc2cFlKcmpBTVVyOFFCdmFtek1lemNiZGRDODlwLURsLVRLZHNCa1RzWWplanpvdjFwTGt3YzkwbDZRSDVGd3JsR0gweWdXM1lFbEtEajJMTzBQZDRrTHhlMzZxWlRLNWZqZ1ljd1RSQ3h5NA?oc=5",
+   "title": "Sanremo 77, chi è Lumiero: biografia, carriera, curiosità e il debutto al Festival con Ridere",
+   "day": "2027-01-02",
+   "skipped": true,
+   "reason": "scartata"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMi6AJBVV95cUxQUE56aFdzSmpKYlNLUFJXTXM3SkQ5NnNsZ24wZm9jSnlpTl95QXhSU1hCVm5VSnNhUWlWZ1VaUWVCbFdjMU5RUWxoNEhlWjhMLWllaFBETGhqa1BabG9QWHRkamg4X2NqYUZHd25TRURIM2pyRU9VNDlWaG5aTWJsZWszMVgyN3Vua0w3TWcxUGpoTWJST21sUXBHWHZLaGpwRDVvdUxXNWtrUmtiREtsR29GaGNPb00zVFBCWmc3dktjNFhBWXFPWUJ0ZTJNS0I1eGw0Q0s1bWtuTEZTUXNid195LTAySGdjU0FvenZiU1N0TkFpbkpxRmt5R1pEclVzdlNHaDIwY2Y4MjgzMk5Za2tyVDcyQkp6eGtTX0p0WGQ5LS1CQ3BMT2JZM2VUTUFkLVl6dXhHbTFqOGhOMlg2aEc3aHZ2bkVpcjFMMTgtRDZxODN4UTBwZnMwS3hMYlpXOGpxSUpiZS0?oc=5",
+   "title": "Cuccarini: \"La Rai non è casa mia, ma Sanremo? Non si rifiuta\"",
+   "day": "2027-01-02",
+   "skipped": true,
+   "reason": "scartata"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNLU1wUkZnMVB4Y2REdlJYRThwdUlSLTRSS0ItRi02aU1HVlFZbTJRVGRieHBVZ29UVkZnQmFKSjk1MG9nc0ZRMm9DLUczWDJ3QklhSUpMYmJOMUtzakZ0TmVwb21vYjUxTWZEczFiU1BMdGtYbWV4dFVyY3p5U0pPSkZhUFJZczNT?oc=5",
+   "title": "Targa Tenco: tutte le canzoni del Festival di Sanremo premiate",
+   "day": "2027-01-02",
+   "skipped": true,
+   "reason": "scartata"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQY0FEQ3VUYWJSbjZIMDNBSEg0ZWhlM0xENHZyeGpXNFo2U3EyUEFPSVl0bWNpTGNKeEEzOFRxSXFXMzF3Y1ZiMkFJdGxTcE10NUVEYUxoV1ZXX2pteF9hX3dsOUdPSVJndVozUTMxMUROZUxjak1BU3R1eGdqVVJQVFY4VDBZYTB6d0pOV3JQLWtObjJDOFhaeEw2MjNXM09jYTNQWGhIY3NtaklleEVSemEta0tMOHNoMWFoNXg4Z1hmMEJUV0xGTXJGRmpvSlRJVXFkX05hbEpHbVhadXlWVGtCa3p2Z1pTb2RRTlliZDRieHcyZ2NR0gH3AUFVX3lxTFBjQURDdVRhYlJuNkgwM0FISDRlaGUzTEQ0dnJ4alc0WjZTcTJQQU9JWXRtY2lMY0p4QTM4VHFJcVczMXdjVmIyQUl0bFNwTXQ1RURhTGhXVldfam14X2Ffd2w5R09JUmd1WjNRMzExRE5lTGNqTUFTdHV4Z2pVUlBUVjhUMFlhMHp3Sk5XclAta05uMkM4WFp4TDYyM1czT2NhM1BYaEhjc21qSWV4RVJ6YS1rS0w4c2gxYWg1eDhnWGYwQlRXTEZNckZGam9KVElVcWRfTmFsSkdtWFp1eVZUa0JrenZnWlNvZFFOWWJkNGJ4dzJnY1E?oc=5",
+   "title": "Maltempo: alberi caduti nel Fiorentino, statale chiusa a Ventimiglia",
+   "day": "2027-01-02",
+   "skipped": true,
+   "reason": "scartata"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQT0xIYkNBZXhIUWxaclJBdDNKcld5VU9WbW9BZl9DRDFZSDNpNGNmVHMzSVpDVHAyWFVTQ25OWUYyYlJPZTRodUQzV2NHQW95X2ZKV0RhZ1RBTEt6a01YVVNVc3RyeGhyWEh3YVQ3b0RFZzZ5VHY4Qm1TMnZLemtjNlduQkh5bERveEdpT3p4TUdKSVlJOHFjSjVLR2FPdzZvWFRpRVYwSFBYTzMzZkVSQll1U25kN3BmalFWaTJ3QQ?oc=5",
+   "title": "Sanremo 2027, dai Jalisse a Salmo: come è cambiata l’Italia musicale in trent’anni",
+   "day": "2027-01-02",
+   "skipped": true,
+   "reason": "scartata"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNSTRidy05WlVneXhzLXpPQ3ZPYXhRXy1hZlJHT2djMjg3RTVjSlI5X1B4MXA0OFUwMGNkdnVIV2NGUGRJemN3YmR5V3Njd1B4RlM0dDd6M2tmWlBfSC1XTHpyc3duZ3NEazhSSWtBU3hobzcyb1NtdjhhWEVMZWpZU1BXdTNQRFJiOG84UjhqTUR0LXBxRjJZTnBoTm5RUUo1NVpTQ1VoemlHd0diRzAxS1hXYmdzOTBZTjhsWA?oc=5",
+   "title": "Dischi 2027: tornano gli Who e Blondie, arriva Lana del Rey. E i Kolors guidano la pattuglia Sanremo",
+   "day": "2027-01-02",
+   "skipped": true,
+   "reason": "scartata"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9ZdjY2Q1UyOThHNzVaS2x5NjBkT3lobmNLS2tteDRUVF9HTFRmd1BpempKYXUyRlczbmNEU0VsOEFMMDAxaGpHUy00Tnd3X2gyR051Vg?oc=5",
+   "title": "Renato Belluccio torna al Sanremo Cristian Music Festival 2027",
+   "day": "2027-01-02",
+   "skipped": true,
+   "reason": "scartata"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOdkh4Zzhwd2o1MWRWTDBLMUhzNzhQTkhDYTlFeFgtTXIwakxjTTZRQW44RW1zQlVvRWpUYVpGU01nd3ZUUVI2aUY0MlIxbEg2dmMzemxJOTFURHBzU2RpWUZaSnd5bVZQblpmenltU3kwUE1YN1dmcUFzQk54cTBkWjlfejV6bENPZm5LTHFEdXVXWFZocGVVd0NXZkpNUXZ6dWctWDRKcXBqcF8tcm1HU0h5OVdqSGRlMXpWSjl3ZHFrdw?oc=5",
+   "title": "Sanremo 2027, inizia il conto alla rovescia: Stefano De Martino cambia le regole del Festival",
+   "day": "2027-01-02",
+   "skipped": true,
+   "reason": "scartata"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPRjdGMXQ4em43TGU0Zk5QR2FVeW5JMmhsQWg3ZTB4LU12dk1jQ3M2R1E4dXJTZHlGUThDRVd0U2JPeDI0Tlp6ZzlvQnFkNHZwNUVBT2hEQXFvdHJ6LTBVX0Vick1uX09hM1VfampOUmE2dHdWdVJxVGlmeWhPS2tBZk9VekJnRm0yTUpmMDA5alV4TllBcXZvRmVRdFA?oc=5",
+   "title": "Sanremo 2027, la mappa dei 25 Big: Nord al 60%, Lombardia con 10 artisti e Marche a zero",
+   "day": "2027-01-02",
+   "skipped": true,
+   "reason": "scartata"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQUXhjdnZ4d1B1UFI2ZUJibnBGZjBlc0laWWN5WHJqRmdsSEJMVE1Hd292UmZNcE0tcjN6ck50dHlueWY1ZERCWnRTdi1LVDFnTWxSTnhCb3lUZ2hJemJQRUlIT3h0eGFIYlB6REJMZFkwTFJBbFNPWVNPN0s3WDVGeFIyTmlGM09BRmgxVEN4Nm9VLWFlOS1oTi1IVkRBdkNWeGQw?oc=5",
+   "title": "Ventimiglia, chiusa tutta la SS 1 dir dei Balzi Rossi: deviazione sull’Aurelia - Lsdi",
+   "day": "2027-01-02",
+   "slug": "balzi-rossi-stop-alla-statale-a-ventimiglia-si-passa-dall-aurelia"
+  },
+  {
+   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBGUnl6eXdHZDFINXFHSHhsNmVpRzI4ZkdlOXJ5YXhZZlZrTUxxWlEteXVJRWQ0SDJya0RXSTdjNDloejlNU2hLd3JJQVhZcV9PVV93YVpYMGJkb2xaX05FMXRaaHB4YXR2TlUta2ZTekRFNmhsb2lN?oc=5",
+   "title": "Biglietti Sanremo 2027: registrazione e sorteggio",
+   "day": "2027-01-02",
+   "skipped": true,
+   "reason": "scarna"
   }
  ],
  "events": [
@@ -4212,6 +4226,28 @@
   "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPTnQtaUZ1VmRNeXVfMXpYNU5IT054YmxLZ3JyMGJQT29DMnZtTk9yZDVDV0hBYUpnaTBXWnZ6Q0hKa3hXQU1YWkRwdXFCU3puZ3dZaExMTmRpVnpCdkNNb1g1dVd3WGptc2s1X0ZoMTViWUdUUkhfS2pua0gwaHFhQll4RlozZzhaQTJTVjN1YlEzeWE0N0x4d0hkMm5TUU1kS2VlaXQzUGdqank1aWd1bTFtRVFCSXo1R2JldWFiNUFSSzF2ZERyTDExUUhQckR2dUVHRGR6YzhqeVk?oc=5",
   "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQQ1FNUWFlNnNQUGRBZDJTWHdPYzJxd0hOZEJuS3BxM3JyUS1fVTJNUWtzU0hMdXFiZHA0c2lmc21sbEhCTnJNOVZQQ2dsV2Z6RC1Ob2VGODhrblZST1M5eEtiX3lfUWpfc0hVMmJsUGtCbXo1c0tUV1dUNzVMNm5SS19ySEdoMFdYZ2JTeDJPRXRQLUhKM2dicGpFT3lzbEdXa0JHaE8wTDRKYXJwQjl3R05UTW5GUXJubXFXUHMxNENrTmY5aGwxaE1zU0ZkejRjVTM1VHZfMzJSaS1SMnR5MzhieHRmdXdVZWF6ZlJR?oc=5",
   "https://news.google.com/rss/articles/CBMiugJBVV95cUxQZVlQYkJubU5Tb3lVV1RGNlpTZ21heng3UVJZZmlxUU5DLVFyeG44Yi1ZSDBESE42QTFEbDloVDRVc0FadGViY0lQeHJVeUNESVBYc3hxcHVmQ0ZkNnh4VmpDdDRGcHFJRnItMXdEdkVvRlJOUWVxV1dpVkl4czFRT1BpdlJwcHdxcWtsWmY1Rm1rM1FtRV91cmxZRnN3U3F6clNZNjYxTzNPZ2l3eGhfeEpXbG05TjExMThaX201eTNmanZySUdHazE5NDhQd3VVMnZTMXhZRHlkREljRldPWVNrRVlCaUZqVTVtWWo4TE8zR0pGTVFVazNzQkJPX244RTRoSlZqVUJCb1Q2OHZOZUFHdG9BeWpGR01mOGlTT01PYkdZdnRSdnV3amJZbkROWmlJTEZQSXJtQQ?oc=5",
-  "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNcWRUTnhoUXA0WGlscElHX2dXeXpkdy1UVHJjZE1hMWFEQkx3blNXWXV1dGhlY0hIdk82LW10SWlxdEdocFNMd0h0cFhTLU9GRF9sajZNVnBMQTNZTkh3RTFVcW5kd3U0X1ZwS0JzYldZcUlObnk0RFljX0M3TTRmZGFZS20tV08yRWpuYkhZb0xSZllFVmQyRzQzUm5xQ05tTWVoUDUwOFpwYkFSRllfMGw0WnliSjVQ?oc=5"
+  "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNcWRUTnhoUXA0WGlscElHX2dXeXpkdy1UVHJjZE1hMWFEQkx3blNXWXV1dGhlY0hIdk82LW10SWlxdEdocFNMd0h0cFhTLU9GRF9sajZNVnBMQTNZTkh3RTFVcW5kd3U0X1ZwS0JzYldZcUlObnk0RFljX0M3TTRmZGFZS20tV08yRWpuYkhZb0xSZllFVmQyRzQzUm5xQ05tTWVoUDUwOFpwYkFSRllfMGw0WnliSjVQ?oc=5",
+  "https://news.google.com/rss/articles/CBMijwFBVV95cUxOTGZnckJHRm1XbnVjakdXOVhlRkxDS0czQlNkMXN1ZVhRMDE3U3IzeTNyZ2t6VEFTS3dqdHdLcjNlNnhWa3NxVjdGN1FSSnA5X3pVOG9SaG9HZ1dBQlhNWWpuaUVsdl9XMEZ6M1BrZUpYN3FVVWV5S2FrdmFXMHFOR1ktWmk5Q3pESkFyQXlPaw?oc=5",
+  "https://news.google.com/rss/articles/CBMivwFBVV95cUxNaUJFQ29pdm52RzhPVnZiM3RhdFdvWHpybWJEdGw5NkdPaEJBRmszTkRvbkh1YWZFV1AyTU9TcGI4ZERkTlJ5ZXRFakt1NlprTGVZM0ZYbENfQ3g2SmZOZGtDSmlDU1Ewc0RNZWVqWFpHU2kxS0dvWlA1a2d6MmRCR0VqNHViSlBiV3NFQXk1dmdCY0M4MUhOQ2M2RktPLWRqZElJTGg0eUgzTDAzSDd2Zjc3VGROZUIxenNELWZpbw?oc=5",
+  "https://news.google.com/rss/articles/CBMiugFBVV95cUxOaXNIc3Z6clNXejVsTUVoSTlwbWJ1ajZCT3NyR1hOaWhwTjNkREdJdVdLbFQ1ZmE1WndRMDFCWTA5Mm1DY0czQnRaSXAyTEszNEJqTjhaUjBBVG8zUkEyMG45b1d0eUpqSWx6S1pxMllIZGZyMHVsblNnQlljeDdLcjcwdHVsSmdkNE1KSDVXZ3VlSVZibjljb1E3dzMzdTFnRkg1YUJpeWZjYjJDdHBiVVVuM1VfMWtrVXc?oc=5",
+  "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOZmZVcVd6SDh4Ty10OFBXR0pPMmJKYjBRWVluaHl5Wi1xVF9ibGNpejNuUFhnbGpJTnJuRTRLN19wY0lIQmVNblFsMVJvTjhseXVIVU1uTF9fTnZnbGpEQXQ2NWhVeC16ZXRaUzFHLTQ0SzB5ZnpNX3Q2VnFBaDZiMXhtTl9mT2FxU3d6eWQxUVFkemVCaGRacHM3NzU2cHBOX2lMT3FpdF9rQ05PVndGckFGenVqRDNVMTdiamV3R0p2ZXUzak1FUndWUnJKQ3o4Q0VFUXUyaXY5eVNOTHB6RQ?oc=5",
+  "https://news.google.com/rss/articles/CBMiywFBVV95cUxPQ1pWWmJWbG94LUNZTlk2YzJBQWE0V3JhX0pjOWVtb2djZlB1RXdoZmVWc0wwTzg2VF9paHdtUW1NSjlFdnVLWVU2anExd1RPeHRwMHJmUmZJazVyeGdZUnJHaldDTUpjUHNVU251QWQwanhMTGpuLThlV04yU09fajkzNzBib3p4MDJuMU1maUtmNk5MSjNReXJWeE03a25iMUs0akk3T28zdVp6NFRrYVJyY2VrTG1YNl9SNWpzbVNlcmN3bG9kb1kzbw?oc=5",
+  "https://news.google.com/rss/articles/CBMi0AFBVV95cUxONGllcXpsejZJb2xueS1QOEpkVEs4Z0VhUU1iWFJpdjhPY1BvY01yeTNFdWVLZmRMcTdpaE43N3k5SEctLW9VUzJMYmw0eENhRVMyZmlwenZTTTlIMDN0RWIxWFNTUm5fd3JaZnc5QUQ0cnVoRUpOLUNhVFpLWXNOUGVVQk56eHJfR01zdkVHLVp2WmpBdmhHdE1Ua1VTNk5LY0J1UklURzU2VW9GZFVXS3dNbHFxRXNTVGpjRy1SblhIelNtVE1DLTkwV2VKQjYy?oc=5",
+  "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQWEtKcDBtNGJkRHZuTDl6ZFZKLXBRNVE2eHVYNlhpRXJ5LS1kLVVmN0U0eXhNYkNianFYWThfNG9uWHpIYnJTb3VkcTI5UGpkVkg1T0J5Y1RhMnNFc3Qyckd0MThxQWR5V01IZU5CNVgtNGN0a0NmV0NUaE0xdnFPNnE1N191RzgwZktIYzI5eWlwNS1HRVc0eGtTUktkYUVoZnJXTTlNb1UyLWRQTFdMalp0alQtMXBaTElONFJIdFZHVHJYUG5ZeW4yTlFsbVdsVXd6ZDZOZGlsb1hhQ09Bck50dEpOV1kwclHSAe8BQVVfeXFMUDNIYUFGVzRlTTJiOXYxVGpkY2xSV0o5TWpMNVFmWXJnWGUtUUNNQndKUTByM1V5M3Y4MVhZZW5walpFVmk0Nk1CeUJ3NVRzWmFfWmVzUHpzTzNHUkFSSVhEcU9rRElPY2FsRXJrV1d5anhNMmpHSWFjYXlmaFNRRFZDUWZYS18xVnhDZ1JoRTVYM1VkX1lXcnJ4RUtSazM5dEhfVzZkYUdvbjdCYjVDUk1kd2gzUWJETVRvR0lxZGFVaHZNX2lQQ2xtcmplSm9mb2xJVFdLYUhHaWhXamJ6VTdUNE5Pb1lBOTdpSENVcnM?oc=5",
+  "https://news.google.com/rss/articles/CBMiswFBVV95cUxOUW1ZYUtUWUVJaUNZU0pwVXBOaTlpemtqN3l2di1BdnJYQ0dsVjlDR00xNjNIOHB2WVpfcHpGSEkyMTYxS2tZWGc2cFlKcmpBTVVyOFFCdmFtek1lemNiZGRDODlwLURsLVRLZHNCa1RzWWplanpvdjFwTGt3YzkwbDZRSDVGd3JsR0gweWdXM1lFbEtEajJMTzBQZDRrTHhlMzZxWlRLNWZqZ1ljd1RSQ3h5NA?oc=5",
+  "https://news.google.com/rss/articles/CBMi6AJBVV95cUxQUE56aFdzSmpKYlNLUFJXTXM3SkQ5NnNsZ24wZm9jSnlpTl95QXhSU1hCVm5VSnNhUWlWZ1VaUWVCbFdjMU5RUWxoNEhlWjhMLWllaFBETGhqa1BabG9QWHRkamg4X2NqYUZHd25TRURIM2pyRU9VNDlWaG5aTWJsZWszMVgyN3Vua0w3TWcxUGpoTWJST21sUXBHWHZLaGpwRDVvdUxXNWtrUmtiREtsR29GaGNPb00zVFBCWmc3dktjNFhBWXFPWUJ0ZTJNS0I1eGw0Q0s1bWtuTEZTUXNid195LTAySGdjU0FvenZiU1N0TkFpbkpxRmt5R1pEclVzdlNHaDIwY2Y4MjgzMk5Za2tyVDcyQkp6eGtTX0p0WGQ5LS1CQ3BMT2JZM2VUTUFkLVl6dXhHbTFqOGhOMlg2aEc3aHZ2bkVpcjFMMTgtRDZxODN4UTBwZnMwS3hMYlpXOGpxSUpiZS0?oc=5",
+  "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNLU1wUkZnMVB4Y2REdlJYRThwdUlSLTRSS0ItRi02aU1HVlFZbTJRVGRieHBVZ29UVkZnQmFKSjk1MG9nc0ZRMm9DLUczWDJ3QklhSUpMYmJOMUtzakZ0TmVwb21vYjUxTWZEczFiU1BMdGtYbWV4dFVyY3p5U0pPSkZhUFJZczNT?oc=5",
+  "https://news.google.com/rss/articles/CBMiowFBVV95cUxQUXhjdnZ4d1B1UFI2ZUJibnBGZjBlc0laWWN5WHJqRmdsSEJMVE1Hd292UmZNcE0tcjN6ck50dHlueWY1ZERCWnRTdi1LVDFnTWxSTnhCb3lUZ2hJemJQRUlIT3h0eGFIYlB6REJMZFkwTFJBbFNPWVNPN0s3WDVGeFIyTmlGM09BRmgxVEN4Nm9VLWFlOS1oTi1IVkRBdkNWeGQw?oc=5",
+  "https://news.google.com/rss/articles/CBMijwFBVV95cUxOTk9TZXRfOU15a080U19ua19aWm54WklOYVhpVG85T1lhOFI0X2VVQk1GM2pXbjJKaEx6LXM0WFRtaTJWZTNoTEx4dFhlY1RCb2EyZHdld3VNd19YOFYxNjZmdFltcGRLZTNXMmVzN21LYUhuYXNTdjU4NVJnUDRqUmk2NlJZLVh1VDVWZzAxWQ?oc=5",
+  "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQY0FEQ3VUYWJSbjZIMDNBSEg0ZWhlM0xENHZyeGpXNFo2U3EyUEFPSVl0bWNpTGNKeEEzOFRxSXFXMzF3Y1ZiMkFJdGxTcE10NUVEYUxoV1ZXX2pteF9hX3dsOUdPSVJndVozUTMxMUROZUxjak1BU3R1eGdqVVJQVFY4VDBZYTB6d0pOV3JQLWtObjJDOFhaeEw2MjNXM09jYTNQWGhIY3NtaklleEVSemEta0tMOHNoMWFoNXg4Z1hmMEJUV0xGTXJGRmpvSlRJVXFkX05hbEpHbVhadXlWVGtCa3p2Z1pTb2RRTlliZDRieHcyZ2NR0gH3AUFVX3lxTFBjQURDdVRhYlJuNkgwM0FISDRlaGUzTEQ0dnJ4alc0WjZTcTJQQU9JWXRtY2lMY0p4QTM4VHFJcVczMXdjVmIyQUl0bFNwTXQ1RURhTGhXVldfam14X2Ffd2w5R09JUmd1WjNRMzExRE5lTGNqTUFTdHV4Z2pVUlBUVjhUMFlhMHp3Sk5XclAta05uMkM4WFp4TDYyM1czT2NhM1BYaEhjc21qSWV4RVJ6YS1rS0w4c2gxYWg1eDhnWGYwQlRXTEZNckZGam9KVElVcWRfTmFsSkdtWFp1eVZUa0JrenZnWlNvZFFOWWJkNGJ4dzJnY1E?oc=5",
+  "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNZTZZYkRtbm15T2gwUjRmYVpBTkJLWmt3Tk1sNHdnYV8yTE83Y1RoV003ZXA4OFdTX0RQVGdUQVh1V05FdTZtMzlWZnBPN1dieEJrWVZBWHMtRm9ld1ZtTlB4X1VSYmRoQUwzQ0NmOUVfTlZQY0VWLUdOQk1rVEZjN184UVdockhK?oc=5",
+  "https://news.google.com/rss/articles/CBMivAFBVV95cUxObU9KVF9aeEdOMDRiZ0FZcTRyRV9pRE91TmhlTHVBRmVsMGZXM1lVTVBjN2VqWUlaczA5U0s1TWJVLUFldlNSOTBlYTdoV3ZrckJsckU5SUlydTVCRUlhYTB4RHZwY3ZVdGpwUU5Sb08zeDg1VkFuT1pFYnNiaTRIaGVFNFFDRng0N1hkZnZjSUZSbHlWVVBKcHBkQW0wcldtdUtUdDhWNC1DYkpVNEdSZXREMFFGVDZmUkgwQw?oc=5",
+  "https://news.google.com/rss/articles/CBMid0FVX3lxTFBGUnl6eXdHZDFINXFHSHhsNmVpRzI4ZkdlOXJ5YXhZZlZrTUxxWlEteXVJRWQ0SDJya0RXSTdjNDloejlNU2hLd3JJQVhZcV9PVV93YVpYMGJkb2xaX05FMXRaaHB4YXR2TlUta2ZTekRFNmhsb2lN?oc=5",
+  "https://news.google.com/rss/articles/CBMivwFBVV95cUxQT0xIYkNBZXhIUWxaclJBdDNKcld5VU9WbW9BZl9DRDFZSDNpNGNmVHMzSVpDVHAyWFVTQ25OWUYyYlJPZTRodUQzV2NHQW95X2ZKV0RhZ1RBTEt6a01YVVNVc3RyeGhyWEh3YVQ3b0RFZzZ5VHY4Qm1TMnZLemtjNlduQkh5bERveEdpT3p4TUdKSVlJOHFjSjVLR2FPdzZvWFRpRVYwSFBYTzMzZkVSQll1U25kN3BmalFWaTJ3QQ?oc=5",
+  "https://news.google.com/rss/articles/CBMivAFBVV95cUxNSTRidy05WlVneXhzLXpPQ3ZPYXhRXy1hZlJHT2djMjg3RTVjSlI5X1B4MXA0OFUwMGNkdnVIV2NGUGRJemN3YmR5V3Njd1B4RlM0dDd6M2tmWlBfSC1XTHpyc3duZ3NEazhSSWtBU3hobzcyb1NtdjhhWEVMZWpZU1BXdTNQRFJiOG84UjhqTUR0LXBxRjJZTnBoTm5RUUo1NVpTQ1VoemlHd0diRzAxS1hXYmdzOTBZTjhsWA?oc=5",
+  "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9ZdjY2Q1UyOThHNzVaS2x5NjBkT3lobmNLS2tteDRUVF9HTFRmd1BpempKYXUyRlczbmNEU0VsOEFMMDAxaGpHUy00Tnd3X2gyR051Vg?oc=5",
+  "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOdkh4Zzhwd2o1MWRWTDBLMUhzNzhQTkhDYTlFeFgtTXIwakxjTTZRQW44RW1zQlVvRWpUYVpGU01nd3ZUUVI2aUY0MlIxbEg2dmMzemxJOTFURHBzU2RpWUZaSnd5bVZQblpmenltU3kwUE1YN1dmcUFzQk54cTBkWjlfejV6bENPZm5LTHFEdXVXWFZocGVVd0NXZkpNUXZ6dWctWDRKcXBqcF8tcm1HU0h5OVdqSGRlMXpWSjl3ZHFrdw?oc=5",
+  "https://news.google.com/rss/articles/CBMinAFBVV95cUxPRjdGMXQ4em43TGU0Zk5QR2FVeW5JMmhsQWg3ZTB4LU12dk1jQ3M2R1E4dXJTZHlGUThDRVd0U2JPeDI0Tlp6ZzlvQnFkNHZwNUVBT2hEQXFvdHJ6LTBVX0Vick1uX09hM1VfampOUmE2dHdWdVJxVGlmeWhPS2tBZk9VekJnRm0yTUpmMDA5alV4TllBcXZvRmVRdFA?oc=5",
+  "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPMjNfaEctRHpfc2FDa3BUazkyN1c3TGttWkxyblpFdi13a0N2RGZfSDNCdS1kVkVTam5OcUdSYldTWG9YcmFZaHBDWDl0V21tWl9QemYwV1YtenUyV1ItUzY5bVNtS2xaMURuTFZtYldqanVOTzVucy1yTmh4a3FKS0hXLVNRV0ZUR3VWR090emc5ZVlCZHluUkRGVU9zQ2NWd1pvaEpmLXY4R2xnM3U5X2RoMUNhQmxZQU5obHpYbTJTUzZWQUU2MQ?oc=5"
  ]
 }
